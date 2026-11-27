@@ -7,6 +7,7 @@
 <title>Investigating and Litigating SCUBA, Drowning, Watercraft &amp; Maritime Injury Cases | Steve Wolf</title>
 <meta name="description" content="Steve Wolf's litigation guide to SCUBA, drowning, boating, capsizing, entrapment, jet-ski and maritime injury investigation.">
 <meta name="author" content="Steve Wolf">
+<meta name="version" content="3.1">
 <link rel="canonical" href="https://scuba-maritime-litigation.netlify.app/">
 <meta property="og:type" content="book">
 <meta property="og:title" content="Investigating and Litigating SCUBA, Drowning, Watercraft &amp; Maritime Injury Cases">
@@ -24,15 +25,15 @@
  "bookFormat":"https://schema.org/EBook",
  "inLanguage":"en",
  "genre":"Legal reference",
- "about":["Watercraft injury litigation","Personal watercraft and jet-ski injuries","Boating drownings","Capsizing and entrapment","SCUBA litigation","Drowning litigation","Swimming pool drowning","Public pool safety standards","Water clarity and turbidity","Pool lighting and glare","Lifeguard surveillance standards","Maritime and admiralty injury","Electric-shock drowning","Expert witness testimony"],
+ "about":["Watercraft injury litigation","Submersible implosion litigation","Personal watercraft and jet-ski injuries","Boating drownings","Capsizing and entrapment","SCUBA litigation","Drowning litigation","Swimming pool drowning","Public pool safety standards","Water clarity and turbidity","Pool lighting and glare","Lifeguard surveillance standards","Maritime and admiralty injury","Electric-shock drowning","Expert witness testimony"],
  "abstract":"A practical guide to SCUBA, pool and spa drowning, electric-shock drowning, boating, capsizing, entrapment, personal-watercraft injuries, maritime litigation, evidence preservation and expert-witness strategy.",
  "author":{"@type":"Person","name":"Steve Wolf","jobTitle":"Expert Witness",
    "email":"Steve@SteveWolfExpertWitness.com","telephone":"+1-512-653-9653",
    "url":"https://SteveWolfExpertWitness.com"},
  "publisher":{"@type":"Organization","name":"SteveWolfExpertWitness.com"},
  "isPartOf":{"@type":"BookSeries","name":"The Wolf Safety Series"},
- "version":"3.0-watercraft",
- "dateModified":"2026-09-30",
+ "version":"3.1-watercraft",
+ "dateModified":"2026-11-27",
  "copyrightYear":2026
 }
 </script>
@@ -237,6 +238,15 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
 [data-theme="dark"] #cbtn{background:#0d2740;color:#faf6ec}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#panel,#scrim{transition:none}}
 @media print{#themebtn{display:none}p,li{orphans:3;widows:3}}
+#bsearch{margin:.6rem 0 .4rem;}
+#bsearch input{width:100%;box-sizing:border-box;font:inherit;font-size:15px;padding:.5rem .6rem;border-radius:6px;border:1px solid rgba(201,150,58,.45);background:rgba(255,255,255,.08);color:inherit;}
+#bsearch .srow{display:flex;gap:.4rem;align-items:center;margin-top:.35rem;font-size:15px;color:#c8d3de;}
+#bsearch button{font:inherit;font-size:15px;padding:.2rem .55rem;border-radius:5px;border:1px solid rgba(201,150,58,.45);background:transparent;color:inherit;cursor:pointer;}
+mark.bhit{background:#f3d58a;color:#111;padding:0 .1em;border-radius:2px;}
+mark.bhit.cur{background:#e0a020;outline:2px solid #e0a020;}
+.book-footer{margin:3rem auto 2rem;max-width:46rem;padding:1.2rem 1.4rem;border-top:2px solid var(--brass);font-size:17px;line-height:1.6;}
+.book-footer p{margin:.35rem 0;}
+.book-footer ul{margin:.3rem 0 0 1.1rem;padding:0;}
 </style>
 </head>
 <body>
@@ -244,6 +254,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
 <div id="scrim"></div>
 <nav id="panel" aria-label="Book contents"><button id="pclose" aria-label="Close contents">&times;</button>
 <div class="panel-brand"><span class="pb-series">The Wolf Safety Series</span><span class="pb-title">SCUBA, Drowning, Watercraft &amp; Maritime Injury Cases</span></div>
+<div id="bsearch" role="search"><input id="bsq" type="search" placeholder="Search the book" aria-label="Search the book text"><div class="srow"><span id="bscount" aria-live="polite"></span><button type="button" id="bsprev" aria-label="Previous match">&uarr;</button><button type="button" id="bsnext" aria-label="Next match">&darr;</button></div></div>
 <button id="themebtn" type="button">Dark reading mode</button><h4>Contents</h4>
 <a href="#about">About the Author</a>
 <a href="#foreword">Foreword: How to Use This Book</a>
@@ -261,12 +272,13 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
 <a href="#ch11">11 &middot; Jet-ski and personal-watercraft injuries</a>
 <a href="#ch12">12 &middot; Decided watercraft cases</a>
 <a href="#ch13">13 &middot; Ian Gumbs: reported facts and unresolved questions</a>
-<a href="#ch14">14 &middot; Causation, Physics &amp; the Science of Drowning</a>
-<a href="#ch15">15 &middot; Expert-Witness Strategy</a>
-<a href="#ch16">16 &middot; Damages &amp; Case Value</a>
-<a href="#ch17">17 &middot; Discovery Checklist &amp; Deposition Outlines</a>
-<a href="#ch18">18 &middot; Case Acceptance &amp; Triage</a>
-<a href="#ch19">19 &middot; What to Expect from the Investigation</a>
+<a href="#ch14">14 &middot; The Titan Submersible and the Nargeolet Lawsuit</a>
+<a href="#ch15">15 &middot; Causation, Physics &amp; the Science of Drowning</a>
+<a href="#ch16">16 &middot; Expert-Witness Strategy</a>
+<a href="#ch17">17 &middot; Damages &amp; Case Value</a>
+<a href="#ch18">18 &middot; Discovery Checklist &amp; Deposition Outlines</a>
+<a href="#ch19">19 &middot; Case Acceptance &amp; Triage</a>
+<a href="#ch20">20 &middot; What to Expect from the Investigation</a>
 <a href="#appendix">A &middot; Appendix: Statutes, Standards, Glossary</a>
 </nav>
 <button id="cbtn" aria-controls="panel" aria-expanded="false">&#9776;&nbsp; Contents</button>
@@ -288,7 +300,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
 <section class="page">
   <h3 style="margin-top:0">Investigating and Litigating SCUBA, Drowning, Watercraft &amp; Maritime Injury&nbsp;Cases</h3>
   <p class="small">A Practical Guide for Plaintiff and&nbsp;Defense&nbsp;Counsel</p>
-  <p class="small">Expanded watercraft edition. Causation and evidence review, September 30,&nbsp;2026.</p>
+  <p class="small">Version 3.1, November 27, 2026. Adds Chapter 14 on the Titan submersible investigations and the Nargeolet&nbsp;lawsuit.</p>
   <p class="small">Copyright &copy; 2026 Steve Wolf. All rights reserved. Published&nbsp;by&nbsp;SteveWolfExpertWitness.com.</p>
   <p class="small">No part of this publication may be reproduced, distributed, or transmitted in any form or by any means without the prior written permission of the author, except for brief quotations in professional and&nbsp;scholarly&nbsp;work.</p>
   <p class="small">This book is intended for the education of attorneys and does not constitute legal advice. It does not create an attorney-client or expert-client relationship. Statutes, standards, and case law change; counsel must independently verify all authorities and confirm the editions and versions applicable to their jurisdiction and facts before relying&nbsp;on&nbsp;them.</p>
@@ -314,12 +326,13 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
     <li><a href="#ch11"><span>Jet-ski and personal-watercraft injuries</span><span class="t-num">11</span></a></li>
     <li><a href="#ch12"><span>Decided watercraft cases</span><span class="t-num">12</span></a></li>
     <li><a href="#ch13"><span>Ian Gumbs: reported facts and unresolved questions</span><span class="t-num">13</span></a></li>
-    <li><a href="#ch14"><span>Causation, Physics &amp; the Science of Drowning</span><span class="t-num">14</span></a></li>
-    <li><a href="#ch15"><span>Expert-Witness Strategy</span><span class="t-num">15</span></a></li>
-    <li><a href="#ch16"><span>Damages &amp; Case Value</span><span class="t-num">16</span></a></li>
-    <li><a href="#ch17"><span>Discovery Checklist &amp; Deposition Outlines</span><span class="t-num">17</span></a></li>
-    <li><a href="#ch18"><span>Case Acceptance &amp; Triage</span><span class="t-num">18</span></a></li>
-    <li><a href="#ch19"><span>What to Expect from the Investigation</span><span class="t-num">19</span></a></li>
+    <li><a href="#ch14"><span>The Titan Submersible: Federal Findings and the Nargeolet Lawsuit</span><span class="t-num">14</span></a></li>
+    <li><a href="#ch15"><span>Causation, Physics &amp; the Science of Drowning</span><span class="t-num">15</span></a></li>
+    <li><a href="#ch16"><span>Expert-Witness Strategy</span><span class="t-num">16</span></a></li>
+    <li><a href="#ch17"><span>Damages &amp; Case Value</span><span class="t-num">17</span></a></li>
+    <li><a href="#ch18"><span>Discovery Checklist &amp; Deposition Outlines</span><span class="t-num">18</span></a></li>
+    <li><a href="#ch19"><span>Case Acceptance &amp; Triage</span><span class="t-num">19</span></a></li>
+    <li><a href="#ch20"><span>What to Expect from the Investigation</span><span class="t-num">20</span></a></li>
     <li><a href="#appendix"><span>Appendix: Statutes, Standards, Glossary</span><span class="t-num">A</span></a></li>
     </ol>
 </section>
@@ -336,7 +349,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
   <h2 class="chap">How to Use This&nbsp;Book</h2><hr class="chap-rule">
   <p class="lead">An aquatic-injury investigation begins with the reported event, the available evidence, and the questions that remain unresolved. Identify the people, equipment, operating conditions, and legal relationships before selecting a causal&nbsp;theory.</p>
   <p>Physical conditions and records can change after an incident. Maintenance can alter equipment, currents can change, and recording systems can overwrite data. Early preservation and qualified examination help establish what remains available and what cannot reliably be&nbsp;reconstructed.</p>
-  <p>Chapters 2 and 14 address diving and causation. Chapters 3 through 7 address pool operations, standards, visibility, and surveillance. Chapters 8 and 9 address electrical injury and maritime law. Chapters 10 through 12 address boating, personal watercraft, and decided cases. Chapter 13 separates public reporting about Ian Gumbs from unresolved questions. The discovery and investigation chapters provide checklists to adapt to the evidence and&nbsp;jurisdiction.</p>
+  <p>Chapters 2 and 15 address diving and causation. Chapters 3 through 7 address pool operations, standards, visibility, and surveillance. Chapters 8 and 9 address electrical injury and maritime law. Chapters 10 through 12 address boating, personal watercraft, and decided cases. Chapter 13 separates public reporting about Ian Gumbs from unresolved questions. Chapter 14 summarizes the Titan submersible investigations and the Nargeolet lawsuit. The discovery and investigation chapters provide checklists to adapt to the evidence and&nbsp;jurisdiction.</p>
   <p>For each cited standard, establish its scope, edition, adoption, and application to the activity. Distinguish a legal requirement from a contractual undertaking, a training instruction, and a recommended practice. Compare the relevant provision with the evidence rather than assuming a departure or&nbsp;compliance.</p>
   <p>An expert should evaluate evidence that supports and challenges each proposed explanation. Equipment condition, human actions, environmental conditions, and medical factors may interact. The report should explain the weight assigned to each and identify unresolved&nbsp;uncertainty.</p>
 </section>
@@ -367,7 +380,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
 <p>An injury aboard or near a vessel may raise maritime jurisdiction and choice-of-law questions. Evaluate the location, activity, claimant’s status, and relationship to the vessel. Those findings affect available claims and remedies but do not resolve factual causation. See Chapter&nbsp;9.</p>
 
 <h4>Watercraft and personal-watercraft&nbsp;injuries</h4>
-<p>Separate the event involving the vessel from the injury to each occupant. Preserve evidence of collisions, flooding, overturning, falls overboard, propulsion contact and escape. Retain the experts needed to evaluate the actual vessel and medical mechanism. See Chapters 10 through 13 for watercraft investigation, decided cases and a neutral account of a current&nbsp;matter.</p>
+<p>Separate the event involving the vessel from the injury to each occupant. Preserve evidence of collisions, flooding, overturning, falls overboard, propulsion contact and escape. Retain the experts needed to evaluate the actual vessel and medical mechanism. See Chapters 10 through 14 for watercraft investigation, decided cases and neutral accounts of current&nbsp;matters.</p>
 
 <h4>Electric-Shock&nbsp;Drowning</h4>
 <p>Consider electrical exposure when an incident occurs near energized equipment or witnesses report shocks or loss of movement. An electrical investigation and medical review are needed to evaluate that possibility. A drowning diagnosis or absence of burns alone does not resolve whether electrical exposure contributed. See Chapter&nbsp;8.</p>
@@ -1131,7 +1144,51 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
 <p>The relevant records include filed pleadings and responses, agency reports, original recordings with metadata, medical records, vessel identification and recovery documentation. Rental records, instruction materials, maintenance documents and incident-date requirements provide the basis for evaluating the rental operation and the vessel's&nbsp;condition.</p>
 </section>
 
-<section class="page" id="ch14"><p class="chapnum">Chapter&nbsp;14</p><h2 class="chap">Causation, Physics &amp; the Science of&nbsp;Drowning</h2><hr class="chap-rule">
+<section class="page" id="ch14"><p class="chapnum">Chapter&nbsp;14</p><h2 class="chap">The Titan Submersible: Federal Findings and the Nargeolet&nbsp;Lawsuit</h2><hr class="chap-rule">
+<p class="lead">On June 18, 2023, the submersible Titan imploded during a dive to the wreck of the Titanic, 372 nautical miles south-southeast of Cape Race, Newfoundland. All five people aboard died (<a href="https://www.tsb.gc.ca/sites/default/files/2026-06/M23A0169-ENG.pdf" target="_blank" rel="noopener noreferrer">Transportation Safety Board of Canada, Report M23A0169</a>). One of them was the French explorer Paul-Henri Nargeolet, 77. His estate&rsquo;s wrongful-death suit against OceanGate and five other defendants seeks more than $50&nbsp;million (<a href="https://www.geekwire.com/2024/titanic-nargeolet-oceangate-lawsuit/" target="_blank" rel="noopener noreferrer">GeekWire, August 8, 2024</a>).</p>
+<h3>Why the case matters to aquatic&nbsp;litigators</h3>
+<p>Titan brings together several threads of this book: a hazardous underwater operation, a vessel outside conventional certification, warning events after which operations continued, a support ship and surface team, a death far offshore, and a disputed question about the decedent&rsquo;s status aboard. The public record is unusually deep. It also shows how investigators can disagree on details, and how much evidence is lost when a vessel is&nbsp;destroyed.</p>
+<h3>What the investigators&nbsp;found</h3>
+<p>The U.S. Coast Guard Marine Board of Investigation (MBI) determined that the initiating event was &ldquo;the loss of structural integrity of the TITAN&rsquo;s carbon fiber hull,&rdquo; &ldquo;resulting in the instantaneous death of all five occupants.&rdquo; It also described &ldquo;glaring disparities between their written safety protocols and their actual practices&rdquo; (<a href="https://media.defense.gov/2025/Aug/05/2003773004/-1/-1/0/SUBMERSIBLE%20TITAN%20MBI%20REPORT%20(04AUG2025).PDF" target="_blank" rel="noopener noreferrer">MBI Report, Executive Summary</a>).</p>
+<p>The National Transportation Safety Board (NTSB) determined that the probable cause was &ldquo;OceanGate&rsquo;s inadequate engineering process, which failed to establish the actual strength and durability of the Titan pressure vessel&rdquo; and that the vessel &ldquo;sustained delamination damage that was subsequently exacerbated by additional damage of unknown origin&rdquo; (<a href="https://data.ntsb.gov/Docket/Document/docBLOB?ID=19420353&amp;FileExtension=pdf&amp;FileName=MIR2536-Rel.pdf" target="_blank" rel="noopener noreferrer">NTSB Marine Investigation Report, § 3.2, p. 66</a>). The NTSB also found OceanGate &ldquo;unaware that the Titan was damaged and needed to be immediately removed from service after dive 80&rdquo; (<a href="https://data.ntsb.gov/Docket/Document/docBLOB?ID=19420353&amp;FileExtension=pdf&amp;FileName=MIR2536-Rel.pdf" target="_blank" rel="noopener noreferrer">NTSB Report, What We Found</a>).</p>
+<p>Canada&rsquo;s Transportation Safety Board (TSB) found that &ldquo;the Titan&rsquo;s carbon fibre hull failed progressively, with damage accumulating during each dive,&rdquo; and that &ldquo;the lack of regulatory oversight to identify safety deficiencies resulted in increased risk to those involved in the Titan&rsquo;s operations.&rdquo; It issued six recommendations (<a href="https://www.bst-tsb.gc.ca/eng/medias-media/communiques/marine/2026/m23a0169-20260617.html" target="_blank" rel="noopener noreferrer">TSB news release, June 17, 2026</a>).</p>
+<h3>The events the investigators&nbsp;examined</h3>
+<ul>
+<li><strong>The hull:</strong> The second carbon fiber cylinder was built between November 2020 and January 2021 in five co-bonded layers, each about one inch thick, and was pressure-tested once, to a simulated 4,200 meters (<a href="https://media.defense.gov/2025/Aug/05/2003773004/-1/-1/0/SUBMERSIBLE%20TITAN%20MBI%20REPORT%20(04AUG2025).PDF" target="_blank" rel="noopener noreferrer">MBI Report §§ 4.27.5, 4.27.7</a>; <a href="https://data.ntsb.gov/Docket/Document/docBLOB?ID=19420353&amp;FileExtension=pdf&amp;FileName=MIR2536-Rel.pdf" target="_blank" rel="noopener noreferrer">NTSB Report § 1.3.3.2.2</a>). The NTSB Materials Laboratory found voids &ldquo;in the adhesive at every co-bonded interface&rdquo; (<a href="https://data.ntsb.gov/Docket/Document/docBLOB?ID=17680675&amp;FileExtension=pdf&amp;FileName=Materials%20Laboratory%20Factual%20Report%2024-011_Redacted-Rel.pdf" target="_blank" rel="noopener noreferrer">NTSB Factual Report 24-011 § 4.1</a>).</li>
+<li><strong>Dive 80, July 15, 2022:</strong> Titan became entangled at the wreck. During the ascent the occupants heard &ldquo;a large bang or cracking sound,&rdquo; and the acoustic sensors recorded more than 25,000 millivolts. OceanGate assessed the outside only; &ldquo;The TITAN&rsquo;s insert was never removed to examine the structural integrity of the hull&rsquo;s interior carbon fiber layer&rdquo; (<a href="https://media.defense.gov/2025/Aug/05/2003773004/-1/-1/0/SUBMERSIBLE%20TITAN%20MBI%20REPORT%20(04AUG2025).PDF" target="_blank" rel="noopener noreferrer">MBI Report §§ 4.34.8 to 4.34.8.2</a>). On Dives 81, 82, and 83, the strain gages &ldquo;each had the same non-linear response between approximately 0 m and 500 m&rdquo; (<a href="https://data.ntsb.gov/Docket/Document/docBLOB?ID=17683484&amp;FileExtension=pdf&amp;FileName=Materials%20Laboratory%20Factual%20Report%2024-012-Rel.pdf" target="_blank" rel="noopener noreferrer">NTSB Factual Report 24-012 § 2.2</a>).</li>
+<li><strong>Winter storage:</strong> The MBI found that Titan sat uncovered in a parking lot in St. John&rsquo;s from July 2022 to February 2023, through multiple freeze and thaw cycles (<a href="https://media.defense.gov/2025/Aug/05/2003773004/-1/-1/0/SUBMERSIBLE%20TITAN%20MBI%20REPORT%20(04AUG2025).PDF" target="_blank" rel="noopener noreferrer">MBI Report § 5.20</a>). An NTSB factual report describes it as &ldquo;left on the pier, outside, covered with a tarp&rdquo; (<a href="https://data.ntsb.gov/Docket/Document/docBLOB?ID=19166738&amp;FileExtension=pdf&amp;FileName=Factual%20Report%20-%20Titan%20-%20Operations-Rel.pdf" target="_blank" rel="noopener noreferrer">NTSB Nautical Operations Factual Report § 1.5</a>). Both agree it was stored&nbsp;outdoors.</li>
+<li><strong>Towing:</strong> In 2023 Titan was towed on its launch platform more than 2,900 nautical miles. The NTSB identified both freeze and thaw cycles and towing loads as possible sources of the later damage, and noted that OceanGate &ldquo;did not study the effects of vibrations and impulse loads on the Titan&rdquo; (<a href="https://data.ntsb.gov/Docket/Document/docBLOB?ID=19420353&amp;FileExtension=pdf&amp;FileName=MIR2536-Rel.pdf" target="_blank" rel="noopener noreferrer">NTSB Report § 2.2</a>).</li>
+<li><strong>Dive 87, June 12, 2023:</strong> During recovery, swells lifted Titan&rsquo;s bow and slammed it down onto the metal platform repeatedly for about 45 to 60 minutes. &ldquo;OceanGate did not file an incident report related to the Dive 87 malfunctions&rdquo; (<a href="https://media.defense.gov/2025/Aug/05/2003773004/-1/-1/0/SUBMERSIBLE%20TITAN%20MBI%20REPORT%20(04AUG2025).PDF" target="_blank" rel="noopener noreferrer">MBI Report §§ 4.38.37 to 4.38.43</a>).</li>
+<li><strong>Dive 88, June 18, 2023:</strong> At 10:47:02 a.m., at 3,341 meters, Titan sent &ldquo;dropped two wts.&rdquo; The MBI places the implosion at 10:47:09 a.m. (<a href="https://media.defense.gov/2025/Aug/05/2003773004/-1/-1/0/SUBMERSIBLE%20TITAN%20MBI%20REPORT%20(04AUG2025).PDF" target="_blank" rel="noopener noreferrer">MBI Report § 4.1.49 and Executive Summary</a>). The NTSB recovered nothing from the onboard computers: &ldquo;No data was recovered from the compressed mass&rdquo; (<a href="https://data.ntsb.gov/Docket/Document/docBLOB?ID=19169363&amp;FileExtension=pdf&amp;FileName=DCA23FM036%20Electronic%20Devices3_party%20review-Rel.pdf" target="_blank" rel="noopener noreferrer">NTSB Electronic Devices Factual Report, p. 8</a>).</li>
+</ul>
+<h3>The&nbsp;lawsuit</h3>
+<p>Richard Ortoli, administrator of the estate, filed suit in King County Superior Court on August 6, 2024 against OceanGate, the Estate of R.S. Rush III, Tony Nissen, Electroimpact, Janicki Industries, and Hydrospace Group. The complaint pleads negligence, gross negligence, and wrongful death under general maritime law; Jones Act negligence; unseaworthiness; products liability under general maritime law and the Washington Product Liability Act; Washington wrongful death; and pre-death pain and suffering (<a href="https://cdn.geekwire.com/wp-content/uploads/2024/08/OceanGate-Complaint.pdf" target="_blank" rel="noopener noreferrer">Complaint ¶¶ 12.6 to 13.1</a>).</p>
+<p>The complaint alleges that the occupants knew they were going to die, that the monitoring system &ldquo;would have alerted the crew that the carbon-fiber hull was cracking,&rdquo; and that the crew dropped weights to abort (<a href="https://cdn.geekwire.com/wp-content/uploads/2024/08/OceanGate-Complaint.pdf" target="_blank" rel="noopener noreferrer">Complaint ¶¶ 5.57, 5.58</a>). The MBI found death instantaneous. OceanGate employees told the MBI that dropping two weights at that depth &ldquo;was likely done to slow the TITAN&rsquo;s descent as it approached the seafloor&rdquo; (<a href="https://media.defense.gov/2025/Aug/05/2003773004/-1/-1/0/SUBMERSIBLE%20TITAN%20MBI%20REPORT%20(04AUG2025).PDF" target="_blank" rel="noopener noreferrer">MBI Report § 4.1.54.2</a>).</p>
+<p>Janicki Industries removed the case to federal court. On January 31, 2025, Judge Lauren King remanded it. The order records Janicki&rsquo;s position that Mr. Nargeolet was an &ldquo;unpaid passenger,&rdquo; and holds: &ldquo;Given these indicia of selection, control, and compensation, Ortoli has stated a possible Jones Act claim against OceanGate&rdquo; (<a href="https://www.brownsims.com/assets/htmldocuments/uploads/2025/March%202025/Ortoliv.Oceangate.pdf" target="_blank" rel="noopener noreferrer">Order Granting Motion to Remand, pp. 8 to 10</a>). A possible claim is a pleading standard. The order does not decide whether he was a&nbsp;seaman.</p>
+<p>On July 24, 2026, Philadelphia Indemnity Insurance Co. sued the OceanGate Foundation and the estate administrator, asserting that its policies did not cover an incident in international waters (<a href="https://news.bloomberglaw.com/insurance/tokio-marine-unit-sues-oceangate-over-titan-submersible-disaster" target="_blank" rel="noopener noreferrer">Bloomberg Law, July 27, 2026</a>). It voluntarily dismissed that suit without prejudice in October 2026 (<a href="https://news.bloomberglaw.com/insurance/tokio-marine-insurer-ends-suit-over-titan-submersible-disaster" target="_blank" rel="noopener noreferrer">Bloomberg Law, October 28, 2026</a>). As of October 2026, public reporting found no trial date, ruling on the merits, or settlement in the estate&rsquo;s case (<a href="https://settlementinsight.com/oceangate-lawsuit" target="_blank" rel="noopener noreferrer">Settlement Insight</a>).</p>
+<h3>Evidence and admissibility&nbsp;issues</h3>
+<p>Two statutes limit the use of the government reports. Under 46 U.S.C. § 6308, no part of a marine casualty investigation report, &ldquo;including findings of fact, opinions, recommendations, deliberations, or conclusions, shall be admissible as evidence or subject to discovery in any civil or administrative proceedings&rdquo; (<a href="https://www.law.cornell.edu/uscode/text/46/6308" target="_blank" rel="noopener noreferrer">46 U.S.C. § 6308</a>). Under 49 U.S.C. § 1154(b), &ldquo;No part of a report of the Board, related to an accident or an investigation of an accident, may be admitted into evidence or used in a civil action for damages resulting from a matter mentioned in the report&rdquo; (<a href="https://www.law.cornell.edu/uscode/text/49/1154" target="_blank" rel="noopener noreferrer">49 U.S.C. § 1154</a>).</p>
+<p>The NTSB&rsquo;s regulation treats its factual reports differently: &ldquo;The Board does not object to, and there is no statutory bar to, admission in litigation of factual accident reports. In the case of a major investigation, group chairman factual reports are factual accident reports&rdquo; (<a href="https://www.law.cornell.edu/cfr/text/49/835.2" target="_blank" rel="noopener noreferrer">49 C.F.R. § 835.2</a>). The MBI exhibits filed in the NTSB public docket carry the § 6308 language on every page. Counsel should determine whether the same company records can be obtained directly from the parties, and how the court will treat the stamped&nbsp;copies.</p>
+<p>The NTSB public docket for this investigation lists 68 items, including laboratory and operations factual reports, interview records, OceanGate&rsquo;s dive and maintenance log, and the MBI hearing transcripts (<a href="https://data.ntsb.gov/Docket/?NTSBNumber=DCA23FM036" target="_blank" rel="noopener noreferrer">NTSB docket DCA23FM036</a>). The investigations disagree on several details: how Titan was stored, whether OceanGate graphed its strain data after each dive, and the rating of the first acrylic window. Chart each conflict against the underlying record rather than choosing one agency&rsquo;s&nbsp;version.</p>
+<h3>Questions the public record leaves&nbsp;open</h3>
+<ul>
+<li><strong>Status aboard:</strong> The MBI lists Mr. Nargeolet&rsquo;s role as &ldquo;Content Expert&rdquo; and states that on Dive 80 an unnamed &ldquo;TITANIC content expert who was not an employee of OceanGate nor a qualified pilot&rdquo; was operating Titan (<a href="https://media.defense.gov/2025/Aug/05/2003773004/-1/-1/0/SUBMERSIBLE%20TITAN%20MBI%20REPORT%20(04AUG2025).PDF" target="_blank" rel="noopener noreferrer">MBI Report §§ 3, 5.13</a>). OceanGate&rsquo;s maintenance log lists &ldquo;PH Nargeolet&rdquo; in its &ldquo;Performed By&rdquo; column for several June 2022 tasks (<a href="https://data.ntsb.gov/Docket/Document/docBLOB?ID=18927408&amp;FileExtension=pdf&amp;FileName=CG-052%20OceanGate%20Dive%20and%20Maintenance%20Log_Redacted-Rel.pdf" target="_blank" rel="noopener noreferrer">MBI exhibit CG-052, pp. 16 to 17</a>). Seaman status, employment, and the governing death remedy turn on evidence not yet&nbsp;public.</li>
+<li><strong>Disclosure:</strong> The waiver quoted in the complaint describes &ldquo;an experimental submersible vessel that has not been approved or certified by any regulatory body&rdquo; (<a href="https://cdn.geekwire.com/wp-content/uploads/2024/08/OceanGate-Complaint.pdf" target="_blank" rel="noopener noreferrer">Complaint ¶ 5.53</a>). After Dive 80, the people aboard were told the bang &ldquo;was thought to be the Titan&rsquo;s fuselage shifting in the carriage&rdquo; (<a href="https://data.ntsb.gov/Docket/Document/docBLOB?ID=19166738&amp;FileExtension=pdf&amp;FileName=Factual%20Report%20-%20Titan%20-%20Operations-Rel.pdf" target="_blank" rel="noopener noreferrer">NTSB Nautical Operations Factual Report § 1.5</a>). What Mr. Nargeolet knew of the Dive 80 data, the storage, and Dive 87 is&nbsp;unresolved.</li>
+<li><strong>Pre-death awareness:</strong> No recording of the final minutes is known. Any finding on awareness would require pathology and acoustic evidence beyond the published&nbsp;reports.</li>
+<li><strong>Added damage:</strong> The NTSB attributes part of the damage to an event of unknown origin after Dive 82. Which event, or combination of events, caused it remains&nbsp;open.</li>
+<li><strong>Other defendants:</strong> The MBI found that &ldquo;it is unlikely that the acrylic window itself caused the implosion&rdquo; (<a href="https://media.defense.gov/2025/Aug/05/2003773004/-1/-1/0/SUBMERSIBLE%20TITAN%20MBI%20REPORT%20(04AUG2025).PDF" target="_blank" rel="noopener noreferrer">MBI Report § 5.5</a>). The roles of the hull fabricators and the specifications they worked to require engineering review of the manufacturing&nbsp;record.</li>
+</ul>
+<h3>Lessons for other dive and vessel&nbsp;cases</h3>
+<ul>
+<li><strong>Request incident records early:</strong> Ask for incident reports, squawk lists, and the maintenance log at the start. Compare each unusual event with what the records show was inspected&nbsp;afterward.</li>
+<li><strong>Get the raw data:</strong> Plots and summaries show what someone chose to graph. Request raw sensor files, the software that read them, and who reviewed them and&nbsp;when.</li>
+<li><strong>Map every investigation:</strong> Coast Guard, NTSB, and foreign safety boards may each investigate. Identify the statutory limits on each report and the factual material in its&nbsp;docket.</li>
+<li><strong>Check certification claims:</strong> The American Bureau of Shipping told investigators that &ldquo;The ABS Underwater Rules do not permit the use of carbon fiber composites for PVHOs&rdquo; (pressure vessels for human occupancy) (<a href="https://data.ntsb.gov/Docket/Document/docBLOB?ID=18928815&amp;FileExtension=pdf&amp;FileName=CG-063%20ABS%20TITAN%20Inquiry%20Responses_Redacted-Rel.pdf" target="_blank" rel="noopener noreferrer">MBI exhibit CG-063</a>). Confirm what any classification or certification actually&nbsp;covered.</li>
+<li><strong>Use the operator&rsquo;s own manual:</strong> OceanGate&rsquo;s safety manual stated: &ldquo;NO JOB IS SO IMPORTANT THAT WE CANNOT TAKE THE TIME TO DO IT SAFELY&rdquo; (<a href="https://archive.org/download/uscg-titan-submersible-hearings/Testimony%20Media/CG-027%20HEALTH%2C%20SAFETY%20AND%20ENVIRONMENT%20%28HSE%29%20MANUAL_REDACTED.pdf" target="_blank" rel="noopener noreferrer">OceanGate HSE Manual, MBI exhibit CG-027, p. 2</a>). Compare written procedures with practice, event by&nbsp;event.</li>
+<li><strong>Examine the support vessel:</strong> On the relationship between the support ship&rsquo;s operator and OceanGate, the TSB found: &ldquo;neither group reviewed the other group&rsquo;s procedures, and no bridging document was developed&rdquo; (<a href="https://www.tsb.gc.ca/eng/medias-media/fiches-facts/m23a0169/m23a0169-20260617-02.html" target="_blank" rel="noopener noreferrer">TSB safety communications, M23A0169</a>).</li>
+</ul>
+</section>
+<section class="page" id="ch15"><p class="chapnum">Chapter&nbsp;15</p><h2 class="chap">Causation, Physics &amp; the Science of&nbsp;Drowning</h2><hr class="chap-rule">
 <p class="lead">Causation analysis examines the relationships among the event, injury, conduct, and proposed safeguards. Medical, physical, operational, and legal questions require distinct support. More than one factor may contribute, and an incomplete record may prevent a confident allocation of their&nbsp;effects.</p>
 
 <h3>The Physiological Sequence of&nbsp;Drowning</h3>
@@ -1174,7 +1231,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
 <p>Explain the reasoning in terms a non-specialist can follow. Use calculations, diagrams, or analogies only where they accurately represent the evidence and assumptions. A quantitative opinion is not inherently more reliable than a well-supported qualitative&nbsp;one.</p>
 <p>Keep demonstratives within the support available for the underlying opinion. Identify uncertainty and illustrative elements. Clear presentation cannot cure an unsupported assumption or guarantee&nbsp;admissibility.</p>
 </section>
-<section class="page" id="ch15"><p class="chapnum">Chapter&nbsp;15</p><h2 class="chap">Expert-Witness&nbsp;Strategy</h2><hr class="chap-rule">
+<section class="page" id="ch16"><p class="chapnum">Chapter&nbsp;16</p><h2 class="chap">Expert-Witness&nbsp;Strategy</h2><hr class="chap-rule">
 <p class="lead">Expert planning should identify the disputed questions, qualifications required, evidence needed, and disclosure obligations. Reassess those needs as the investigation&nbsp;develops.</p>
 
 <h3>Early consultation and&nbsp;preservation</h3>
@@ -1227,7 +1284,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
 <p>An expert report should identify each opinion, its factual basis, methods, assumptions, and limitations. Explain the treatment of relevant alternatives and any remaining disagreement. Compliance with reporting requirements does not itself satisfy every admissibility condition. <a href="https://law.justia.com/codes/us/title-28/appendix/federal-rules-of-evidence/content-1308/rule-702/" target="_blank" rel="noopener noreferrer">Federal Rule of Evidence 702, amended 2023</a>.</p>
 <p>Weak reports share recurring flaws: conclusions without shown reasoning, facts assumed rather than established, no consideration of alternatives, and overstatement beyond what the data support. Each is an opening for exclusion or impeachment. Fix them in the drafting, not at the hearing, another reason to engage the expert early enough to build the analysis properly rather than assemble it on the eve&nbsp;of&nbsp;disclosure.</p>
 </section>
-<section class="page" id="ch16"><p class="chapnum">Chapter&nbsp;16</p><h2 class="chap">Damages &amp; Case&nbsp;Value</h2><hr class="chap-rule">
+<section class="page" id="ch17"><p class="chapnum">Chapter&nbsp;17</p><h2 class="chap">Damages &amp; Case&nbsp;Value</h2><hr class="chap-rule">
 <p class="lead">Case valuation requires analysis of liability, causation, available damages, defenses, proof, litigation cost, and collectability. These considerations interact; none alone supplies a dependable&nbsp;value.</p>
 
 <h3>Wrongful-Death Damages: Maritime Versus State&nbsp;Court</h3>
@@ -1264,7 +1321,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
 <p>Identify the responsible entities, insurance, exclusions, limits, endorsements, and other available assets. Coverage and collectability affect practical recovery but do not establish an entity’s legal responsibility. Distinguish a potential source of payment from a supported claim against that&nbsp;party.</p>
 <p>Consider recoverable damages and collectability with the merits, investigation costs, and client’s objectives. Limited coverage or a disputed causal theory may affect the assessment without supplying a universal accept-or-decline&nbsp;rule.</p>
 </section>
-<section class="page" id="ch17"><p class="chapnum">Chapter&nbsp;17</p><h2 class="chap">Discovery Checklist &amp; Deposition&nbsp;Outlines</h2><hr class="chap-rule">
+<section class="page" id="ch18"><p class="chapnum">Chapter&nbsp;18</p><h2 class="chap">Discovery Checklist &amp; Deposition&nbsp;Outlines</h2><hr class="chap-rule">
 <p class="lead">Adapt discovery to the alleged mechanisms, competing explanations, and governing rules. Seek evidence of actual conditions and conduct, including evidence inconsistent with the requesting party’s&nbsp;theory.</p>
 
 <h3>Plaintiff Discovery&nbsp;Checklist</h3>
@@ -1475,7 +1532,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
 </ul>
 <p>State the requested preservation steps and reserve appropriate remedies if evidence is lost. Counsel should assess duties independently of the letter and follow up on time-sensitive items. No letter guarantees preservation or the viability of a&nbsp;claim.</p>
 </section>
-<section class="page" id="ch18"><p class="chapnum">Chapter&nbsp;18</p><h2 class="chap">Case Acceptance &amp;&nbsp;Triage</h2><hr class="chap-rule">
+<section class="page" id="ch19"><p class="chapnum">Chapter&nbsp;19</p><h2 class="chap">Case Acceptance &amp;&nbsp;Triage</h2><hr class="chap-rule">
 <p class="lead">Evaluate the evidence, unresolved questions, legal requirements, deadlines, likely costs, and potential recovery before accepting or declining a matter. An initial assessment should distinguish missing information from evidence that affirmatively undermines a&nbsp;claim.</p>
 
 <h3>Issues requiring further causation&nbsp;assessment</h3>
@@ -1530,7 +1587,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
 
 <p>The engagement should define responsibilities without requiring a preferred conclusion. Check the applicable ethical, discovery, and disclosure rules separately. A well-drafted agreement does not guarantee compliance in practice, admissibility, or&nbsp;credibility.</p>
 </section>
-<section class="page" id="ch19"><p class="chapnum">Chapter&nbsp;19</p><h2 class="chap">What to Expect from the&nbsp;Investigation</h2><hr class="chap-rule">
+<section class="page" id="ch20"><p class="chapnum">Chapter&nbsp;20</p><h2 class="chap">What to Expect from the&nbsp;Investigation</h2><hr class="chap-rule">
 <p class="lead">An investigation should document the evidence obtained, methods used, changes to the scene, and limits of the resulting analysis. Its scope and sequence depend on the incident, immediate hazards, access, and preservation&nbsp;needs.</p>
 
 <h3>Preservation&nbsp;priorities</h3>
@@ -1580,6 +1637,10 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
 <h4>Death on the High Seas Act (46 U.S.C. &sect; 30301 et&nbsp;seq.)</h4>
 <p>DOHSA, 46 U.S.C. § 30301 et seq., may govern qualifying deaths on the high seas. Determine geographic coverage, claimant status, applicable exceptions, and available damages before applying its pecuniary-loss&nbsp;provisions.</p>
 
+<h4>Marine casualty report bar (46 U.S.C. &sect;&nbsp;6308)</h4>
+<p>Provides that no part of a Coast Guard marine casualty investigation report, including findings of fact, opinions, recommendations, deliberations, or conclusions, is admissible as evidence or subject to discovery in any civil or administrative proceeding. Determine which documents are the report and which are underlying records obtainable from the parties. <a href="https://www.law.cornell.edu/uscode/text/46/6308" target="_blank" rel="noopener noreferrer">46 U.S.C. &sect; 6308</a>.</p>
+<h4>NTSB report bar (49 U.S.C. &sect;&nbsp;1154(b))</h4>
+<p>Bars admission or use of any part of a Board report in a civil action for damages resulting from a matter mentioned in the report. The NTSB&rsquo;s regulation, 49 C.F.R. &sect; 835.2, states that there is no statutory bar to admission of factual accident reports, including group chairman factual reports in a major investigation. <a href="https://www.law.cornell.edu/uscode/text/49/1154" target="_blank" rel="noopener noreferrer">49 U.S.C. &sect; 1154</a>; <a href="https://www.law.cornell.edu/cfr/text/49/835.2" target="_blank" rel="noopener noreferrer">49 C.F.R. &sect;&nbsp;835.2</a>.</p>
 <h4>Virginia Graeme Baker Pool and Spa Safety Act&nbsp;(2007)</h4>
 <p>Review the Virginia Graeme Baker Act, 15 U.S.C. 8001 to 8008, and the applicable implementing regulation. Confirm the drain configuration, cover certification, service life, and any required additional protection. A compliance assessment and a causal opinion address different&nbsp;questions.</p>
 
@@ -1597,16 +1658,16 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
 
 <h4>NFPA 303, Fire Protection Standard for Marinas and&nbsp;Boatyards</h4>
 <p>NFPA 303 addresses marina and boatyard safety, including electrical systems, inspection, and maintenance. Determine the relevant edition, adoption, and provisions, then compare the evidence with those requirements. An alleged departure requires a separate causal&nbsp;analysis.</p>
-<aside class="box box-check"><p class="box-h">Statute&nbsp;Quick-Reference</p><ul><li>Jones Act: 46 U.S.C.&nbsp;&sect;&nbsp;30104.</li><li>LHWCA: 33 U.S.C. &sect; 901&nbsp;et&nbsp;seq.</li><li>DOHSA: 46 U.S.C. &sect; 30301&nbsp;et&nbsp;seq.</li><li>Virginia Graeme Baker Act: 2007&nbsp;(drain&nbsp;entrapment).</li><li>NEC / NFPA 70: Articles 555,&nbsp;553,&nbsp;680.</li><li>NFPA 303: marina&nbsp;fire/electrical&nbsp;safety.</li><li>Model Aquatic Health Code, 5th Edition (2024): clarity 5.7.6; lighting 4.6.1 and 5.6.1; glare 4.6.1.8, 5.6.1.2; surveillance zones 6.3.3.1.1;&nbsp;closure&nbsp;6.6.3.1.</li><li>Drain covers: ANSI/APSP/ICC-16 2017 via 16&nbsp;C.F.R.&nbsp;1450.3.</li><li>Clarity by state: Florida 64E-9.004; Texas 25 TAC 265.193(e); New York 10 NYCRR 6-1.19(d)(2); California 22&nbsp;CCR&nbsp;65527.</li><li>Lighting by state: New York 10 NYCRR 6-1.29 item 7; Florida Building Code 454; California Building&nbsp;Code&nbsp;3115B.</li><li>Always confirm the current text and the edition applicable to&nbsp;your&nbsp;facts.</li></ul></aside>
+<aside class="box box-check"><p class="box-h">Statute&nbsp;Quick-Reference</p><ul><li>Jones Act: 46 U.S.C.&nbsp;&sect;&nbsp;30104.</li><li>LHWCA: 33 U.S.C. &sect; 901&nbsp;et&nbsp;seq.</li><li>DOHSA: 46 U.S.C. &sect; 30301&nbsp;et&nbsp;seq.</li><li>Marine casualty report bar: 46 U.S.C.&nbsp;&sect;&nbsp;6308.</li><li>NTSB report bar: 49 U.S.C.&nbsp;&sect;&nbsp;1154(b); 49 C.F.R.&nbsp;&sect;&nbsp;835.2.</li><li>Virginia Graeme Baker Act: 2007&nbsp;(drain&nbsp;entrapment).</li><li>NEC / NFPA 70: Articles 555,&nbsp;553,&nbsp;680.</li><li>NFPA 303: marina&nbsp;fire/electrical&nbsp;safety.</li><li>Model Aquatic Health Code, 5th Edition (2024): clarity 5.7.6; lighting 4.6.1 and 5.6.1; glare 4.6.1.8, 5.6.1.2; surveillance zones 6.3.3.1.1;&nbsp;closure&nbsp;6.6.3.1.</li><li>Drain covers: ANSI/APSP/ICC-16 2017 via 16&nbsp;C.F.R.&nbsp;1450.3.</li><li>Clarity by state: Florida 64E-9.004; Texas 25 TAC 265.193(e); New York 10 NYCRR 6-1.19(d)(2); California 22&nbsp;CCR&nbsp;65527.</li><li>Lighting by state: New York 10 NYCRR 6-1.29 item 7; Florida Building Code 454; California Building&nbsp;Code&nbsp;3115B.</li><li>Always confirm the current text and the edition applicable to&nbsp;your&nbsp;facts.</li></ul></aside>
 <h3>Quick-Start Checklist for the New Aquatic&nbsp;File</h3>
 <p>Use the following checklist to identify urgent tasks and assign responsibility. Adapt it to the actual evidence, safety needs, and deadlines; no general list ensures that every preservation risk has been&nbsp;addressed.</p>
 <ol class="q">
-<li>Send preservation letters the same day to every entity with possible control of the evidence, itemizing the physical items, data, and records to be preserved (see&nbsp;Chapter&nbsp;17).</li>
+<li>Send preservation letters the same day to every entity with possible control of the evidence, itemizing the physical items, data, and records to be preserved (see&nbsp;Chapter&nbsp;18).</li>
 <li>Identify the case family (open water, pool/spa, SCUBA, ESD, boating, personal watercraft, maritime, cruise, resort) to determine the governing standards&nbsp;and&nbsp;defendants.</li>
 <li>For maritime matters, run the jurisdiction and choice-of-law analysis before choosing any theory; for cruise matters, read the ticket contract and calendar its&nbsp;deadlines&nbsp;immediately.</li>
 <li>Secure volatile data: download the dive computer, capture vessel logs, and lock down surveillance video before it&nbsp;is&nbsp;overwritten.</li>
 <li>Sequester the physical evidence unserviced; for SCUBA, capture a sealed residual-gas sample before the tank&nbsp;is&nbsp;touched.</li>
-<li>Obtain an early expert assessment of technical questions and missing evidence, without requiring a final causation opinion at intake (see Chapters 14 and&nbsp;15).</li>
+<li>Obtain an early expert assessment of technical questions and missing evidence, without requiring a final causation opinion at intake (see Chapters 15 and&nbsp;16).</li>
 <li>For suspected electrical involvement, coordinate documentation and evidence preservation with qualified electrical personnel and immediate hazard&nbsp;isolation.</li>
 <li>Map the corporate structure and insurance to assess collectability before investing in&nbsp;full&nbsp;workup.</li>
 <li>Analyze the damages regime (state vs. maritime vs. DOHSA) to confirm the case is&nbsp;economically&nbsp;viable.</li>
@@ -1645,6 +1706,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
 <dt>Instinctive drowning response</dt><dd>A description of observed behavior during difficulty maintaining the airway above water. It is not a universal sequence or an individual timing rule.</dd>
 <dt>Laryngospasm</dt><dd>Involuntary closure of the larynx. Do not assume that it occurred or persisted for a particular interval without appropriate medical support.</dd>
 <dt>Maintenance and&nbsp;cure</dt><dd>A seaman&rsquo;s no-fault right to living expenses and medical care until maximum&nbsp;medical&nbsp;improvement.</dd>
+<dt>Classification society</dt><dd>A private organization, such as the American Bureau of Shipping, that sets rules for vessel design and construction and surveys vessels against them. Confirm what any classification actually&nbsp;covered.</dd>
+<dt>Delamination</dt><dd>Separation between layers of a composite laminate. It can reduce strength and may not be visible from the&nbsp;outside.</dd>
+<dt>Pressure vessel for human occupancy (PVHO)</dt><dd>A pressure vessel that encloses people, such as a submersible hull or a hyperbaric chamber, governed in the United States by the ASME PVHO-1&nbsp;standard.</dd>
 <dt>Seaman&nbsp;status</dt><dd>The threshold requirement for a Jones Act claim; a substantial connection, in duration and nature, to a vessel in navigation&nbsp;(Chandris&nbsp;test).</dd>
 <dt>Unseaworthiness</dt><dd>A vessel owner&rsquo;s non-delegable, near-strict-liability duty to provide a vessel and crew reasonably fit for their&nbsp;intended&nbsp;use.</dd>
 <dt>Virginia Graeme Baker Act</dt><dd>Federal pool and spa anti-entrapment law. Additional-system requirements depend on drain configuration; apply the statute and regulation to the actual installation.</dd>
@@ -1677,6 +1741,14 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
   <p style="margin:1rem 0 0;color:#c8d3de;">Retention inquiries are welcome from plaintiff and defense counsel. An initial consultation can identify the scope of the assignment, time-sensitive evidence, and the information needed for further&nbsp;evaluation.</p>
 </div>
 </section>
+<footer class="book-footer" id="version">
+<p><strong>Version 3.1</strong>, November 27,&nbsp;2026.</p>
+<p>Changelog:</p>
+<ul>
+<li>3.1, November 27, 2026: adds Chapter 14, The Titan Submersible: Federal Findings and the Nargeolet Lawsuit; renumbers former Chapters 14 through 19 as 15 through 20; adds the 46 U.S.C. &sect; 6308 and 49 U.S.C. &sect; 1154(b) report bars and three glossary terms to the Appendix; adds book&nbsp;search.</li>
+<li>3.0, September 30, 2026: expanded watercraft edition with causation and evidence&nbsp;review.</li>
+</ul>
+</footer>
 </div>
 <script>
 (function(){
@@ -1708,6 +1780,25 @@ a:focus-visible,button:focus-visible{outline:3px solid #c9963a;outline-offset:4p
   function setTheme(){document.documentElement.dataset.theme=dark?'dark':'light';theme.textContent=dark?'Light reading mode':'Dark reading mode';}
   theme.onclick=function(){dark=!dark;setTheme();};setTheme();
   panel.addEventListener('click',function(e){if(e.target.tagName==='A')close();});
+})();
+</script>
+<script>
+(function(){
+  var q=document.getElementById('bsq'),cnt=document.getElementById('bscount'),hits=[],cur=-1,t;
+  var root=document.querySelector('section.page')?document.querySelector('section.page').parentNode:document.body;
+  function clear(){hits.forEach(function(m){var p=m.parentNode;if(!p)return;p.replaceChild(document.createTextNode(m.textContent),m);p.normalize();});hits=[];cur=-1;}
+  function run(){
+    clear();var term=q.value.trim();if(term.length<2){cnt.textContent='';return;}
+    var lt=term.toLowerCase(),secs=root.querySelectorAll('section.page'),nodes=[];
+    secs.forEach(function(sec){var w=document.createTreeWalker(sec,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var e=n.parentNode;if(!e||/^(SCRIPT|STYLE)$/.test(e.nodeName))return NodeFilter.FILTER_REJECT;return n.nodeValue.toLowerCase().indexOf(lt)>-1?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_SKIP;}});var n;while(n=w.nextNode())nodes.push(n);});
+    nodes.forEach(function(n){var v=n.nodeValue,lv=v.toLowerCase(),i=0,j,f=document.createDocumentFragment();while((j=lv.indexOf(lt,i))>-1){f.appendChild(document.createTextNode(v.slice(i,j)));var m=document.createElement('mark');m.className='bhit';m.textContent=v.slice(j,j+term.length);f.appendChild(m);hits.push(m);i=j+term.length;}f.appendChild(document.createTextNode(v.slice(i)));n.parentNode.replaceChild(f,n);});
+    if(!hits.length){cnt.textContent='No matches';return;}go(0);
+  }
+  function go(i){if(!hits.length)return;if(cur>-1)hits[cur].classList.remove('cur');cur=(i+hits.length)%hits.length;var m=hits[cur];m.classList.add('cur');cnt.textContent=(cur+1)+' of '+hits.length;var y=m.getBoundingClientRect().top+window.pageYOffset-120;window.scrollTo({top:y,behavior:'smooth'});}
+  q.addEventListener('input',function(){clearTimeout(t);t=setTimeout(run,250);});
+  q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();if(!hits.length)run();else go(cur+(e.shiftKey?-1:1));}});
+  document.getElementById('bsnext').onclick=function(){go(cur+1);};
+  document.getElementById('bsprev').onclick=function(){go(cur-1);};
 })();
 </script>
 </body>
