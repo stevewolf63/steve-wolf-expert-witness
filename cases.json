@@ -2,6 +2,26 @@
   {
     "role": "defense",
     "types": [
+      "firearms"
+    ],
+    "injury": "Murder Case",
+    "matter": "State of Georgia v. Karanji Reese · Firearms & ballistics · Atlanta, GA",
+    "featured": false,
+    "categoryVersion": 2
+  },
+  {
+    "role": "plaintiff",
+    "types": [
+      "explosives"
+    ],
+    "injury": "Fireworks-related injury",
+    "matter": "Kuzniar v. Braun · Fireworks · Wayne County Circuit Court, MI",
+    "featured": false,
+    "categoryVersion": 2
+  },
+  {
+    "role": "defense",
+    "types": [
       "firearms",
       "other"
     ],
