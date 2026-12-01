@@ -1618,13 +1618,32 @@ img,video,iframe,table{max-width:100%}
 <meta content="7 days" name="revisit-after"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://stevewolfexpertwitness.com/#firearms-gun-safety-expert-witness-service","name":"Firearms Expert Witness and Gun Safety Expert","serviceType":["Firearms expert witness","Gun safety expert","Shooting incident expert witness","Gun range safety expert","On-set firearms safety expert"],"provider":{"@type":"Person","name":"Steve Wolf","url":"https://stevewolfexpertwitness.com/","telephone":"+1-512-653-9653","email":"Steve@SteveWolfExpertWitness.com"},"areaServed":{"@type":"Country","name":"United States"},"audience":{"@type":"Audience","audienceType":"attorneys, trial lawyers, personal injury lawyers"},"description":"Nationwide firearms expert witness and gun safety expert services for attorneys handling shooting incidents, gun range injuries, on-set firearms cases, negligent firearm handling, causation, accepted safety practice, demonstratives, reports, deposition, and trial testimony.","url":"https://stevewolfexpertwitness.com/#firearms-expert-witness"}</script>
 <meta name="publication-catalog-version" content="2026-09-17.1">
+<style>
+.nav-dd{position:relative}
+.nav-dd-btn{background:none;border:0;cursor:pointer;padding:0;color:var(--slate);font:inherit;font-size:.72rem;font-weight:500;letter-spacing:.095em;text-transform:uppercase;line-height:1;white-space:nowrap;display:flex;align-items:center;gap:.4em;transition:color .2s}
+.nav-dd-btn:hover,.nav-dd.open .nav-dd-btn{color:var(--gold)}
+.nav-dd-caret{width:.42em;height:.42em;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-.15em) rotate(45deg);transition:transform .2s}
+.nav-dd.open .nav-dd-caret{transform:translateY(.1em) rotate(-135deg)}
+.nav-dd-menu{display:none;position:absolute;top:calc(100% + 1rem);left:50%;transform:translateX(-50%);min-width:17rem;list-style:none;margin:0;padding:.45rem 0;background:rgba(10,22,40,.98);border:1px solid rgba(201,150,58,.22);border-radius:3px;box-shadow:0 18px 40px rgba(0,0,0,.45);z-index:120}
+.nav-dd.open .nav-dd-menu{display:block}
+.nav-dd-menu li{display:block}
+.nav-links .nav-dd-menu a{display:block;padding:.62rem 1.1rem;font-size:.74rem;letter-spacing:.06em;white-space:nowrap}
+.nav-links .nav-dd-menu li:last-child a{border-top:1px solid rgba(201,150,58,.14);margin-top:.3rem;color:var(--gold)}
+@media(hover:hover) and (min-width:921px){.nav-dd:hover .nav-dd-menu{display:block}}
+@media(max-width:920px){
+ .nav-links .nav-dd{flex-direction:column;align-items:stretch}
+ .nav-dd-btn{width:100%;justify-content:space-between;padding:.9rem 1.4rem;font-size:.78rem;border-bottom:1px solid rgba(201,150,58,.07)}
+ .nav-dd-menu{position:static;transform:none;min-width:0;border:0;border-radius:0;box-shadow:none;padding:0;background:rgba(201,150,58,.04)}
+ .nav-links .nav-dd-menu a{padding:.8rem 2.2rem;font-size:.78rem;white-space:normal}
+}
+</style>
 </head><body>
 <!-- ===== MEDIA TICKER ===== -->
 <nav>
 <a class="nav-logo" href="#">Steve Wolf</a>
 <button aria-controls="navLinks" aria-expanded="false" aria-label="Open menu" class="nav-toggle" type="button"><span></span><span></span><span></span></button>
 <ul class="nav-links" id="navLinks">
-<li><a href="#about">About</a></li><li><a href="#cases">Cases</a></li><li><a href="#testimonials">Testimonials</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#film">Film &amp; TV</a></li><li><a href="#media-coverage">Media</a></li><li><a href="#books">Books</a></li><li><a href="#specialties">Specialties</a></li><li><a href="#faq">FAQ</a></li><li><a class="nav-phone" href="tel:+15126539653">(512) 653-9653</a></li><li><a class="nav-cta" href="#contact">Retain Steve</a></li></ul>
+<li><a href="#about">About</a></li><li><a href="#cases">Cases</a></li><li><a href="#testimonials">Testimonials</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#film">Film &amp; TV</a></li><li><a href="#media-coverage">Media</a></li><li><a href="#books">Books</a></li><li class="nav-dd"><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="caseTypeMenu">Case Types<span class="nav-dd-caret" aria-hidden="true"></span></button><ul class="nav-dd-menu" id="caseTypeMenu"><li><a href="#firearms-expert-witness">Firearms, Shootings &amp; Gun Ranges</a></li><li><a href="#pyrotechnics-expert-witness">Pyrotechnics, Fireworks &amp; Explosions</a></li><li><a href="#stunt-expert-witness">Stunts &amp; On-Set Safety</a></li><li><a href="#climbing-gym-expert-witness">Climbing, Ropes Courses &amp; Zip Lines</a></li><li><a href="#wildfire-expert-witness">Wildfire &amp; Property Loss</a></li><li><a href="#aquatics-drowning-expert-witness">SCUBA, Drowning &amp; Maritime</a></li><li><a href="#electrocution-expert-witness">Electrocution &amp; Industrial</a></li><li><a href="#paintball-airsoft-expert-witness">Paintball &amp; Airsoft</a></li><li><a href="#specialties">All case types</a></li></ul></li><li><a href="#faq">FAQ</a></li><li><a class="nav-phone" href="tel:+15126539653">(512) 653-9653</a></li><li><a class="nav-cta" href="#contact">Retain Steve</a></li></ul>
 </nav><section class="hero">
 <div style="position:absolute;inset:0;background-image:url('/img/8aea502e4258.jpg');background-size:cover;background-position:center;filter:brightness(.62)"></div>
 <div class="hero-over"></div>
@@ -3289,4 +3308,14 @@ window.__swewCasesReady = new Promise(function(resolve){
   menu.addEventListener('click',function(e){ if(e.target.closest('a')) closeMenu(); });
   window.addEventListener('resize',function(){ if(window.innerWidth>920) closeMenu(); });
 })();
-</script><script>document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("img[data-src-from]").forEach(function(t){var s=document.querySelector('img[data-image-id="'+t.getAttribute("data-src-from")+'"]');if(s)t.src=s.getAttribute("src");});});</script></body></html>
+</script><script>document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("img[data-src-from]").forEach(function(t){var s=document.querySelector('img[data-image-id="'+t.getAttribute("data-src-from")+'"]');if(s)t.src=s.getAttribute("src");});});</script><script>
+(function(){
+  var dd=document.querySelector('.nav-dd'); if(!dd)return;
+  var b=dd.querySelector('.nav-dd-btn');
+  function set(o){dd.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');}
+  b.addEventListener('click',function(e){e.stopPropagation();set(!dd.classList.contains('open'));});
+  dd.querySelector('.nav-dd-menu').addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+  document.addEventListener('click',function(e){if(!dd.contains(e.target))set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){set(false);}});
+})();
+</script></body></html>
