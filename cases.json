@@ -451,5 +451,15 @@
     "matter": "Kopelowitz v. Oznium · UV LED lighting in a live production",
     "featured": false,
     "categoryVersion": 2
+  },
+  {
+    "role": "defense",
+    "types": [
+      "firearms"
+    ],
+    "injury": "Criminal Firearms Case",
+    "matter": "People v. Daystar Peterson · Firearm tracing and forensic evidence · Los Angeles, CA",
+    "featured": false,
+    "categoryVersion": 2
   }
 ]
