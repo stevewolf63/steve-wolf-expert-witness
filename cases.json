@@ -451,5 +451,15 @@
     "matter": "Kopelowitz v. Oznium · UV LED lighting in a live production",
     "featured": false,
     "categoryVersion": 2
+  },
+  {
+    "role": "plaintiff",
+    "types": [
+      "on-set"
+    ],
+    "injury": "On-Set Injury",
+    "matter": "Harris v. Cast and Crew LLC, et al. · On-set stunt injury during a commercial shoot",
+    "featured": false,
+    "categoryVersion": 2
   }
 ]
