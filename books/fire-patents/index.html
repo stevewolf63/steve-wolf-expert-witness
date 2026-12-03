@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Writing Patents in the Fire Space: How to Write Fire Technology Patent Applications | Steve Wolf</title>
+<meta name="description" content="A practical, methodical guide to writing patent applications for fire technology: wildfire systems, suppression hardware, fire drones, and fire analytics software. By Steve Wolf, inventor on eleven fire suppression and combustion engineering patents.">
+<meta name="keywords" content="fire technology patents, wildfire patent, fire suppression patent, how to write a patent application, provisional patent application, patent claims, fire drone patent, wildfire AI patent, USPTO filing guide, patent attorney fire industry, Steve Wolf, Wolf Safety Series">
+<meta name="author" content="Steve Wolf">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://stevewolfexpertwitness.com/books/fire-patents/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23ff1f1f'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial Black, Arial, sans-serif' font-weight='900' font-size='24' fill='%23111111'%3EPAT%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="book">
+<meta property="og:title" content="Writing Patents in the Fire Space">
+<meta property="og:description" content="A methodical, plain language guide to protecting fire technology inventions, from the first napkin sketch to a filed application at the United States Patent and Trademark Office.">
+<meta property="og:url" content="https://stevewolfexpertwitness.com/books/fire-patents/">
+<meta property="og:site_name" content="The Wolf Safety Series">
+<meta property="og:locale" content="en_US">
+<meta property="book:author" content="Steve Wolf">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Writing Patents in the Fire Space">
+<meta name="twitter:description" content="A methodical guide to writing fire technology patent applications, illustrated with real filings: wildfire AI systems, fire drones, and apparatus hardware.">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Book",
+ "name": "Writing Patents in the Fire Space",
+ "alternateName": "How to Write Fire Technology Patent Applications",
+ "bookFormat": "https://schema.org/EBook",
+ "inLanguage": "en",
+ "genre": [
+  "Intellectual Property",
+  "Fire Technology",
+  "How To Guide"
+ ],
+ "isPartOf": {
+  "@type": "BookSeries",
+  "name": "The Wolf Safety Series"
+ },
+ "about": [
+  "patent applications",
+  "fire technology",
+  "wildfire suppression",
+  "USPTO filing",
+  "patent claims drafting"
+ ],
+ "description": "A practical, methodical guide to writing patent applications for fire technology, illustrated with real fire industry filings including a wildfire artificial intelligence command system, a combustion powered fire suppression drone, and an oxygen supplementation system for fire apparatus.",
+ "author": {
+  "@type": "Person",
+  "name": "Steve Wolf",
+  "url": "https://stevewolfexpertwitness.com",
+  "email": "wolf.steve@gmail.com",
+  "telephone": "(512) 653-9653",
+  "jobTitle": "Expert Witness, Inventor, Stunt Coordinator",
+  "description": "Inventor on eleven patents in fire suppression and combustion engineering. Founder of Team Wildfire. Thirty five years of special effects, pyrotechnics, and fire safety work."
+ },
+ "@id": "https://stevewolfexpertwitness.com/books/fire-patents/#book",
+ "url": "https://stevewolfexpertwitness.com/books/fire-patents/",
+ "image": "https://stevewolfexpertwitness.com/covers/writing-fire-patents.jpg"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@600;700&family=Bitter:wght@500;600;700;800;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --char: #181310;
+    --char-2: #241d17;
+    --ember: #e35b1f;
+    --ember-deep: #b8430f;
+    --cream: #f4eddd;
+    --paper: #faf6ec;
+    --ink: #2a241d;
+    --ink-soft: #5a5247;
+    --rule: #d8cdb8;
+    --spec-paper: #fffdf6;
+    --spec-line: #e8dfc8;
+    --maxw: 760px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 19px;
+    line-height: 1.72;
+    color: var(--ink);
+    background: var(--paper);
+  }
+  ::selection { background: var(--ember); color: #fff; }
+
+  /* ---------- Cover ---------- */
+  .cover {
+    min-height: 100vh;
+    background: var(--char);
+    color: var(--cream);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover-art { width: min(680px, 92vw); height: auto; margin-bottom: 40px; opacity: 0.95; }
+  .cover-eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ember);
+    margin-bottom: 18px;
+  }
+  .cover h1 {
+    font-family: 'Archivo Black', 'Archivo', Arial, sans-serif;
+    font-weight: 900;
+    font-size: clamp(32px, 5.6vw, 62px);
+    line-height: 1.08;
+    letter-spacing: 0.015em;
+    text-transform: uppercase;
+    max-width: 18ch;
+    margin-bottom: 22px;
+  }
+  .cover .subtitle {
+    font-size: clamp(17px, 2.4vw, 21px);
+    color: #cfc4ad;
+    max-width: 52ch;
+    margin-bottom: 34px;
+  }
+  .cover .author {
+    font-family: 'Archivo', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 19px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--cream);
+  }
+  .cover .author-cred {
+    font-size: 15px;
+    color: #9a8f7b;
+    margin-top: 8px;
+    max-width: 60ch;
+  }
+  .cover-rule {
+    width: 64px; height: 4px; background: var(--ember);
+    margin: 26px auto;
+  }
+
+  /* ---------- Sticky nav ---------- */
+  nav.booknav {
+    position: sticky; top: 0; z-index: 50;
+    background: var(--char);
+    border-bottom: 3px solid var(--ember);
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+  nav.booknav::-webkit-scrollbar { display: none; }
+  nav.booknav a {
+    display: inline-block;
+    color: #cfc4ad;
+    text-decoration: none;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+    letter-spacing: 0.04em;
+    padding: 13px 14px;
+  }
+  nav.booknav a:hover { color: var(--ember); }
+
+  /* ---------- Layout ---------- */
+  main { max-width: var(--maxw); margin: 0 auto; padding: 0 22px 80px; }
+  section.chapter { padding-top: 72px; }
+  .ch-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ember-deep);
+    margin-bottom: 10px;
+  }
+  h2 {
+    font-family: 'Bitter', serif;
+    font-weight: 800;
+    font-size: clamp(30px, 4.4vw, 40px);
+    line-height: 1.12;
+    color: var(--char);
+    margin-bottom: 10px;
+  }
+  .ch-rule { width: 56px; height: 4px; background: var(--ember); margin: 18px 0 30px; }
+  h3 {
+    font-family: 'Bitter', serif;
+    font-weight: 700;
+    font-size: 23px;
+    color: var(--char);
+    margin: 44px 0 14px;
+  }
+  p { margin-bottom: 20px; }
+  p.lede { font-size: 21.5px; line-height: 1.62; color: var(--char); }
+  em { font-style: italic; }
+  strong { font-weight: 600; color: var(--char); }
+  a.inline { color: var(--ember-deep); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a.inline:hover { color: var(--ember); }
+
+  /* ---------- Specimen panels: "From the Files" ---------- */
+  .specimen {
+    background: var(--spec-paper);
+    border: 1px solid var(--rule);
+    border-left: 5px solid var(--ember);
+    margin: 30px 0;
+    box-shadow: 0 1px 0 rgba(42,36,29,0.06), 0 8px 22px rgba(42,36,29,0.05);
+  }
+  .specimen-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding: 10px 18px;
+    background: var(--char);
+    color: var(--cream);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .specimen-head .docket { color: var(--ember); }
+  .specimen-body {
+    padding: 20px 22px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 14.5px;
+    line-height: 1.74;
+    color: #3a342b;
+    background-image: repeating-linear-gradient(transparent, transparent 24.7px, var(--spec-line) 24.7px, var(--spec-line) 25.7px);
+  }
+  .specimen-body .pnum { color: var(--ember-deep); font-weight: 600; margin-right: 6px; }
+  .specimen-note {
+    padding: 14px 22px 18px;
+    border-top: 1px dashed var(--rule);
+    font-size: 16.5px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+    font-style: italic;
+  }
+  .specimen-note strong { font-style: normal; }
+
+  /* ---------- Field notes ---------- */
+  .fieldnote {
+    background: var(--cream);
+    border: 1px solid var(--rule);
+    padding: 20px 24px;
+    margin: 28px 0;
+  }
+  .fieldnote .fn-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ember-deep);
+    margin-bottom: 8px;
+  }
+  .fieldnote p { margin-bottom: 12px; font-size: 17.5px; }
+  .fieldnote p:last-child { margin-bottom: 0; }
+
+  /* ---------- Checklist ---------- */
+  .checklist { list-style: none; margin: 24px 0; }
+  .checklist li {
+    position: relative;
+    padding: 12px 0 12px 40px;
+    border-bottom: 1px solid var(--rule);
+    font-size: 17.5px;
+    line-height: 1.55;
+  }
+  .checklist li::before {
+    content: "";
+    position: absolute;
+    left: 4px; top: 17px;
+    width: 16px; height: 16px;
+    border: 2.5px solid var(--ember-deep);
+    background: var(--spec-paper);
+  }
+  table.fees {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 26px 0;
+    font-size: 16.5px;
+  }
+  table.fees th {
+    font-family: 'Bitter', serif;
+    font-weight: 700;
+    text-align: left;
+    padding: 10px 12px;
+    background: var(--char);
+    color: var(--cream);
+    font-size: 14.5px;
+  }
+  table.fees td { padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+  table.fees td.num { font-family: 'IBM Plex Mono', monospace; font-size: 15px; }
+
+  /* ---------- TOC ---------- */
+  .toc { padding: 70px 0 10px; }
+  .toc ol { list-style: none; counter-reset: ch; margin-top: 26px; }
+  .toc ol li { counter-increment: ch; border-bottom: 1px solid var(--rule); }
+  .toc ol li a {
+    display: flex; align-items: baseline; gap: 18px;
+    text-decoration: none; color: var(--char);
+    padding: 14px 4px;
+    font-family: 'Bitter', serif;
+    font-weight: 600;
+    font-size: 19px;
+  }
+  .toc ol li a::before {
+    content: counter(ch, decimal-leading-zero);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 14px;
+    color: var(--ember-deep);
+    min-width: 30px;
+  }
+  .toc ol li a:hover { color: var(--ember-deep); }
+  .toc ol li a .toc-desc {
+    font-family: 'Source Serif 4', serif;
+    font-weight: 400;
+    font-size: 15.5px;
+    color: var(--ink-soft);
+    margin-left: auto;
+    text-align: right;
+    max-width: 46%;
+  }
+
+  /* ---------- Colophon ---------- */
+  footer.colophon {
+    background: var(--char);
+    color: #cfc4ad;
+    padding: 60px 22px;
+    text-align: center;
+    font-size: 16px;
+  }
+  footer.colophon .name { font-family: 'Bitter', serif; font-weight: 800; font-size: 22px; color: var(--cream); margin-bottom: 10px; }
+  footer.colophon a { color: var(--ember); text-decoration: none; }
+  footer.colophon .ver { font-family: 'IBM Plex Mono', monospace; font-size: 12px; margin-top: 26px; color: #7a7060; }
+
+  blockquote.pull {
+    border-left: 5px solid var(--ember);
+    padding: 6px 0 6px 24px;
+    margin: 30px 0;
+    font-family: 'Bitter', serif;
+    font-weight: 600;
+    font-size: 23px;
+    line-height: 1.45;
+    color: var(--char);
+  }
+
+  @media (max-width: 640px) {
+    body { font-size: 17.5px; }
+    .toc ol li a .toc-desc { display: none; }
+    .specimen-body { font-size: 13.5px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  @media print {
+    nav.booknav { display: none; }
+    .cover { min-height: auto; }
+  }
+</style>
+<meta name="sw-editorial-revision" content="2026-09-30">
+</head>
+<body>
+
+<!-- ============ COVER ============ -->
+<header class="cover">
+  <svg class="cover-art" viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic diagram of a fire technology system, inspired by the Wildfire Command AI patent figure">
+    <defs>
+      <style>
+        .node { fill: none; stroke: #e35b1f; stroke-width: 1.6; }
+        .node-fill { fill: #241d17; stroke: #e35b1f; stroke-width: 1.6; }
+        .wire { stroke: #6b5a45; stroke-width: 1.2; fill: none; }
+        .wire-hot { stroke: #e35b1f; stroke-width: 1.6; fill: none; }
+        .lbl { font-family: 'IBM Plex Mono', monospace; font-size: 10px; fill: #cfc4ad; letter-spacing: 0.06em; }
+        .lbl-hot { font-family: 'IBM Plex Mono', monospace; font-size: 10px; fill: #e35b1f; letter-spacing: 0.06em; }
+        .ref { font-family: 'IBM Plex Mono', monospace; font-size: 9px; fill: #8a7d66; font-style: italic; }
+      </style>
+    </defs>
+    <!-- sensor inputs, left -->
+    <rect class="node" x="20" y="30" width="150" height="26"/><text class="lbl" x="32" y="47">WIND SPEED / DIR</text><text class="ref" x="176" y="47">112</text>
+    <rect class="node" x="20" y="68" width="150" height="26"/><text class="lbl" x="32" y="85">VEGETATION MOISTURE</text>
+    <rect class="node" x="20" y="106" width="150" height="26"/><text class="lbl" x="32" y="123">INFRARED CAMERAS</text>
+    <rect class="node" x="20" y="144" width="150" height="26"/><text class="lbl" x="32" y="161">GAS ANALYZERS</text>
+    <rect class="node" x="20" y="182" width="150" height="26"/><text class="lbl" x="32" y="199">SLOPE / TOPOGRAPHY</text>
+    <rect class="node" x="20" y="220" width="150" height="26"/><text class="lbl" x="32" y="237">SATELLITE IMAGERY</text>
+    <!-- sensor bus -->
+    <path class="wire" d="M170 43 H210 V133 M170 81 H210 M170 119 H210 M170 157 H210 M170 195 H210 V133 M170 233 H210 V195"/>
+    <path class="wire-hot" d="M210 133 H262"/>
+    <text class="lbl" x="214" y="124">SENSOR</text>
+    <text class="lbl" x="214" y="148">ARRAY</text>
+    <!-- central analysis node -->
+    <rect class="node-fill" x="262" y="92" width="160" height="82"/>
+    <text class="lbl-hot" x="286" y="124">ANALYSIS MODULE</text>
+    <text class="lbl" x="286" y="142">PREDICTIVE MODEL</text>
+    <text class="ref" x="396" y="108">107</text>
+    <!-- claim bracket motif under the central node -->
+    <path class="wire-hot" d="M262 196 H422 M262 188 V196 M422 188 V196 M342 196 V214"/>
+    <text class="lbl-hot" x="252" y="232">WHAT IS CLAIMED IS:</text>
+    <!-- historical data -->
+    <rect class="node" x="262" y="262" width="160" height="26"/><text class="lbl" x="276" y="279">HISTORICAL FIRE DATA</text><text class="ref" x="428" y="279">103</text>
+    <path class="wire" d="M342 262 V240"/>
+    <!-- outputs, right -->
+    <path class="wire-hot" d="M422 133 H470"/>
+    <rect class="node" x="470" y="30" width="186" height="26"/><text class="lbl" x="482" y="47">SUPPRESSION PLAN</text>
+    <rect class="node" x="470" y="68" width="186" height="26"/><text class="lbl" x="482" y="85">ASSET DEPLOYMENT</text>
+    <rect class="node" x="470" y="106" width="186" height="26"/><text class="lbl" x="482" y="123">CREW SAFETY ORDERS</text>
+    <rect class="node" x="470" y="144" width="186" height="26"/><text class="lbl" x="482" y="161">EVACUATION ROUTES</text>
+    <rect class="node" x="470" y="182" width="186" height="26"/><text class="lbl" x="482" y="199">AGENT DISPERSION</text>
+    <rect class="node" x="470" y="220" width="186" height="26"/><text class="lbl" x="482" y="237">COMMAND ENTITIES</text><text class="ref" x="662" y="237">113</text>
+    <path class="wire" d="M470 43 H440 V233 H470 M470 81 H440 M470 119 H440 M470 157 H440 M470 195 H440"/>
+    <!-- figure caption -->
+    <text class="ref" x="20" y="320">FIG. 1: A FIRE TECHNOLOGY INVENTION, AS A PATENT EXAMINER SEES IT</text>
+  </svg>
+  <div class="cover-eyebrow">The Wolf Safety Series</div>
+  <h1>Writing Patents in the Fire Space</h1>
+  <div class="cover-rule"></div>
+  <p class="subtitle">A methodical, plain language guide to protecting fire technology inventions, from the first napkin sketch to a filed application at the United States Patent and Trademark Office.</p>
+  <p class="author">Steve Wolf</p>
+  <p class="author-cred">Inventor on eleven patents in fire suppression and combustion engineering. Founder of Team Wildfire. Thirty five years of special effects, pyrotechnics, and fire safety work.</p><p class="sw-ew-link">Steve Wolf, expert witness: <a href="https://stevewolfexpertwitness.com/wildfire-expert-witness/">Wildfire expert witness</a></p>
+</header>
+
+<!-- ============ NAV ============ -->
+<nav class="booknav" aria-label="Chapters">
+  <a href="#toc">Contents</a>
+  <a href="#ch1">1. Why Patent</a>
+  <a href="#ch2">2. The Landscape</a>
+  <a href="#ch3">3. Before You Write</a>
+  <a href="#ch4">4. Anatomy</a>
+  <a href="#ch5">5. Background</a>
+  <a href="#ch6">6. Description</a>
+  <a href="#ch7">7. Claims</a>
+  <a href="#ch8">8. Drawings</a>
+  <a href="#ch9">9. Fire Specifics</a>
+  <a href="#ch10">10. Filing</a>
+  <a href="#ch11">11. After Filing</a>
+  <a href="#ch12">12. Checklist</a>
+  <a href="#resources">Resources</a>
+</nav>
+
+<main>
+
+<!-- ============ TOC ============ -->
+<section class="toc" id="toc">
+  <div class="ch-label">Contents</div>
+  <h2>How This Book Works</h2>
+  <div class="ch-rule"></div>
+  <p class="lede">A patent application requires both technical disclosure and attention to legal requirements. A patent application is a structured technical document with known parts, known rules, and a known audience. This book walks through every part in order, and it illustrates each one with real examples drawn from actual fire technology patent applications, including several of my own. You will see what the documents really look like, what the language really sounds like, and why each piece exists.</p>
+  <p>The examples come from applications covering an artificial intelligence wildfire command system, a combustion powered fire suppression drone, an oxygen supplementation system that keeps fire truck engines running inside smoke, a counter freezing system for fire apparatus, and the assignment paperwork that transfers a patent from an inventor to a company. They are not here to show off. They are here to show the form and language used in these filings.</p>
+  <ol>
+    <li><a href="#ch1">Why Fire Technology Needs Patents<span class="toc-desc">What a patent buys you, and what it does not</span></a></li>
+    <li><a href="#ch2">The Patent Landscape<span class="toc-desc">Utility, provisional, design, and what counts as an invention</span></a></li>
+    <li><a href="#ch3">Before You Write a Word<span class="toc-desc">Prior art, inventorship, ownership, and the disclosure clock</span></a></li>
+    <li><a href="#ch4">The Anatomy of a Patent Application<span class="toc-desc">Every section, in order, and what each one does</span></a></li>
+    <li><a href="#ch5">The Background: Framing the Problem<span class="toc-desc">Telling the story without sabotaging yourself</span></a></li>
+    <li><a href="#ch6">The Detailed Description<span class="toc-desc">Enablement, breadth, and defining your own dictionary</span></a></li>
+    <li><a href="#ch7">Claims: Where the Patent Lives<span class="toc-desc">The legal heart of the document, one limitation at a time</span></a></li>
+    <li><a href="#ch8">Drawings That Carry Weight<span class="toc-desc">Figures, reference numerals, and the system diagram</span></a></li>
+    <li><a href="#ch9">Drafting for the Fire Industry<span class="toc-desc">Sensors, agents, hostile environments, and interoperability</span></a></li>
+    <li><a href="#ch10">Filing Mechanics<span class="toc-desc">Forms, fees, entity status, and Patent Center</span></a></li>
+    <li><a href="#ch11">After You File<span class="toc-desc">The twelve month clock, assignments, and prosecution</span></a></li>
+    <li><a href="#ch12">The Fire Patent Checklist<span class="toc-desc">Everything in one place, ready to use</span></a></li>
+  </ol>
+</section>
+
+<!-- ============ CHAPTER 1 ============ -->
+<section class="chapter" id="ch1">
+  <div class="ch-label">Chapter One</div>
+  <h2>Why Fire Technology Needs Patents</h2>
+  <div class="ch-rule"></div>
+  <p class="lede">Fire technology includes drones, sensors, suppression chemistry, predictive software, vehicles, and apparatus. For a new invention, assess whether patent protection fits the technical contribution, business plan, disclosure schedule, and enforcement resources. Competitor activity and the available legal remedies require a specific analysis.</p>
+
+  <h3>What a patent actually is</h3>
+  <p>A patent is a deal between you and the public, brokered by the government. You teach the world exactly how your invention works, in enough detail that a skilled person could build it. In exchange, the government grants you the right to exclude others from making, using, selling, or importing that invention for a limited term, generally twenty years from the filing date of a utility application. That is the entire bargain. Disclosure for exclusivity.</p>
+  <p>Notice what a patent is not. It is not a license to build your own invention; regulations, certifications, and other people's patents may still stand in your way. It is not automatic enforcement; the Patent Office grants the right; you police it yourself, in court if necessary. And it is not a trophy. Assess whether the supported claim scope covers commercially relevant implementations.</p>
+
+  <h3>Why the fire space is different</h3>
+  <p>Fire technology has its own gravity. Three forces shape how you should think about patents here.</p>
+  <p><strong>Government customers.</strong> Fire departments, forestry agencies, and federal land managers are potential customers. Review the relevant procurement and intellectual-property terms; a granted patent does not by itself establish title, procurement preference, or protection against every competing design.</p>
+  <p><strong>Operating conditions.</strong> Describe the temperatures, oxygen levels, visibility, and communications constraints the invention addresses. Explain the technical features that enable operation under those conditions and compare them with the prior art. A demanding environment alone does not establish novelty or nonobviousness.</p>
+  <p><strong>Safety. Drafting requires careful description </strong>of operation and foreseeable failures. In my own drafting sessions, that work has helped identify engineering improvements. The application does not substitute for hazard analysis, validation, operating instructions, or required approvals.</p>
+
+  <blockquote class="pull">Evaluate both disclosure support and commercially useful claim scope before filing.</blockquote>
+
+  <h3>Who this book is for</h3>
+  <p>This book is for the firefighter who modified a pump and realized nobody else had thought of it. For the engineer at a wildfire startup who has been told to "get the IP filed" and does not know where to start. For the founder deciding whether a provisional application is worth the money this quarter. And for anyone working with a patent attorney who wants to be a competent partner in the process rather than a passive client.</p>
+  <p>One thing this book is not: legal advice. I am an inventor, not an attorney. Eleven of my inventions have gone through this process, and I have worked with excellent patent counsel along the way. This book teaches you the craft of the document and the logic of the system so that your time with professionals is productive and your filings are strong. When real money or real disputes are on the line, hire a registered patent attorney or agent. Chapter Eleven explains how to find one, including free options for inventors who qualify.</p>
+
+  <div class="fieldnote">
+    <div class="fn-label">Field Note</div>
+    <p>Every example application excerpted in this book is real. The system diagrams, the claim language, the filing receipts, and the assignment agreement all come from actual filings in the fire technology space. Where you see a panel labeled "From the Files," you are reading the genuine article, exactly the kind of document you will be producing by the end of this book.</p>
+  </div>
+</section>
+
+<!-- ============ CHAPTER 2 ============ -->
+<section class="chapter" id="ch2">
+  <div class="ch-label">Chapter Two</div>
+  <h2>The Patent Landscape</h2>
+  <div class="ch-rule"></div>
+  <p class="lede">Before you write anything, you need to know what kind of protection you are pursuing and whether your invention qualifies at all. This chapter maps the territory: the types of applications, the four legal requirements every invention must meet, and the special wrinkle that affects software and artificial intelligence inventions, where subject-matter eligibility needs specific attention.</p>
+
+  <h3>The three application types that matter</h3>
+  <p><strong>A provisional application</strong> is one option for establishing an early filing record. It is an informal filing that establishes a priority date, the official timestamp of your invention, without starting examination. It is never examined, never published on its own, and expires after twelve months. Its job is to hold your place in line while you refine the invention, raise money, or test the market. The government filing fee is modest: as of this writing, $325 for a large entity, $130 for a small entity, and $65 for a micro entity. Chapter Ten covers those categories. A provisional has minimal formal requirements: a written description, any drawings needed to understand the invention, a cover sheet, and the fee. No claims are required, although including at least one is wise.</p>
+  <p><strong>The nonprovisional utility application</strong> is the real thing. It gets examined, it can mature into an enforceable patent, and it must contain every formal section described in Chapter Four, including claims. If you filed a provisional, your nonprovisional must be filed within twelve months to keep the earlier priority date. Most of this book is about writing a document strong enough to serve as either one, because the smartest practice is to write your provisional to nonprovisional standards. A thin provisional that fails to describe what you later claim gives you a priority date in name only.</p>
+  <p><strong>The design patent</strong> protects ornamental appearance rather than function: the distinctive look of a helmet, a nozzle housing, an apparatus body. Design patents matter in consumer facing fire products but are a minor player in the technology covered here, so this book sets them aside after this paragraph.</p>
+
+  <h3>The four requirements</h3>
+  <p>To be patentable, an invention must clear four hurdles, found in Title 35 of the United States Code.</p>
+  <p><strong>Patentable subject matter.</strong> The invention must be a process, machine, manufacture, or composition of matter. Assess the claims rather than assuming that the hardware or software label resolves eligibility. Software and analytics require particular attention, discussed below.</p>
+  <p><strong>Utility.</strong> Identify a specific useful function and describe how the invention performs it. A fire-related purpose does not remove the need to support operability.</p>
+  <p><strong>Novelty.</strong> The invention must be new. If a single piece of prior art, meaning any earlier patent, publication, product, or public disclosure, shows every element of your claim, the claim is dead. Chapter Three covers how to search before you write.</p>
+  <p><strong>Nonobviousness.</strong> Even if no single reference shows your invention, examiners can combine references. The question is whether a person of ordinary skill in the field would have found the combination obvious at the time of filing. Describe the technical contribution and the evidence supporting its distinction from the prior art. The Background section, covered in Chapter Five, sets up that argument.</p>
+
+  <h3>The software problem, and the fire industry's advantage</h3>
+  <p>Since the Supreme Court's decision in <em>Alice Corp. v. CLS Bank</em> in 2014, claims directed to "abstract ideas" implemented on generic computers face an extra hurdle. Pure data analysis, pure prediction, pure recommendation: these can be rejected as abstract unless the claims tie the idea to something concrete and technical.</p>
+  <p>For a fire analytics invention, describe any actual interaction with sensors, surveillance devices, command systems, and controlled assets. Tie the claims to the technical contribution supported by the disclosure. Naming physical components does not by itself resolve whether a software claim is directed to an abstract idea; obtain a claim-specific eligibility analysis.</p>
+
+  <div class="specimen">
+    <div class="specimen-head"><span>From the Files: AI-Based Allocation of Wildfire Management Resources</span><span class="docket">U.S. App. No. 18/630,213</span></div>
+    <div class="specimen-body">
+      <p><span class="pnum">1.</span>A system for generation of wildfire suppression asset allocation based on wildfire-related data, comprising: a processor of a fire analysis server (FAS) node configured to host a machine learning (ML) module and connected to at least one fire surveillance device and to at least one command-and-control entity node over a wireless network...</p>
+    </div>
+    <div class="specimen-note"><strong>Why it works:</strong>the claim describes a processor, a server node, surveillance devices, and networked command entities. Explain the actual technical interaction and the contribution claimed. Reciting physical hardware does not by itself resolve software eligibility; evaluate the full claim with patent counsel.</div>
+  </div>
+
+  <div class="fieldnote">
+    <div class="fn-label">Field Note</div>
+    <p>If your invention uses artificial intelligence, one more rule: the inventor must be human. The Patent Office and the federal courts have held that only natural persons can be named as inventors. Using artificial intelligence as a drafting or analysis tool is fine. Naming it as the inventor is not.</p>
+  </div>
+</section>
+
+<!-- ============ CHAPTER 3 ============ -->
+<section class="chapter" id="ch3">
+  <div class="ch-label">Chapter Three</div>
+  <h2>Before You Write a Word</h2>
+  <div class="ch-rule"></div>
+  <p class="lede">Assess these risks before drafting: disclosing the invention too early, naming the wrong inventors, leaving ownership ambiguous, or skipping the prior art search and writing a beautiful application for something that already exists. This chapter is the preflight check.</p>
+
+  <h3>The disclosure clock</h3>
+  <p>The United States runs on a first inventor to file system. The date that matters is your filing date, not the date you conceived the idea in the shower. Two consequences follow.</p>
+  <p>First, <strong>file before you talk</strong>. Once you publicly disclose the invention, by demonstrating it at a fire conference, publishing it, pitching it without a nondisclosure agreement, or posting the demo video, a one year grace period clock starts in the United States. Miss that window and your own disclosure becomes prior art against you. Worse, most foreign countries have no grace period at all: public disclosure before filing destroys foreign rights immediately. The fire industry lives on trade shows and live demonstrations. Get a provisional on file before the demo, every time.</p>
+  <p>Filing <strong>timing matters </strong>when independent inventors pursue overlapping subject matter. Prepare a sufficiently detailed application before disclosure, but do not assume that filing first guarantees a patent or that a complete provisional can be prepared within a fixed number of days.</p>
+
+  <h3>Search before you draft</h3>
+  <p>You are not required to search prior art before filing, but drafting blind is gambling. An initial search can identify relevant terminology and references to investigate. A short search does not establish novelty or completeness of the prior-art record.</p>
+  <p>Use the Patent Office's free Patent Public Search tool at <a class="inline" href="https://ppubs.uspto.gov/pubwebapp/" rel="noopener">ppubs.uspto.gov</a>, plus Google Patents at <a class="inline" href="https://patents.google.com" rel="noopener">patents.google.com</a>, which has friendlier search and links to related literature. Search the function, not just your words for it: a "water tender routing system" may live in the database as "resource dispatch optimization." Search the classification codes of the closest patents you find; fire suppression hardware clusters in Cooperative Patent Classification class A62C, and you can browse neighboring inventions there directly. Save everything you find. You may need to cite it later in an information disclosure statement, and your attorney will want it.</p>
+  <p>Finding similar technology requires a claim-level comparison, not an immediate conclusion. Identify what each reference discloses and discuss novelty and nonobviousness with counsel. Record unresolved questions instead of treating similarity as either fatal or harmless.</p>
+
+  <h3>Inventorship: a legal fact, not a courtesy</h3>
+  <p>An inventor is a person who contributed to the conception of at least one claim. Not the person who funded it, not the technician who built it to spec, not the boss, and not the colleague who would feel left out. Naming the wrong inventors, in either direction, can render a patent invalid or unenforceable. Decide inventorship honestly, claim by claim, and document who conceived what. In the fire industry, where inventions often emerge from crews working a problem together, this deserves real care: the firefighter who said "what if the exhaust itself dispersed the agent" is an inventor; the one who welded the bracket afterward probably is not.</p>
+
+  <h3>Ownership: who holds the patent</h3>
+  <p>Inventorship and ownership are different. Patents start out owned by their inventors, and ownership moves by written assignment. Review employment agreements and applicable ownership obligations before deciding who may file or assign the invention. If you are a founder, your company should own the patents, not you personally, and investors will check. The instrument that accomplishes this is a short contract called a patent assignment, and because you will need one, this book includes a real one.</p>
+
+  <div class="specimen">
+    <div class="specimen-head"><span>From the Files: Patent Assignment, Inventor to Company</span><span class="docket">Docket No. 13586-10</span></div>
+    <div class="specimen-body">
+      <p><span class="pnum">1.</span>Assignment. For valuable consideration from the Assignee to the Inventor(s), the receipt and adequacy of which are hereby acknowledged, the Inventor(s) hereby irrevocably and unconditionally convey, transfer, and assign to the Assignee, its lawful successors and assigns... the entire and exclusive right, title, and interest in and to the Inventions and all patents that may be granted therefor in the United States and all other countries...</p>
+    </div>
+    <div class="specimen-note"><strong>What to notice:</strong>this assignment addresses the filed application, related applications, and further assurances. Set the scope of any new assignment to match the parties’ intended transfer and obtain legal review. Record the executed assignment through the applicable Patent Office process.</div>
+  </div>
+
+  <h3>Keep an invention record</h3>
+  <p>Maintain a dated record of the invention's development: sketches, test data, photographs, the concept diagram you drew before any lawyer was involved. Under the first to file system this record no longer wins priority races, but it remains invaluable for proving inventorship, supporting your attorney's drafting, and defending against claims that you derived the invention from someone else. One of the applications excerpted in this book began as a single hand built mind map, dated and saved, that grew into a fifty plus page filing. That diagram appears in Chapter Eight.</p>
+
+  <div class="fieldnote">
+    <div class="fn-label">Preflight Summary</div>
+    <p>File before any public disclosure or demonstration. Search Patent Public Search and Google Patents for a few focused hours. Determine inventorship claim by claim. Settle ownership in writing with an assignment. Date and preserve your development record. Then, and only then, start drafting.</p>
+  </div>
+</section>
+
+<!-- ============ CHAPTER 4 ============ -->
+<section class="chapter" id="ch4">
+  <div class="ch-label">Chapter Four</div>
+  <h2>The Anatomy of a Patent Application</h2>
+  <div class="ch-rule"></div>
+  <p class="lede">A utility patent application is built from standard parts in a standard order. Once you know the parts, the blank page stops being blank: it becomes a form to fill, section by section. This chapter walks the skeleton from top to bottom using a real fire technology application as the model. The chapters that follow go deep on the sections that demand the most craft.</p>
+
+  <h3>The sections, in order</h3>
+  <p><strong>Title.</strong> Short, technical, descriptive. "AI-Based Allocation of Wildfire Management Resources." "Oxygen Supplementation System for Supporting Combustion Engines in Oxygen Diminished Environments." No marketing names, no trademarks, no cleverness. The title should let a searcher know instantly what field they are in.</p>
+  <p><strong>Cross-Reference to Related Applications.</strong> If this application claims priority to a provisional or continues an earlier application, say so here. If not, write "None." One line, but a legally important one: this is part of the chain that preserves your earliest filing date.</p>
+  <p><strong>Field of the Disclosure.</strong> One or two sentences placing the invention in its technical neighborhood, moving from general to particular. The wildfire command application does it in a single sentence: the disclosure "generally relates to wildfire management based on collected data, and more particularly, to an AI-based automated system for real-time allocation of wildfire management and suppression resources." General field, then particular contribution. Copy that rhythm.</p>
+  <p><strong>Background.</strong> The problem your invention solves and why existing approaches fall short. This section has traps. Chapter Five is devoted to it.</p>
+  <p><strong>Summary (or Brief Overview).</strong> A condensed statement of the invention, usually tracking the independent claims almost word for word. It often opens with boilerplate noting that the overview is not intended to limit the claims. Review the summary and claim language together; boilerplate alone does not control claim interpretation.</p>
+  <p><strong>Brief Description of the Drawings.</strong> One sentence per figure. "FIG. 1A illustrates a network diagram of a system for an AI-based automated real-time allocation of wildfire management and suppression resources..." Mechanical, but mandatory.</p>
+  <p><strong>Detailed Description.</strong> The body of the document and the subject of Chapter Six. This is where you teach the invention completely: every component, every connection, every variation, every alternative embodiment, keyed to the reference numerals in your drawings.</p>
+  <p><strong>Claims.</strong> The numbered sentences at the end that define, with legal force, exactly what you own. Chapter Seven. Everything else in the application exists to support these.</p>
+  <p><strong>Abstract.</strong> A single paragraph, 150 words or fewer in principle, summarizing the disclosure for searchers. Write it last. The common practice, visible in the example applications in this book, is to compress the first independent claim into prose.</p>
+  <p><strong>Drawings.</strong> The figures themselves, filed as separate sheets. Chapter Eight.</p>
+
+  <h3>How the parts reinforce each other</h3>
+  <p>The application is not twelve independent essays. It is one argument assembled from interlocking parts. The Background establishes a problem. The Summary announces a solution. The Detailed Description proves you possess that solution by teaching it exhaustively. The Claims stake out the territory. The Drawings give the examiner a map. When an examiner rejects a claim, your attorney's response will quote the Detailed Description; if the support is not there, the argument fails. When a litigator attacks a granted patent, they will hunt for claim terms the description never explains. Every sentence you write in the description is ammunition you may need a decade later.</p>
+
+  <blockquote class="pull">Write the description as if a stranger must build the invention from your words alone, with you unavailable for questions. Write for the person of ordinary skill identified for the invention, using the disclosure and drawings to explain how to make and use it.</blockquote>
+
+  <h3>The hidden architecture: paragraph numbers and reference numerals</h3>
+  <p>Two pieces of machinery hold the document together. Numbered paragraphs, written as [0001], [0002], and so on, let examiners and attorneys cite the specification precisely. Reference numerals, the numbers like 102 and 107 that tag every component in the drawings, tie the prose to the figures. The convention is to number by figure: components introduced in Figure 1 get numbers in the 100s, Figure 2 in the 200s, and so on. Once a component has a numeral, it keeps that numeral everywhere: the fire analysis server node 102 is "the FAS node 102" in every paragraph and every figure where it appears, forever. Consistency here is not style. Ambiguity about which component is which has sunk patents in court.</p>
+
+  <div class="specimen">
+    <div class="specimen-head"><span>From the Files: the skeleton in miniature</span><span class="docket">U.S. App. No. 18/630,213</span></div>
+    <div class="specimen-body">
+      <p><span class="pnum">[0015]</span>FIG. 2 illustrates a network diagram of a system including detailed features of a fire analysis server (FAS) node consistent with the present disclosure;</p>
+      <p><span class="pnum">[00182]</span>Referring to FIG. 2, the example network 200 includes the FAS node 102 connected to the sensor array 112 implemented on the surveillance devices 111... to receive the sensory data 201.</p>
+    </div>
+    <div class="specimen-note"><strong>What to notice:</strong> the Brief Description names the figure in one line; the Detailed Description later walks into that figure and narrates it component by component, numeral by numeral. The numerals (102, 111, 112, 200, 201) are doing the connective work. When you draft, build the figure first, number its parts, then write the prose around the numbers.</div>
+  </div>
+
+  <h3>A note on boilerplate</h3>
+  <p>Review standard definitions and nonlimiting language with counsel. Keep only clauses that accurately fit the invention and the intended claims. If step order or optional components matter, explain the actual alternatives in the disclosure rather than relying on borrowed boilerplate alone.</p>
+</section>
+
+<!-- ============ CHAPTER 5 ============ -->
+<section class="chapter" id="ch5">
+  <div class="ch-label">Chapter Five</div>
+  <h2>The Background: Framing the Problem</h2>
+  <div class="ch-rule"></div>
+  <p class="lede">The Background section sets the stage: here is the problem, here is what exists, here is why what exists falls short. Done well, it makes your invention feel inevitable and nonobvious at the same time. Done carelessly, it hands ammunition to examiners and future adversaries. The rule that governs everything in this section: describe the problem fully, and describe the prior art's failures carefully, but never characterize your own invention here and never admit more than you must.</p>
+
+  <h3>The shape of a good Background</h3>
+  <p>A strong fire technology Background moves through three beats. First, the stakes: why this problem matters. Second, the state of the art: what people currently do about it. Third, the gap: what the current approaches cannot do. Then it stops. The wildfire command application is a clean example of the form.</p>
+
+  <div class="specimen">
+    <div class="specimen-head"><span>From the Files: a three beat Background</span><span class="docket">U.S. App. No. 18/630,213</span></div>
+    <div class="specimen-body">
+      <p><span class="pnum">[003]</span>Wildfires represent one of the most catastrophic, destructive and urgent threats faced on this planet. With ecosystems at stake, economies in jeopardy, and lives on the line, traditional firefighting approaches, strategies and tactics often fall short, in the face of intensifying and erratic fire behavior...</p>
+      <p><span class="pnum">[004]</span>There are many software-based systems that incorporate data to predict fire movements and intensity. However, these systems leave it to the commander to figure out how to act on that information...</p>
+      <p><span class="pnum">[005]</span>Accordingly, a system and method for automated real-time AI-based allocation of wildfire management and suppression resources based on predictive analytics of wildfire-related data are desired.</p>
+    </div>
+    <div class="specimen-note"><strong>The craft:</strong>the excerpt presents urgency, describes a limitation the applicant attributes to existing prediction systems, and states the desired solution. Treat that account as the applicant’s characterization, not as a verified conclusion that all existing systems lack action functions. Keep descriptions of prior art accurate and distinct from the new contribution.</div>
+  </div>
+
+  <h3>The trap: admitted prior art</h3>
+  <p>Descriptions of material as known or conventional can create admissions about prior art. Have counsel review those characterizations for accuracy and legal effect. So characterize prior art accurately but minimally. Say that battery powered drones lose lift in convective airflow; do not muse that "of course, one could imagine adding a turbine." Never describe your own contribution in the Background, even casually, or you risk converting your invention into the state of the art. The Fire Jet Drone application handles this edge skillfully: its background notes that prior art "avoids interaction between propulsion exhaust and suppression agents, based on assumptions of inefficiency, instability, or thermal degradation." That sentence does double duty. It states the applicant’s characterization of the prior art and the asserted distinction. Verify that characterization against the actual references before relying on it. Evidence that relevant prior art discouraged an approach requires a claim-specific analysis; it does not by itself establish nonobviousness.</p>
+
+  <h3>The long felt need</h3>
+  <p>Another nonobviousness signal worth planting: the long felt but unmet need. If the industry has wrestled with a problem for years and nobody solved it, that history argues your solution was not obvious. The Fire Jet Drone background states it directly: "There exists a long-felt but unmet need for an unmanned aerial system capable of predicting hazardous transitions... and coordinating mitigation actions across multiple responding assets." Use after action reports, investigations, and agency records to document the particular need and whether the claimed invention addresses it. If such documents exist for your problem, your attorney will thank you for collecting them.</p>
+
+  <div class="fieldnote">
+    <div class="fn-label">Field Note</div>
+    <p>Write the Background in the past and present tense about other people's work, and keep your invention entirely out of it. A useful self test: could a competitor read your Background aloud in court as a list of things you admitted were already known? Everything in the section should be something you are comfortable conceding.</p>
+  </div>
+</section>
+
+<!-- ============ CHAPTER 6 ============ -->
+<section class="chapter" id="ch6">
+  <div class="ch-label">Chapter Six</div>
+  <h2>The Detailed Description</h2>
+  <div class="ch-rule"></div>
+  <p class="lede">The Detailed Description is where you pay for your patent. The law demands a written description showing you actually possessed the invention, an enabling disclosure teaching a skilled person to make and use it without undue experimentation, and disclosure of the best mode you contemplated. Meet those demands generously and your claims have a foundation. Skimp, and the strongest claims in the world will collapse for lack of support.</p>
+
+  <h3>Write for the person of ordinary skill</h3>
+  <p>Your reader is the legally imagined "person having ordinary skill in the art": for fire technology, picture a competent fire protection engineer or systems integrator. You need not explain what a centrifugal pump is. You must explain everything about your invention that such a person could not derive on their own: the architecture, the data flows, the operating logic, the component choices, the reasons behind them. When in doubt, include it. Include relevant enabling detail, and review statements that could unintentionally limit or contradict the intended claims.</p>
+
+  <h3>The two magic words: "may" and "embodiment"</h3>
+  <p>Use "may" to identify a genuinely optional feature and "in one embodiment" to introduce a described version. Explain how each version operates. The wildfire command application describes a basic architecture, a blockchain variant, and quantum computing extensions as separate embodiments. Assess the technical support for each proposed claim; optional wording and an embodiment label do not establish possession, enablement, or claim scope by themselves.</p>
+
+  <h3>Be your own lexicographer</h3>
+  <p>Patent law lets you define your own terms, and courts will hold everyone to your definitions. Use explicit definitions where the technical meaning could otherwise be ambiguous. Consider what "air" means inside a smoke column.</p>
+
+  <div class="specimen">
+    <div class="specimen-head"><span>From the Files: Oxygen Supplementation System (provisional)</span><span class="docket">App. No. 63/270,268</span></div>
+    <div class="specimen-body">
+      <p><span class="pnum">[12]</span>As used herein, the term "air" refers to the ambient gases around and near a vehicle, even if the gases present are not the typical mixture of 78 percent nitrogen, 21 percent oxygen, and small amounts of other gases. As used herein, "air" may include carbon monoxide, carbon dioxide, products of combustion, products present as a result of hazardous material leaks, or any other combination of gases that may be present proximal to an emergency vehicle.</p>
+    </div>
+    <div class="specimen-note"><strong>Why this matters:</strong>the definition states how the applicant uses "air" in the disclosure. Review that definition with the claim language and the described operating conditions; it does not eliminate every scope dispute. Define other terms where the intended technical meaning needs clarification.</div>
+  </div>
+
+  <p>The Fire Jet Drone application defines "agent" to include "liquids, foams, gels, powders, particulates, slurries, fire suppressants, fire retardants, decontaminants, neutralizing compounds, or combinations thereof." That definition identifies intended materials. Assess any particular implementation against the full claim and supporting disclosure rather than assuming that the definition alone establishes coverage.</p>
+
+  <h3>Enumerate the variations</h3>
+  <p>Fire technology descriptions should be catalogs as much as narratives. Every place your invention could use one of several components, list the alternatives: the propulsion unit "includes gas turbines, turbojets, turbofans, pulse jets, ramjets, hybrid combustion engines, or functionally equivalent devices." Every data source your system could ingest, name it. The wildfire command application devotes entire pages to enumerating sensors, from anemometers to gas analyzers for specific compounds to lightning detectors, and then enumerating assets, from Type 1 trucks through water tenders to hand tools and drip torches. This is not padding. For each alternative, explain the implementation sufficiently to support the intended scope. Naming an item alone does not guarantee a later claim or prevent a scope dispute. Chapter Nine returns to these catalogs, because building them well is a fire industry specialty.</p>
+
+  <h3>Include concrete numbers and worked examples</h3>
+  <p>Abstract architecture plus concrete detail is the winning combination. The wildfire command description includes a specification profile for a hypothetical truck: travels 60 miles per hour on zero slope laden with a full tank, 30 on a 25 degree slope, carries 2,000 gallons, applies water 200 feet, runs 16 hours between refills. It also includes a complete operational narrative: an incident commander named Sam logs in, identifies a fire on satellite imagery, ranks protection priorities, and receives a continuously optimized suppression plan. These passages do enormous work. They illustrate the intended operation. Enablement still depends on whether the disclosure supports making and using the invention across the claimed scope. Every fire application should contain at least one fully worked scenario from ignition to outcome.</p>
+
+  <div class="fieldnote">
+    <div class="fn-label">Drafting Discipline</div>
+    <p>Three habits keep a Detailed Description strong. Use "may" for every optional feature. Introduce every variation as "one embodiment" or "another embodiment." And before you finish, read your draft claims against the description: every claim term, every limitation, must appear and be explained somewhere in the text. If a claim says "predictive model" and the description never explains how the model is generated or trained, you have a gap, and gaps are where applications die.</p>
+  </div>
+</section>
+
+<!-- ============ CHAPTER 7 ============ -->
+<section class="chapter" id="ch7">
+  <div class="ch-label">Chapter Seven</div>
+  <h2>Claims: Where the Patent Lives</h2>
+  <div class="ch-rule"></div>
+  <p class="lede">Everything before this chapter is preparation. The claims are the patent: numbered single sentence definitions of exactly what you own. Infringement is measured against the claims. Validity is attacked against the claims. Licensing value is priced against the claims. Learn to read and draft them, even if an attorney polishes the final version, because nobody understands your invention's essential elements better than you.</p>
+
+  <h3>The grammar of a claim</h3>
+  <p>Every claim has three parts. The <strong>preamble</strong> names the category: "A system for generation of wildfire suppression asset allocation..." The <strong>transition</strong> is a single legal hinge word, usually "comprising." The <strong>body</strong> lists the elements and how they connect. A claim is one sentence, no matter how long; the wildfire command system claim runs over two hundred words and remains, grammatically, a single sentence ending in a single period.</p>
+
+  <h3>Choosing between "comprising" and "consisting of"</h3>
+  <p>"Comprising" means "including at least." A claim to a system comprising elements A, B, and C is infringed by a system with A, B, C, and fifty other things. "Consisting of" means "exactly these and nothing more." A claim to a system consisting of A, B, and C is escaped by adding element D. The difference is one word and it can be worth the entire patent. Almost every claim you ever write should say "comprising."</p>
+
+  <div class="specimen">
+    <div class="specimen-head"><span>From the Files: a cautionary transition</span><span class="docket">App. No. 63/270,268 (provisional)</span></div>
+    <div class="specimen-body">
+      <p><span class="pnum">1.</span>An oxygen supplementation system that allows combustion engine powered vehicles to operate in diminished fuel environments, consisting of: (a) an oxygen source fluidically coupled to a regulator; (b) that regulator, fluidically coupled to the air intake port of a combustion engine; (c) a sensor to determine the oxygen concentration of the ambient air...</p>
+    </div>
+    <div class="specimen-note"><strong>The teaching moment:</strong> this provisional claim says "consisting of," the closed transition. In a provisional, where claims are optional and unexamined, the stakes are low, and the claim still did its job of sketching the invention for priority purposes. But carried into a nonprovisional unchanged, that one word would let a competitor escape the claim by adding any extra component, even a cup holder. When you convert a provisional, audit every transition word. The nonprovisional claims in the wildfire command application all say "comprising," which is the form to imitate.</div>
+  </div>
+
+  <h3>Independent and dependent claims</h3>
+  <p>An <strong>independent claim</strong> stands alone. A <strong>dependent claim</strong> incorporates an earlier claim and adds a limitation, such as the stated Venturi geometry. In assessing a prior-art challenge, consider the added limitation with the incorporated claim features. Draft dependent claims around supported distinctions, without assuming that the added feature resolves other validity issues.</p>
+
+  <h3>The system, method, medium triad</h3>
+  <p>Software adjacent fire inventions should be claimed three ways: as a system (the machine), as a method (the steps), and as a non-transitory computer readable medium (the stored instructions). The wildfire command application does exactly this: claims 1 through 10 cover the system, 11 through 16 the method, and 17 through 20 the medium, all reciting parallel elements. The categories address different acts and implementations. Coverage depends on the actual limitations and the conduct evaluated, not merely on a person’s role as operator, user, or distributor. Hardware inventions get a parallel treatment: the Fire Jet Drone application pairs an apparatus claim ("An unmanned aerial hazard-mitigation system, comprising...") with method of use claims ("A method of mitigating a hazard event, comprising: (a) deploying a combustion-powered unmanned aerial vehicle into a hazardous environment..."), then fans out into forty total claims covering operational scenarios from flame front separation to seed slurry dispersal.</p>
+
+  <h3>Drafting your claim set: a working method</h3>
+  <p>This method produces a respectable first draft, suitable for a provisional and ready for an attorney to refine into a nonprovisional.</p>
+  <p><strong>Step one: write the elevator elements.</strong> List the three to six components or steps without which your invention is not your invention. For the fire jet drone: an airframe, a combustion propulsion unit, a thrust vectoring assembly, an agent interface positioned in the exhaust, a control system. That list, joined by "comprising," is your independent claim.</p>
+  <p><strong>Step two: subtract until it hurts.</strong> For each element, ask whether a competitor could build something commercially equivalent without it. If yes, cut it from the independent claim and save it for a dependent claim. The broadest valid claim is the goal; every unnecessary element in claim 1 is a free exit door for infringers.</p>
+  <p><strong>Step three: add the distinguishing twist.</strong> Your independent claim should end with the feature that makes the invention new, often introduced with "wherein." The drone claim ends: "wherein dispersion of an agent occurs due to exhaust-induced shear forces without mechanical pumping." Compare that limitation and the complete combination with the identified prior art.</p>
+  <p><strong>Step four: ladder the dependents.</strong> Write ten to twenty dependent claims, each adding one feature from your Detailed Description's catalog: the specific engine types, the Venturi geometry, the fuel cooled electronics, the absence of batteries, the prediction module, the ad hoc networking.</p>
+  <p><strong>Step five: mirror into methods.</strong> Rewrite the system as steps performed in sequence, then add method claims for each operational use case your description teaches.</p>
+
+  <div class="fieldnote">
+    <div class="fn-label">Reading a Competitor's Patent</div>
+    <p>The same grammar runs in reverse. To know whether a product infringes a patent, read claim 1 and check every element against the product. If even one element is missing, that claim is not infringed, no matter how similar the product looks or how angry the patent holder sounds. Fire industry executives who can perform this element by element reading save themselves both unnecessary fear and unnecessary lawsuits.</p>
+  </div>
+</section>
+
+<!-- ============ CHAPTER 8 ============ -->
+<section class="chapter" id="ch8">
+  <div class="ch-label">Chapter Eight</div>
+  <h2>Drawings That Carry Weight</h2>
+  <div class="ch-rule"></div>
+  <p class="lede">Patent drawings form part of the disclosure. Include figures needed to understand the invention, with clear labels and consistent reference numerals. Check that the drawings and description together support the intended claims; neither an unexplained picture nor a particular drawing style guarantees adequate disclosure.</p>
+
+  <h3>The figures every fire system application needs</h3>
+  <p><strong>The system overview.</strong> One figure showing every major component and how they connect. The wildfire command application's Figure 1A is a model of the genre: drone and unmanned vehicle (111) feed a sensor array (112), sensory data flows to the fire analysis server (102) hosting the analytics module (107), local data (103) and remote cloud data (106) feed in from the sides, and recommendations flow out to command and control entities (113). Every arrow is a labeled data flow: Sensory Data, Recommendation, Allocations. Use the overview to orient the reader before the component descriptions.</p>
+  <p><strong>The variant architecture.</strong> If your description teaches alternative embodiments, give each its own figure. Figure 1B of the same application redraws the system with a blockchain ring and consensus flow added. Two figures, two embodiments, both locked in as disclosure.</p>
+  <p><strong>The component detail.</strong> A closer view of the heart of the invention. Figure 2 zooms into the server node and, notably, renders the machine readable instructions as labeled blocks (214 through 224), one per claimed function. The craft here: the figure mirrors the claim structure, so every claim element has a visible anchor.</p>
+  <p><strong>The flowchart.</strong> Method claims want flowcharts. Figures 3A and 3B chart the claimed methods step by numbered step (302 through 330), in the same order as the method claims. When the examiner reads "at block 308, the processor may query a local fires'-related database," the claim, the prose, and the figure all click together.</p>
+  <p><strong>The hardware figure.</strong> Software heavy applications conventionally close with a generic computing device figure, the block diagram of processor, bus, memory, and input and output. It looks like furniture, but it grounds computer implemented claims in physical hardware, which matters for the subject matter battles described in Chapter Two.</p>
+
+  <h3>The concept diagram: where inventions are born</h3>
+  <p>Before any of those formal figures existed, the wildfire command invention was a single sprawling mind map, hand assembled and dated June 29, 2023, with the system name in the center and branches radiating outward: digital inputs on one side, wind speed through soil moisture probes through infrared cameras; user input resources on the other, aircraft quantities through water tenders through hand crews; protection priorities to rank; outputs flowing to crews and remote controlled assets. That one page later expanded into dozens of pages of specification, hundreds of enumerated elements, and twenty claims, but the diagram came first.</p>
+  <p>Draw your invention this way on day one. Put the system in the middle. Branch every input you could ever ingest, every resource you could ever direct, every output you could ever produce. Date it. The exercise costs an afternoon and delivers three things: a conception record for inventorship, a complete checklist for your Detailed Description's catalogs, and, cleaned up, the skeleton of your formal figures. The cover of this book is drawn in homage to exactly that diagram.</p>
+
+  <h3>Formalities worth knowing</h3>
+  <p>Use one figure per sheet where possible, number figures consecutively (FIG. 1, FIG. 1A, FIG. 2), and label with reference numerals that match the description exactly. Arrows show data or material flow; dashed lines show optional or wireless connections, a convention Figure 1A uses for the cloud data paths. For a provisional, informal drawings, even neat hand drawings or photographs, are acceptable; the formal ink work can wait for the nonprovisional. What cannot wait is completeness: a drawing you do not file with the provisional adds nothing to that priority date.</p>
+
+  <div class="fieldnote">
+    <div class="fn-label">Field Note</div>
+    <p>If the invention has a distinctive physical behavior, draw the behavior, not just the structure. A figure of the fire jet drone hovering with its exhaust vectored into a flame front, agent atomizing in the shear layer, teaches the exhaust shear concept faster than three pages of prose. Use operational figures when they clarify a claimed relationship or behavior, and explain that relationship in the text.</p>
+  </div>
+</section>
+
+<!-- ============ CHAPTER 9 ============ -->
+<section class="chapter" id="ch9">
+  <div class="ch-label">Chapter Nine</div>
+  <h2>Drafting for the Fire Industry</h2>
+  <div class="ch-rule"></div>
+  <p class="lede">Everything so far applies to any technology. This chapter is the fire specific playbook: the recurring patterns, opportunities, and hazards that come from drafting for an industry defined by hostile environments, government customers, mutual aid interoperability, and life safety stakes.</p>
+
+  <h3>Claim the environment</h3>
+  <p>Describe operation in the conditions the invention is designed to address. The Fire Jet Drone application includes the limitation "wherein operation occurs in ambient temperatures exceeding battery-safe limits." Explain the features supporting that operation and compare them with the prior art. Likewise, an oxygen supplementation system needs a technical and claim-specific novelty analysis; operation in smoke alone does not establish novelty.</p>
+
+  <h3>Build the catalogs: sensors, assets, agents, water</h3>
+  <p>Identify the data sources and resources the invention uses, with implementation detail supporting the intended claims. The wildfire command application lists thirty three sensor input categories, including wind speed, vegetation moisture, gas analysis, lightning detection, and sound measurement. It also names aircraft, trucks, water tenders, marine assets, crews, tools, suppressants, and water sources. Its phrase "and any future sensors that may be developed" states an intended breadth; assess support for the actual claimed implementation rather than treating that phrase as disclosure of unknown technology.</p>
+  <p>These catalogs are not overkill. They are strategy. The fire service already organizes the world into typed resources, and the typing systems of the National Wildfire Coordinating Group and the Incident Command System hand you a ready made, industry standard vocabulary. Use it. An examiner or judge can verify that a "Type 3 truck" is a real, defined thing, but the name alone does not establish how the claimed system uses that resource or whether a competing implementation meets the claim.</p>
+
+  <h3>Claim the interoperability</h3>
+  <p>Where the invention connects with dispatch, resource-ordering, notification, tactical data, or mutual-aid systems, describe the interface and its technical function. The wildfire command application and drone application provide examples of such integrations. Assess novelty and support for the particular connection before claiming it; integration with existing infrastructure is not inherently inventive.</p>
+
+  <h3>Claim the lifecycle</h3>
+  <p>The drone application proposes uses before, during, and after a fire, including prediction, infrastructure patrol, suppression, smoke clearing, prescribed fire support, mop up, decontamination, and rehabilitation with seed or soil stabilizer slurry. Examine proposed uses of an invention separately. Identify the required configuration and operating steps, then assess disclosure support, patentability, and commercial relevance before pursuing a claim or licensing plan.</p>
+
+  <h3>Mind the public safety wrinkles</h3>
+  <p>Three issues peculiar to this industry deserve a sentence each. <strong>Government use:</strong> under 28 U.S.C. § 1498, when the federal government uses a patented invention, the remedy is compensation in the Court of Federal Claims, not an injunction; you cannot enjoin the government mid fire, and you would not want to. <strong>Standards and certification:</strong> patents do not substitute for listings and approvals from bodies like Underwriters Laboratories or compliance with National Fire Protection Association standards; keep the patent claims free of standard mandated features where possible, since features every compliant product must have make poor distinguishing limitations. <strong>Emergency ethics:</strong> nothing in patent law stops you from licensing generously to public agencies while enforcing against commercial competitors, and that posture serves both the mission and the business.</p>
+
+  <div class="specimen">
+    <div class="specimen-head"><span>From the Files: the lifecycle in claim form</span><span class="docket">Fire Jet Drone application, claims 24 through 33</span></div>
+    <div class="specimen-body">
+      <p><span class="pnum">24.</span>A method of preventing fire escalation, comprising detecting pre-ignition indicators and issuing an automated alert prior to visible flame formation.</p>
+      <p><span class="pnum">28.</span>The method of claim 21, further comprising generating a vapor or mist curtain to attenuate radiant heat.</p>
+      <p><span class="pnum">33.</span>The method of claim 21, further comprising dispersing seed or soil stabilizer slurry.</p>
+    </div>
+    <div class="specimen-note"><strong>What to notice:</strong> one machine, claimed across the whole arc from before ignition to after containment. Claim 24 stakes the prediction phase, claim 28 the active fire phase, claim 33 the recovery phase. This is what claiming the lifecycle looks like in practice.</div>
+  </div>
+</section>
+
+<!-- ============ CHAPTER 10 ============ -->
+<section class="chapter" id="ch10">
+  <div class="ch-label">Chapter Ten</div>
+  <h2>Filing Mechanics</h2>
+  <div class="ch-rule"></div>
+  <p class="lede">The writing is done. Now the paperwork. Filing is the most mechanical part of the process and the easiest to demystify, because one of the applications in this book comes with its complete filing package: cover sheet, application data sheet, fee transmittal, and the electronic receipt that came back. This chapter walks that package end to end.</p>
+
+  <h3>Entity status: the first money question</h3>
+  <p>The Patent Office charges three price tiers. A <strong>large entity</strong> pays full fare. A <strong>small entity</strong>, generally an individual inventor, a nonprofit, or a business with fewer than 500 employees counting affiliates, pays fees reduced by 60 percent. A <strong>micro entity</strong> is a small entity that also has fewer than five prior nonprovisional applications and gross income below a threshold tied to median household income, and pays fees reduced by 80 percent. As of this writing, the provisional filing fee runs $325, $130, and $65 across the three tiers, and the combined filing, search, and examination fees for a nonprovisional utility application run roughly $2,000, $800, and $400. Fees change; confirm the current schedule at <a class="inline" href="https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule" rel="noopener">uspto.gov</a> before filing. Claim your status honestly. Falsely claiming a discount, with intent to deceive, is fraud on the Patent Office and can render the resulting patent unenforceable.</p>
+
+  <h3>The provisional package, document by document</h3>
+  <p>The Oxygen Supplementation provisional filed in October 2021 consisted of four documents, and yours will look the same.</p>
+  <p><strong>The Provisional Cover Sheet (Form SB/16).</strong> Inventor name and city, title of the invention, correspondence address, entity status, and a statement about government funding. The example checks "No" on government funding; if your fire technology was developed under a federal grant or contract, you must say so, and the government acquires certain rights.</p>
+  <p><strong>The Application Data Sheet (Form AIA/14).</strong> The bibliographic backbone: inventor legal name and mailing address, applicant (in the example, the inventor's company, PyroNemesis, Inc., listed as assignee applicant), correspondence customer number, and signature. When a company is the applicant, a registered practitioner must sign.</p>
+  <p><strong>The application itself.</strong> Specification, claims if included, abstract, and drawings, filed as a single document. The receipt for the example breaks it down: specification pages 1 through 3, claims page 4, abstract page 5, drawings page 6. Six pages total. A provisional does not have to be long. It has to be enabling.</p>
+  <p><strong>The fee transmittal and payment.</strong> The example paid the then current small entity provisional fee electronically and received an electronic payment confirmation number within seconds. In return came the Electronic Acknowledgement Receipt: application number 63/270,268, a confirmation number, a timestamp to the second, and a digest of every file received. That receipt is your proof of priority date. Archive it like the deed to a house, because that is what it is.</p>
+
+  <h3>Filing through Patent Center</h3>
+  <p>All filing now runs through Patent Center at <a class="inline" href="https://patentcenter.uspto.gov" rel="noopener">patentcenter.uspto.gov</a>, which replaced the older EFS-Web system that appears on the example's receipts. Create a USPTO.gov account, verify your identity, and you can file as an unregistered filer for your own provisional. Upload documents as text searchable PDFs, pay by card or deposit account, and download your receipt immediately. The whole session, with documents prepared in advance, takes under an hour.</p>
+
+  <table class="fees">
+    <tr><th>Filing</th><th>Large entity</th><th>Small entity</th><th>Micro entity</th></tr>
+    <tr><td>Provisional application</td><td class="num">$325</td><td class="num">$130</td><td class="num">$65</td></tr>
+    <tr><td>Nonprovisional utility (filing + search + examination)</td><td class="num">~$2,000</td><td class="num">~$800</td><td class="num">~$400</td></tr>
+  </table>
+  <p style="font-size:15px;color:var(--ink-soft);margin-top:-12px;">Government fees only, as of mid 2026; professional drafting typically adds several thousand dollars more. Always verify against the current USPTO fee schedule.</p>
+
+  <div class="fieldnote">
+    <div class="fn-label">Common Filing Errors</div>
+    <p>Check the Application Data Sheet, consistency of inventor names, uploaded drawings, entity status, and document format before submission. Use the filing system’s validation and inspect the receipt rather than assuming a fixed proofreading period prevents every error.</p>
+  </div>
+</section>
+
+<!-- ============ CHAPTER 11 ============ -->
+<section class="chapter" id="ch11">
+  <div class="ch-label">Chapter Eleven</div>
+  <h2>After You File</h2>
+  <div class="ch-rule"></div>
+  <p class="lede">After filing, track priority, prosecution, ownership, and disclosure obligations. Meeting a deadline does not by itself establish patentability or commercial value.</p>
+
+  <h3>The twelve month clock</h3>
+  <p>A provisional expires twelve months from filing, with no extension worth relying on. Before it does, you must file the nonprovisional claiming its benefit, or file an international application under the Patent Cooperation Treaty, or let the priority date go. Calendar the deadline the day you file, at month nine, not month twelve, because converting well takes weeks. Conversion is also the moment to fix everything this book has flagged: upgrade "consisting of" to "comprising," fill description gaps, expand the claim set, formalize the drawings. You may also file additional provisionals during the year as the invention evolves; a nonprovisional can claim priority to several.</p>
+
+  <h3>From "patent pending" to prosecution</h3>
+  <p>Confirm that any "patent pending" designation corresponds to a pending application covering the identified technology. Do not treat the designation as an enforceable patent right. Track Office Actions and response deadlines with the practitioner handling prosecution. Responses can involve amendment, argument, or an examiner interview. Check support in the filed disclosure before proposing an amendment. Confirm publication timing, nonpublication options, and their interaction with foreign filing plans rather than relying on a fixed prosecution schedule.</p>
+
+  <h3>Assignments, again, and on the record</h3>
+  <p>If ownership is moving, execute and record the assignment promptly with legal guidance. The Team Wildfire example includes signatures and authorization for counsel to complete application details. Check the complete ownership chain against the parties’ agreements and public records rather than assuming that a particular signing sequence or recorded instrument resolves every title issue.</p>
+
+  <h3>How to choose a patent attorney</h3>
+  <p>Evaluate registration, technical fit, work samples, communication, availability, conflicts, and fees.</p>
+  <p><strong>Registration first.</strong> Only registered patent attorneys and patent agents may represent you before the Patent Office. Both have passed the patent bar and both can draft and prosecute applications; the difference is that an agent is not a lawyer and cannot handle litigation, licensing contracts, or infringement opinions. Agents typically cost less, and for drafting and prosecution they are every bit as qualified. Verify anyone you are considering on the official practitioner roster at <a class="inline" href="https://oedci.uspto.gov/OEDCI/" rel="noopener">oedci.uspto.gov</a>. If a name is not on that roster, the conversation is over.</p>
+  <p><strong>Technical fit.</strong> Ask about experience with the mechanical, chemical, electronic, or software aspects of the invention and who will perform each part of the work. Do not infer competence or inability solely from a degree or the practitioner’s usual docket.</p>
+  <p><strong>Proof of work third.</strong> Ask for the numbers of granted patents the practitioner personally drafted in adjacent technology, then pull them on Google Patents and read claim 1 of each. You now know how to read a claim; use the skill. Use the samples to discuss drafting choices and relevant technical experience. They do not by themselves establish suitability for the new assignment. While you are reading, check who will actually do your work: at larger firms the partner who pitches you may hand the drafting to a first year associate. Ask, and ask what the supervision looks like.</p>
+  <p><strong>Settle the money in writing.</strong> Most practitioners draft applications for a flat fee and prosecute hourly. Get a written estimate that runs through the first Office Action response, not just through filing, because filing is the cheap part. A typical professionally drafted fire technology application runs several thousand dollars for a provisional and five figures through grant; precise numbers vary with complexity, so get yours in advance.</p>
+  <p><strong>Know the red flags.</strong> Walk away from anyone who guarantees a patent, discourages a prior art search, quotes a price before asking a single technical question, or shows no curiosity about how your invention works. A good practitioner interrogates you: how does the agent enter the exhaust stream, what happens when the sensor fails, why has nobody done this before. That interrogation is the work. Be especially wary of invention promotion companies, the outfits advertising on late night television that promise to patent and market your idea for a package fee. The Patent Office publishes complaints against them and federal law gives inventors specific protections because the industry has burned so many people. They are not patent counsel. Hire patent counsel.</p>
+
+  <h3>Working with the attorney you chose</h3>
+  <p>Even confident self drafters should bring a registered patent attorney or agent into the process no later than the provisional to nonprovisional conversion. To make the engagement efficient: arrive with your dated concept diagram, your prior art search results, your enumerated catalogs of sensors and assets and agents, your worked operational scenario, and a draft claim built by the five step method in Chapter Seven. Explain which materials are tested results, assumptions, or proposed variants. Agree on the remaining work and costs with the practitioner. Resources for inventors who cannot afford counsel: the Patent Office's Pro Se Assistance Program supports inventors filing on their own, the Patent Pro Bono Program matches financially qualifying inventors with volunteer attorneys, and the Inventors Assistance Center answers procedural questions by phone. All three are reachable through <a class="inline" href="https://www.uspto.gov/patents/basics" rel="noopener">uspto.gov/patents/basics</a>.</p>
+
+  <h3>Building the family</h3>
+  <p>Evaluate whether additional applications serve a specific purpose. While your application is pending you may file <strong>continuations</strong>, new applications sharing the same specification and priority date but with new claims, and <strong>continuations in part</strong> adding new matter. The embodiments you generously disclosed but did not claim, the blockchain variant, the quantum extension, the decontamination use case, are exactly what continuations harvest. Any later claim requires support for its scope and the priority date asserted. Assess the cost and purpose of continued prosecution against the supported subject matter and business needs.</p>
+</section>
+
+<!-- ============ CHAPTER 12 ============ -->
+<section class="chapter" id="ch12">
+  <div class="ch-label">Chapter Twelve</div>
+  <h2>The Fire Patent Checklist</h2>
+  <div class="ch-rule"></div>
+  <p class="lede">Everything in this book, compressed to one working list. Print it, pin it over the desk, and check items off as you go. Use it to identify omissions, then assess the complete application and current filing requirements with a registered practitioner.</p>
+
+  <h3>Before drafting</h3>
+  <ul class="checklist">
+    <li>Public disclosures, demonstrations, sales, and offers identified and reviewed for their effect on United States and foreign filing rights; applicable deadlines confirmed and calendared.</li>
+    <li>Prior art searched on Patent Public Search and Google Patents, including Cooperative Patent Classification class A62C neighbors; results saved for the information disclosure statement.</li>
+    <li>Inventorship determined claim by claim and documented.</li>
+    <li>Ownership settled; assignment drafted if the applicant will be a company.</li>
+    <li>Dated concept diagram and development records preserved.</li>
+  </ul>
+
+  <h3>The specification</h3>
+  <ul class="checklist">
+    <li>Title is short, technical, and searchable.</li>
+    <li>Background states the stakes, the state of the art, and the gap, and says nothing about the invention itself.</li>
+    <li>Long felt need and industry prejudice documented where they exist.</li>
+    <li>Summary tracks the independent claims and carries non limiting boilerplate.</li>
+    <li>Special terms defined ("air," "agent," "vehicle," "water source") with fire environment breadth.</li>
+    <li>Every optional feature introduced with "may"; every variation framed as an embodiment.</li>
+    <li>Catalogs enumerated: sensors, assets by Incident Command System type, agents, water sources, data integrations, with future proofing language.</li>
+    <li>Hostile environment operation described explicitly: heat, smoke, oxygen depletion, darkness, communications loss.</li>
+    <li>At least one worked operational scenario from detection through outcome.</li>
+    <li>Concrete numbers included: capacities, ranges, rates, endurance.</li>
+    <li>Every claim term appears and is explained in the description.</li>
+  </ul>
+
+  <h3>Claims and drawings</h3>
+  <ul class="checklist">
+    <li>Independent claim transitions and distinguishing limitations reviewed against the intended scope, disclosure, and prior art.</li>
+    <li>Dependent claims ladder the fallback features, ten to twenty deep.</li>
+    <li>Software inventions claimed as system, method, and non transitory computer readable medium; hardware paired with method of use claims across the fire lifecycle.</li>
+    <li>System overview figure, component detail figure, and method flowcharts prepared; reference numerals consistent everywhere.</li>
+    <li>Generic computing device figure included for computer implemented claims.</li>
+  </ul>
+
+  <h3>Filing</h3>
+  <ul class="checklist">
+    <li>Entity status verified honestly against the small and micro entity rules.</li>
+    <li>Cover sheet or Application Data Sheet complete, signed, names matching across all documents.</li>
+    <li>Government funding question answered accurately.</li>
+    <li>Text searchable PDFs uploaded through Patent Center; fee paid; Electronic Acknowledgement Receipt archived.</li>
+    <li>Twelve month conversion deadline calendared at month nine.</li>
+    <li>Assignment executed and recorded if ownership is moving.</li>
+  </ul>
+</section>
+
+<!-- ============ RESOURCES ============ -->
+<section class="chapter" id="resources">
+  <div class="ch-label">Appendix</div>
+  <h2>Resources</h2>
+  <div class="ch-rule"></div>
+  <p><strong>United States Patent and Trademark Office, patent basics:</strong> <a class="inline" href="https://www.uspto.gov/patents/basics" rel="noopener">uspto.gov/patents/basics</a>. The official starting point, including the Inventors Assistance Center, the Pro Se Assistance Program, and the Patent Pro Bono Program.</p>
+  <p><strong>Patent Center:</strong> <a class="inline" href="https://patentcenter.uspto.gov" rel="noopener">patentcenter.uspto.gov</a>. Where applications are filed and tracked.</p>
+  <p><strong>Patent Public Search:</strong> <a class="inline" href="https://ppubs.uspto.gov/pubwebapp/" rel="noopener">ppubs.uspto.gov</a>. The official full text search of United States patents and published applications.</p>
+  <p><strong>Google Patents:</strong> <a class="inline" href="https://patents.google.com" rel="noopener">patents.google.com</a>. Friendlier searching, machine translations of foreign art, and citation graphs.</p>
+  <p><strong>USPTO fee schedule:</strong> <a class="inline" href="https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule" rel="noopener">uspto.gov fee schedule</a>. Always confirm current fees here before filing.</p>
+  <p><strong>Manual of Patent Examining Procedure:</strong> <a class="inline" href="https://www.uspto.gov/web/offices/pac/mpep/" rel="noopener">uspto.gov/mpep</a>. The examiners' own rulebook. Dense, but authoritative when you need the actual rule.</p>
+  <p><strong>Cooperative Patent Classification, class A62C:</strong> the classification home of fire fighting technology, browsable from either search tool above. Use relevant classification neighbors to broaden the search and record its limits.</p>
+</section>
+
+</main>
+
+<!-- ============ COLOPHON ============ -->
+<footer class="colophon">
+  <div class="name">Steve Wolf</div>
+  <p>Expert witness in firearms, pyrotechnics, stunts, fire, and on-set safety. Inventor on eleven patents in fire suppression and combustion engineering. Founder of Team Wildfire.</p>
+  <p style="margin-top:14px;"><a href="mailto:wolf.steve@gmail.com">wolf.steve@gmail.com</a> &nbsp;&middot;&nbsp; <a href="tel:+15126539653">(512) 653-9653</a> &nbsp;&middot;&nbsp; <a href="https://stevewolfexpertwitness.com" rel="noopener">stevewolfexpertwitness.com</a></p>
+  <p style="margin-top:22px;font-size:14px;max-width:62ch;margin-left:auto;margin-right:auto;color:#9a8f7b;">This book is educational material, not legal advice. Patent law changes, fees change, and every invention is different. Consult a registered patent attorney or agent before relying on anything here for a filing decision.</p>
+  <div class="ver">WRITING PATENTS IN THE FIRE SPACE &middot; THE WOLF SAFETY SERIES &middot; VERSION 2.0.3</div>
+</footer>
+
+</body>
+</html>
