@@ -2590,6 +2590,20 @@ img,video,iframe,table{max-width:100%}
 .wsfaq .wsfaq-a{padding:0 1.3rem 1.2rem;color:var(--cream);font-size:1rem;line-height:1.72;max-width:62ch}
 .wsfaq .wsfaq-a a{color:var(--gold-lt);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:640px){.wsfaq summary{font-size:1rem;padding:.95rem 2.6rem .95rem 1.05rem}.wsfaq .wsfaq-a{padding:0 1.05rem 1.05rem}}
+
+/* Mobile: stack case and film tables so no column hides off-screen (v22) */
+@media(max-width:600px){
+.case-table-wrap,.film-table-wrap{overflow-x:visible}
+.case-table-wrap table,.film-table-wrap table,.case-table-wrap tbody,.film-table-wrap tbody{display:block;width:100%;min-width:0}
+.case-table-wrap thead,.film-table-wrap thead{display:none}
+.case-table-wrap tr{display:grid;grid-template-columns:auto auto 1fr;column-gap:.7rem;row-gap:.2rem;padding:.75rem .25rem;border-bottom:1px solid rgba(248,244,237,.1)}
+.case-table-wrap td{display:block;padding:0!important;border:0!important;min-width:0;white-space:normal}
+.case-table-wrap td:nth-child(4){grid-column:1/-1}
+.film-table-wrap tr{display:block;padding:.75rem .25rem;border-bottom:1px solid rgba(248,244,237,.1)}
+.film-table-wrap td{display:block;padding:0!important;border:0!important;white-space:normal}
+.film-table-wrap td+td{margin-top:.15rem}
+.pillars{grid-template-columns:1fr!important}
+}
 </style>
 <div class="wrap">
 <div class="label">Common Questions</div>
