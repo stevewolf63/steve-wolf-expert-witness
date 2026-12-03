@@ -2,26 +2,6 @@
   {
     "role": "defense",
     "types": [
-      "firearms"
-    ],
-    "injury": "Murder Case",
-    "matter": "State of Georgia v. Karanji Reese · Firearms & ballistics · Atlanta, GA",
-    "featured": false,
-    "categoryVersion": 2
-  },
-  {
-    "role": "plaintiff",
-    "types": [
-      "explosives"
-    ],
-    "injury": "Fireworks-related injury",
-    "matter": "Kuzniar v. Braun · Fireworks · Wayne County Circuit Court, MI",
-    "featured": false,
-    "categoryVersion": 2
-  },
-  {
-    "role": "defense",
-    "types": [
       "firearms",
       "other"
     ],
@@ -424,6 +404,16 @@
   {
     "role": "plaintiff",
     "types": [
+      "on-set"
+    ],
+    "injury": "Retinal Injury",
+    "matter": "Kopelowitz v. Oznium · UV LED lighting in a live production",
+    "featured": false,
+    "categoryVersion": 2
+  },
+  {
+    "role": "plaintiff",
+    "types": [
       "firearms"
     ],
     "injury": "Wrongful Death",
@@ -432,12 +422,22 @@
     "categoryVersion": 2
   },
   {
+    "role": "defense",
+    "types": [
+      "firearms"
+    ],
+    "injury": "Murder Case",
+    "matter": "State of Georgia v. Karanji Reese · Firearms & ballistics · Atlanta, GA",
+    "featured": false,
+    "categoryVersion": 2
+  },
+  {
     "role": "plaintiff",
     "types": [
-      "on-set"
+      "explosives"
     ],
-    "injury": "Retinal Injury",
-    "matter": "Kopelowitz v. Oznium · UV LED lighting in a live production",
+    "injury": "Fireworks-related injury",
+    "matter": "Kuzniar v. Braun · Fireworks · Wayne County Circuit Court, MI",
     "featured": false,
     "categoryVersion": 2
   },
