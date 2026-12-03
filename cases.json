@@ -33,7 +33,8 @@
   {
     "role": "defense",
     "types": [
-      "firearms"
+      "firearms",
+      "explosives"
     ],
     "injury": "Mass Shooting & Bombing",
     "matter": "Doe v. U.S. Government · Firearms reaction time · Oklahoma City, OK",
@@ -183,18 +184,6 @@
     ],
     "injury": "Fracture",
     "matter": "Chen v. Dumbo Bolder · Indoor climbing · NYC",
-    "featured": false,
-    "categoryVersion": 2
-  },
-  {
-    "role": "defense",
-    "types": [
-      "firearms",
-      "explosives",
-      "on-set"
-    ],
-    "injury": "Fatality & Serious Injury",
-    "matter": "Doe v. USGS Federal Court · Explosives and firearms · Lawrence, KS",
     "featured": false,
     "categoryVersion": 2
   },
