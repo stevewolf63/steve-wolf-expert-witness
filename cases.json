@@ -450,15 +450,5 @@
     "matter": "Harris v. Cast and Crew LLC, et al. · On-set stunt injury during a commercial shoot",
     "featured": false,
     "categoryVersion": 2
-  },
-  {
-    "role": "defense",
-    "types": [
-      "firearms"
-    ],
-    "injury": "Criminal Firearms Case",
-    "matter": "People v. Daystar Peterson · Firearm tracing and forensic evidence · Los Angeles, CA",
-    "featured": false,
-    "categoryVersion": 2
   }
 ]
