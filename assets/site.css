@@ -1045,3 +1045,10 @@ img,video,iframe,table{max-width:100%}
 @media (max-width:920px){.home-quotes .test-grid{grid-template-columns:1fr}}
 .home-quotes .hero-test{grid-column:auto;display:block}
 .home-quotes .hero-test-avatar{display:none}
+.home-logos{padding-top:1.6rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(201,150,58,.12)}
+.home-logos .media-proof-head{text-align:center;margin-bottom:.9rem}
+.tv-logo-row{list-style:none;margin:0 auto;padding:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1rem 1.8rem;max-width:980px}
+.tv-logo-row li{line-height:0}
+.tv-logo-row img{height:30px;width:auto;display:block}
+@media (max-width:920px){.tv-logo-row{display:grid;grid-template-columns:repeat(4,auto);justify-content:center;justify-items:center;gap:1rem 1.6rem}.tv-logo-row img{height:26px}}
+@media (max-width:600px){.tv-logo-row{grid-template-columns:repeat(2,auto);gap:.9rem 1.6rem}.tv-logo-row img{height:24px}}
