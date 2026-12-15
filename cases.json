@@ -404,36 +404,6 @@
   {
     "role": "plaintiff",
     "types": [
-      "on-set"
-    ],
-    "injury": "Retinal Injury",
-    "matter": "Kopelowitz v. Oznium · UV LED lighting in a live production",
-    "featured": false,
-    "categoryVersion": 2
-  },
-  {
-    "role": "plaintiff",
-    "types": [
-      "firearms"
-    ],
-    "injury": "Wrongful Death",
-    "matter": "Estate of Sherman Lee Butler v. Gregory · Use of force by armed court officer · Detroit, MI",
-    "featured": false,
-    "categoryVersion": 2
-  },
-  {
-    "role": "defense",
-    "types": [
-      "firearms"
-    ],
-    "injury": "Murder Case",
-    "matter": "State of Georgia v. Karanji Reese · Firearms & ballistics · Atlanta, GA",
-    "featured": false,
-    "categoryVersion": 2
-  },
-  {
-    "role": "plaintiff",
-    "types": [
       "explosives"
     ],
     "injury": "Fireworks-related injury",
@@ -457,7 +427,7 @@
       "firearms"
     ],
     "injury": "Gunshot Injury",
-    "matter": "Curry · FAMU homecoming shooting · Event security and crowd safety · Tallahassee, FL",
+    "matter": "Curry · Shooting after FAMU homecoming · Crowd and event security · Tallahassee, FL",
     "featured": false,
     "categoryVersion": 2
   }
