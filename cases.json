@@ -460,25 +460,5 @@
     "matter": "Curry · FAMU homecoming shooting · Event security and crowd safety · Tallahassee, FL",
     "featured": false,
     "categoryVersion": 2
-  },
-  {
-    "role": "plaintiff",
-    "types": [
-      "on-set"
-    ],
-    "injury": "Thrown From Horse",
-    "matter": "Hertel v. Gentle Jungle, et al. · On-set animal handling · New Mexico",
-    "featured": false,
-    "categoryVersion": 2
-  },
-  {
-    "role": "plaintiff",
-    "types": [
-      "firearms"
-    ],
-    "injury": "Range Safety",
-    "matter": "Northwest ISD v. Quail Creek Shooting Range · Shooting range safety · Denton County, TX",
-    "featured": false,
-    "categoryVersion": 2
   }
 ]
