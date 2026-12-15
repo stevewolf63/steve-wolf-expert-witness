@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Investigating and Litigating Explosion Cases | Steve Wolf (review draft)</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+:root{--navy:#1F3A5F;--ink:#1d232b;--muted:#5b6672;--rule:#d9dee4;--bg:#fbfaf7;--side:#f2f0ea;--link:#1F5A8F;--sw:300px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 Georgia,"Times New Roman",serif;-webkit-text-size-adjust:100%}
+a{color:var(--link)}
+#side{position:fixed;top:0;left:0;bottom:0;width:var(--sw);background:var(--side);border-right:1px solid var(--rule);display:flex;flex-direction:column;z-index:20}
+#side .top{padding:20px 18px 12px;border-bottom:1px solid var(--rule)}
+#side .bt{font-size:15px;font-weight:bold;color:var(--navy);line-height:1.3;margin:0 0 2px;text-decoration:none;display:block}
+#side .ba{font-size:13px;color:var(--muted);margin:0 0 12px}
+#q{width:100%;font:15px Georgia,serif;padding:8px 10px;border:1px solid #b9c1ca;border-radius:6px;background:#fff;color:var(--ink)}
+#q:focus{outline:2px solid var(--navy);outline-offset:1px}
+#qs{font-size:12.5px;color:var(--muted);margin:6px 0 0;min-height:1em}
+#toc{overflow-y:auto;padding:8px 0 24px;flex:1}
+#toc a{display:flex;gap:10px;padding:6px 18px;font-size:14.5px;line-height:1.35;color:var(--ink);text-decoration:none;border-left:3px solid transparent}
+#toc a:hover{background:#e7e4dc}
+#toc a.on{border-left-color:var(--navy);background:#e7e4dc;color:var(--navy);font-weight:bold}
+#toc .n{flex:0 0 22px;color:var(--muted);text-align:right}
+#res{list-style:none;margin:0;padding:0 0 24px;overflow-y:auto;flex:1;display:none}
+#res li button{all:unset;cursor:pointer;display:block;padding:8px 18px;font-size:13.5px;line-height:1.4;border-bottom:1px solid var(--rule)}
+#res li button:hover,#res li button:focus{background:#e7e4dc}
+#res .sec{display:block;font-size:11.5px;color:var(--navy);font-weight:bold;margin-bottom:2px}
+mark{background:#f6e3a1;color:inherit}
+.hit{background:#fbf0c4;transition:background .4s}
+main{margin-left:var(--sw);padding:0 48px 80px}
+.col{max-width:720px;margin:0 auto}
+.hero{padding:72px 0 48px;border-bottom:1px solid var(--rule);margin-bottom:16px}
+.hero .draft{display:inline-block;font:12px/1.3 Georgia,serif;letter-spacing:.06em;text-transform:uppercase;color:#6b4200;background:#fbefd5;border:1px solid #ecd39b;padding:6px 10px;border-radius:4px;margin-bottom:22px}
+.hero h1{font-size:44px;line-height:1.12;color:var(--navy);margin:0 0 16px;padding:0;border:0}
+.hero .sub{font-size:21px;color:var(--muted);margin:0 0 28px}
+.hero .by{font-size:19px;font-weight:bold;margin:0}
+h1{font-size:32px;line-height:1.2;color:var(--navy);margin:72px 0 18px;padding-top:24px;border-top:2px solid var(--navy)}
+h2{font-size:23px;line-height:1.3;color:var(--navy);margin:38px 0 10px}
+h2.fronth{font-size:28px;margin-top:56px}
+h3{font-size:19px;margin:28px 0 8px}
+p,li{overflow-wrap:break-word}
+li{margin:4px 0}
+blockquote{margin:18px 0;padding:4px 18px;border-left:3px solid var(--navy);color:#333}
+.tw{overflow-x:auto;margin:18px 0}
+table{border-collapse:collapse;font-size:15.5px;line-height:1.45;min-width:100%}
+th,td{border:1px solid #c3cad2;padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#e8edf3;color:var(--navy)}
+#mbar,#scrim{display:none}
+@media (max-width:900px){
+ #side{transform:translateX(-100%);transition:transform .22s ease;width:86vw;max-width:340px;box-shadow:0 0 30px rgba(0,0,0,.2)}
+ body.open #side{transform:none}
+ body.open #scrim{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:15}
+ #mbar{display:flex;position:sticky;top:0;z-index:10;align-items:center;justify-content:space-between;gap:12px;background:var(--navy);color:#fff;padding:10px 16px}
+ #mbar .t{font-size:15px;font-weight:bold;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ #mbar button{font:15px Georgia,serif;background:#fff;color:var(--navy);border:0;border-radius:6px;padding:7px 12px;cursor:pointer;flex:none}
+ main{margin-left:0;padding:0 20px 64px}
+ body{font-size:17px}
+ .hero{padding:40px 0 32px}.hero h1{font-size:32px}.hero .sub{font-size:18px}
+ h1{font-size:26px;margin-top:52px}h2{font-size:21px}h2.fronth{font-size:24px}
+ html{scroll-padding-top:60px}
+}
+@media print{#side,#mbar,#scrim{display:none}main{margin:0}}
+</style>
+</head>
+<body>
+<div id="mbar"><span class="t">Investigating and Litigating Explosion Cases</span><button id="open" aria-controls="side" aria-expanded="false">Contents</button></div>
+<div id="scrim"></div>
+<aside id="side" aria-label="Book navigation">
+ <div class="top">
+  <a class="bt" href="#top">Investigating and Litigating Explosion Cases</a>
+  <p class="ba">Steve Wolf</p>
+  <input id="q" type="search" placeholder="Search this book" aria-label="Search this book" autocomplete="off">
+  <p id="qs" aria-live="polite"></p>
+ </div>
+ <nav id="toc"><a href="#s1"><span class="n">&para;</span>How to use this book</a><a href="#s2"><span class="n">1</span>What an explosion is</a><a href="#s3"><span class="n">2</span>The natural gas system and the operator’s duties</a><a href="#s4"><span class="n">3</span>Leak calls and the days before the blast</a><a href="#s5"><span class="n">4</span>Inside the building: piping, appliances and connectors</a><a href="#s6"><span class="n">5</span>Propane</a><a href="#s7"><span class="n">6</span>Gas blows and hot work</a><a href="#s8"><span class="n">7</span>Combustible dust</a><a href="#s9"><span class="n">8</span>Boilers, pressure vessels and BLEVEs</a><a href="#s10"><span class="n">9</span>Reactive chemicals and explosives storage</a><a href="#s11"><span class="n">10</span>Investigating the scene</a><a href="#s12"><span class="n">11</span>Building the case</a><a href="#s13"><span class="n">A</span>Standards and rules</a><a href="#s14"><span class="n">B</span>First-week checklist</a><a href="#s15"><span class="n">&para;</span>Glossary</a><a href="#s16"><span class="n">&para;</span>About the author</a></nav>
+ <ul id="res"></ul>
+</aside>
+<main><div class="col">
+<header class="hero" id="top">
+ <div class="draft">Review draft, December 2026. Not for distribution.</div>
+ <h1>Investigating and Litigating Explosion Cases</h1>
+ <p class="sub">Natural gas, propane, combustible dust, pressure vessels and industrial blasts</p>
+ <p class="by">Steve Wolf</p>
+</header>
+<article id="book">
+<h1 id="s1">How to use this book</h1>
+<p>Each chapter covers one family of explosion: what the fuel or energy source does, which codes and rules govern the people who handle it, what the federal investigative boards found when it went wrong, and which records answer the questions a lawyer will need answered. The chapters can be read in order or on their own.</p>
+<p>The incidents described here are completed investigations by the National Transportation Safety Board (NTSB) and the U.S. Chemical Safety and Hazard Investigation Board (CSB). Those boards determine probable cause for safety purposes. Their findings describe what happened at one site; they do not decide fault in any lawsuit, and a later case turns on its own facts, its own records and the code editions in force at the time.</p>
+<p>Fireworks, display pyrotechnics and special effects explosions are covered in my separate guide to litigating cases involving fireworks, pyrotechnics and explosions. This book covers the fuels and pressure systems found in homes, utilities, plants and warehouses.</p>
+<p>Codes change. Every citation here gives the edition or the date of the source. Before relying on a requirement, confirm the edition the local authority had adopted on the date of the event.</p>
+<h1 id="s2">Chapter 1. What an explosion is</h1>
+<h2 id="four-ingredients-and-a-container">Four ingredients and a container</h2>
+<p>A fuel gas explosion needs fuel, oxygen, an ignition source and confinement. Fuel and air must mix in the right proportion, an ignition source must reach that mixture, and the walls, floors or vessel around it must hold the pressure long enough for it to build. Remove any one of the four and the event becomes a leak, a flash fire or nothing at all.</p>
+<p>The National Fire Protection Association (NFPA) publishes NFPA 921, Guide for Fire and Explosion Investigations. It is the reference most investigators and courts use for method. The 2021 edition devotes a full chapter to explosions, with sections on seated explosions, nonseated explosions, dust explosions, and the origin, fuel, ignition source and cause of an explosion.</p>
+<h2 id="explosive-limits">Explosive limits</h2>
+<p>A gas burns only within a band of concentration in air. Below the lower explosive limit (LEL) the mixture is too lean; above the upper explosive limit (UEL) it is too rich. Those limits are the reason a leak can sit for hours and then explode when a door opens and dilutes a rich pocket, or when gas keeps flowing into a lean one.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Gas</th>
+<th>Lower explosive limit</th>
+<th>Upper explosive limit</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Methane (the main part of natural gas)</td>
+<td>5 percent</td>
+<td>15 percent</td>
+<td>National Oceanic and Atmospheric Administration (NOAA) CAMEO Chemicals</td>
+</tr>
+<tr>
+<td>Propane</td>
+<td>2.1 percent</td>
+<td>9.5 percent</td>
+<td>National Institute for Occupational Safety and Health (NIOSH) Pocket Guide</td>
+</tr>
+</tbody>
+</table></div>
+<p>Propane is heavier than air and settles in basements, crawl spaces and low rooms. Natural gas is lighter than air and rises, though it can also travel through soil and along utility trenches before it enters a building. Where the gas collects matters for where it can find an ignition source and for where an alarm or a nose will detect it.</p>
+<h2 id="deflagration-and-detonation">Deflagration and detonation</h2>
+<p>NFPA 921 defines a deflagration as a combustion reaction in which the flame front moves slower than the speed of sound in the unburned material. A detonation moves faster than the speed of sound. Most fuel gas and dust explosions in buildings are deflagrations. Their damage comes from pressure that builds inside a room until walls, windows or roofs give way. Detonations come from high explosives and some reactive chemicals and leave very different evidence.</p>
+<h2 id="seated-and-nonseated-explosions">Seated and nonseated explosions</h2>
+<p>NFPA 921 describes a seated explosion as one that leaves a crater-like indentation at the point of origin. Seated explosions come from concentrated, high-energy sources such as high explosives, boilers and some pressure vessels. Fuel gas and dust explosions are usually nonseated: the fuel is dispersed through a room or a building, so damage spreads across a volume rather than radiating from a crater.</p>
+<p>That difference shapes the investigation. In a seated explosion, the crater points to the source. In a nonseated explosion, the investigator works from the direction walls moved, the throw distances of debris, the burn patterns from the flame front, and the places where gas could have entered and collected.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>NFPA 921 (2004 edition), definitions of deflagration, detonation and seated explosion: <a href="https://ia800702.us.archive.org/33/items/nfpa-921-2004/NFPA-921-2004.pdf" target="_blank" rel="noopener" class="uri">https://ia800702.us.archive.org/33/items/nfpa-921-2004/NFPA-921-2004.pdf</a></li>
+<li>NFPA 921 (2021 edition), table of contents, Chapter 22, Explosions: <a href="https://shop.standards.ie/en-ie/standards/nfpa-921-2021-829351_saig_nfpa_nfpa_2882372/" target="_blank" rel="noopener" class="uri">https://shop.standards.ie/en-ie/standards/nfpa-921-2021-829351_saig_nfpa_nfpa_2882372/</a></li>
+<li>NOAA CAMEO Chemicals, methane: <a href="https://cameochemicals.noaa.gov/chemical/8823" target="_blank" rel="noopener" class="uri">https://cameochemicals.noaa.gov/chemical/8823</a></li>
+<li>NIOSH Pocket Guide, propane: <a href="https://www.cdc.gov/NIOSH/npg/npgd0524.html" target="_blank" rel="noopener" class="uri">https://www.cdc.gov/NIOSH/npg/npgd0524.html</a></li>
+<li>Occupational Safety and Health Administration (OSHA) chemical data, propane: <a href="https://www.osha.gov/chemicaldata/563" target="_blank" rel="noopener" class="uri">https://www.osha.gov/chemicaldata/563</a></li>
+</ul>
+<h1 id="s3">Chapter 2. The natural gas system and the operator’s duties</h1>
+<h2 id="who-controls-which-pipe">Who controls which pipe</h2>
+<p>Natural gas reaches a building through transmission lines, distribution mains, service lines, a regulator and a meter. The gas operator generally owns and maintains everything up to and including the meter. The building owner generally owns the customer piping past the meter, along with the appliances and connectors. That dividing line decides which party had the duty to inspect, maintain and repair the component that leaked, so the first job in any gas case is to locate the leak on that map.</p>
+<p>Federal pipeline safety rules for gas operators are in Title 49 of the Code of Federal Regulations (CFR), Part 192. The Pipeline and Hazardous Materials Safety Administration (PHMSA) writes them, and state utility commissions enforce them for most distribution systems.</p>
+<h2 id="odorization">Odorization</h2>
+<p>Natural gas has almost no smell of its own. Under 49 CFR 192.625, a combustible gas in a distribution line must contain an odorant so that, at a concentration in air of one-fifth of the lower explosive limit, the gas is readily detectable by a person with a normal sense of smell. Paragraph (f) of the same section requires each operator to conduct periodic sampling of combustible gases to assure the proper concentration of odorant.</p>
+<p>In a case where people say they smelled nothing, the operator’s odorant injection records and odorant sampling records for the days and locations nearest the event are central. So are the conditions that can strip odorant from gas, such as new steel pipe and passage through soil.</p>
+<h2 id="excess-flow-valves">Excess flow valves</h2>
+<p>An excess flow valve closes a service line when flow jumps far above normal, as it does when the line is cut or broken. Under 49 CFR 192.383, an operator must install an excess flow valve on any new or replaced service line serving a single-family residence after April 14, 2017, unless an exception applies, such as a line operating below 10 pounds per square inch gauge (psig). The same section gives customers the right to request one on an existing line.</p>
+<p>Whether or not a valve was required at the address on the date of the event depends on when the line was installed or replaced, its pressure and the listed exceptions. The service line installation record answers most of those questions.</p>
+<h2 id="damage-prevention">Damage prevention</h2>
+<p>Excavation damage is a common source of gas releases. Under 49 CFR 196.103, an excavator must use the one-call notification system, known by the 811 number, before digging, and must wait for the operator to mark its underground lines. Under 49 CFR 196.109, an excavator who damages a pipeline and causes a release must call 911. The one-call ticket, the locate marks and photographs of them, and the excavator’s own records establish who knew what before the digging started.</p>
+<h2 id="san-bruno-california-september-9-2010">San Bruno, California, September 9, 2010</h2>
+<p>A 30-inch transmission line, Line 132, ruptured in a residential neighborhood in San Bruno, California. Eight people died. The NTSB found that Pacific Gas and Electric Company’s quality assurance and quality control in 1956, during a relocation project, allowed a substandard pipe section to be installed, and that the company’s integrity management program was inadequate and failed to detect and repair the defective pipe section. The report is a guide to the records that show whether or not an operator knew what was in the ground.</p>
+<h2 id="merrimack-valley-massachusetts-september-13-2018">Merrimack Valley, Massachusetts, September 13, 2018</h2>
+<p>Overpressurization of a low-pressure distribution system caused fires and explosions in 131 structures in Lawrence, Andover and North Andover. One person died, about 22 people were taken to hospitals, and 5 homes were destroyed. The NTSB found that Columbia Gas of Massachusetts’s weak engineering management did not adequately plan, review, sequence and oversee a project to tie in a new main. The regulator sensing lines were left connected to an abandoned cast iron main. When that main was taken out of service, the regulators sensed falling pressure and opened fully.</p>
+<p>The case shows why the work package matters as much as the work. Engineering drawings, constructability reviews, the field crew’s instructions and the management of change process are the records that show how the project was planned.</p>
+<h2 id="sources-1">Sources</h2>
+<ul>
+<li>49 CFR 192.625, odorization of gas: <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-192/subpart-L/section-192.625" target="_blank" rel="noopener" class="uri">https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-192/subpart-L/section-192.625</a></li>
+<li>49 CFR 192.383, excess flow valve installation: <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-192/subpart-H/section-192.383" target="_blank" rel="noopener" class="uri">https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-192/subpart-H/section-192.383</a></li>
+<li>49 CFR 196.103, damage prevention: <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-196/subpart-B/section-196.103" target="_blank" rel="noopener" class="uri">https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-196/subpart-B/section-196.103</a></li>
+<li>NTSB, San Bruno investigation page: <a href="https://www.ntsb.gov/investigations/Pages/DCA10MP008.aspx" target="_blank" rel="noopener" class="uri">https://www.ntsb.gov/investigations/Pages/DCA10MP008.aspx</a></li>
+<li>NTSB, San Bruno report PAR-11-01: <a href="https://www.ntsb.gov/investigations/accidentreports/reports/par1101.pdf" target="_blank" rel="noopener" class="uri">https://www.ntsb.gov/investigations/accidentreports/reports/par1101.pdf</a></li>
+<li>NTSB, Merrimack Valley investigation page: <a href="https://www.ntsb.gov/investigations/Pages/pld18mr003.aspx" target="_blank" rel="noopener" class="uri">https://www.ntsb.gov/investigations/Pages/pld18mr003.aspx</a></li>
+<li>NTSB, Merrimack Valley press release, September 24, 2019: <a href="https://www.ntsb.gov/news/press-releases/Pages/NR20190924.aspx" target="_blank" rel="noopener" class="uri">https://www.ntsb.gov/news/press-releases/Pages/NR20190924.aspx</a></li>
+</ul>
+<h1 id="s4">Chapter 3. Leak calls and the days before the blast</h1>
+<h2 id="earlier-signs">Earlier signs</h2>
+<p>Many gas explosions follow earlier warnings: an odor call, a smaller fire, a dead patch of grass or an appliance that will not stay lit. The question for the investigator is what the operator, the landlord or the building manager knew, and what each did with it.</p>
+<h2 id="dallas-texas-february-23-2018">Dallas, Texas, February 23, 2018</h2>
+<p>A natural gas explosion destroyed a house at 3534 Espanola Drive in Dallas and killed a 12-year-old girl. The NTSB found that the gas came from a steel main damaged during a sewer replacement project 23 years earlier. Two related gas incidents occurred nearby in the 2 days before the explosion, and they were not connected to the leaking main at the time. The NTSB found that contributing to the accident were Atmos Energy Corporation’s insufficient procedures for investigating leaks in wet weather and its failure to isolate the main and evacuate the houses.</p>
+<p>The report points to the records a leak investigation leaves behind: dispatch logs, the technician’s readings and locations, the leak grade assigned, the weather and soil conditions, and the decision about whether or not to evacuate.</p>
+<h2 id="silver-spring-maryland-august-10-2016">Silver Spring, Maryland, August 10, 2016</h2>
+<p>An explosion and fire at the Flower Branch apartment complex killed 7 people and injured 65 residents and 3 firefighters, according to the Kentucky Public Service Commission summary of the NTSB report. The NTSB found that the cause was the failure of an indoor mercury service regulator with an unconnected vent line. It found that the regulator’s location inside the building, where a leak could not be readily detected by smell, contributed to the accident. It also found that no one had notified the gas company of a gas odor before the explosion.</p>
+<p>The NTSB recommended that PHMSA require new service regulators to be installed outside occupied buildings and that existing interior regulators be moved outside when the service line, meter or regulator is replaced.</p>
+<h2 id="methane-detectors">Methane detectors</h2>
+<p>In the Silver Spring report, the NTSB concluded that had methane detectors been installed at the complex, an alarm would have alerted residents to the gas release, reducing the potential and consequences of an explosion. It noted that gas alarms were not then required by federal or state regulations or by building or fire codes for residential occupancies. It recommended that NFPA revise the National Fuel Gas Code, NFPA 54, and that the International Code Council revise the International Fuel Gas Code, to require methane detection systems in all residential occupancies with gas service. The NTSB reiterated those recommendations after the Dallas investigation.</p>
+<p>NFPA 715, Standard for the Installation of Fuel Gas Detection and Warning Equipment, was first issued in 2023. It covers how to install, test and maintain fuel gas alarms, but it does not itself require anyone to install them; another code or a local ordinance must do that. For residential alarms, NFPA describes placement for natural gas alarms within 12 inches of the ceiling and propane alarms within 18 inches of the floor, and within 3 to 10 feet of the appliance.</p>
+<p>In a detector case, the first questions are whether or not any adopted code, lease or ordinance required one at the property, whether or not one was present, where it was mounted, and whether or not it was within its service life.</p>
+<h2 id="sources-2">Sources</h2>
+<ul>
+<li>NTSB, Dallas report PAR-21-01: <a href="https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR2101.pdf" target="_blank" rel="noopener" class="uri">https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR2101.pdf</a></li>
+<li>NTSB, Dallas investigation page: <a href="https://www.ntsb.gov/investigations/Pages/PLD18FR002.aspx" target="_blank" rel="noopener" class="uri">https://www.ntsb.gov/investigations/Pages/PLD18FR002.aspx</a></li>
+<li>NTSB, Silver Spring investigation page: <a href="https://www.ntsb.gov/investigations/Pages/DCA16FP003.aspx" target="_blank" rel="noopener" class="uri">https://www.ntsb.gov/investigations/Pages/DCA16FP003.aspx</a></li>
+<li>NTSB, Silver Spring press release, April 23, 2019: <a href="https://www.ntsb.gov/news/press-releases/Pages/nr20190423.aspx" target="_blank" rel="noopener" class="uri">https://www.ntsb.gov/news/press-releases/Pages/nr20190423.aspx</a></li>
+<li>NTSB, Silver Spring report PAR-19-01: <a href="https://data.ntsb.gov/Docket/Document/docBLOB?ID=40485826&amp;FileExtension=.PDF&amp;FileName=Final+Accident+Report+NTSB/PAR-19/01-Master.PDF" target="_blank" rel="noopener" class="uri">https://data.ntsb.gov/Docket/Document/docBLOB?ID=40485826&amp;FileExtension=.PDF&amp;FileName=Final+Accident+Report+NTSB/PAR-19/01-Master.PDF</a></li>
+<li>Kentucky Public Service Commission, pipeline safety notice on Silver Spring: <a href="https://psc.ky.gov/Home/PipelineSafety" target="_blank" rel="noopener" class="uri">https://psc.ky.gov/Home/PipelineSafety</a></li>
+<li>NTSB, natural gas alarms safety issue: <a href="https://www.ntsb.gov/advocacy/SafetyIssues/Pages/Natural-Gas-Alarm-Safety-.aspx" target="_blank" rel="noopener" class="uri">https://www.ntsb.gov/advocacy/SafetyIssues/Pages/Natural-Gas-Alarm-Safety-.aspx</a></li>
+<li>NFPA, residential fuel gas alarms and NFPA 715 (February 13, 2025): <a href="https://www.nfpa.org/news-blogs-and-articles/Blogs/2025/02/13/residential-fuel-gas-alarms-and-nfpa-715" target="_blank" rel="noopener" class="uri">https://www.nfpa.org/news-blogs-and-articles/Blogs/2025/02/13/residential-fuel-gas-alarms-and-nfpa-715</a></li>
+<li>NFPA 715, 2025 revision cycle second draft report: <a href="https://docinfofiles.nfpa.org/files/AboutTheCodes/715/715_A2025_FWE_AAA_SD_SRreport.pdf" target="_blank" rel="noopener" class="uri">https://docinfofiles.nfpa.org/files/AboutTheCodes/715/715_A2025_FWE_AAA_SD_SRreport.pdf</a></li>
+</ul>
+<h1 id="s5">Chapter 4. Inside the building: piping, appliances and connectors</h1>
+<h2 id="the-customer-side-of-the-meter">The customer side of the meter</h2>
+<p>Past the meter, the governing code is usually the National Fuel Gas Code, NFPA 54, or the International Fuel Gas Code, depending on what the jurisdiction adopted. These codes cover pipe sizing and materials, appliance installation, venting, shutoff valves, connectors and testing. The installer, the property owner, the landlord, the appliance manufacturer and the connector manufacturer can each have a role, depending on which component failed and who last worked on it.</p>
+<h2 id="leak-checks-after-gas-is-turned-on">Leak checks after gas is turned on</h2>
+<p>NFPA 54 section 8.2.3 (2024 edition) requires a leak check immediately after the gas is turned on into a new system or into a system that has been initially restored after an interruption of service. Work orders, permit and inspection records, and the technician’s notes show whether or not that check was done and how.</p>
+<h2 id="uncoated-brass-connectors">Uncoated brass connectors</h2>
+<p>Older flexible appliance connectors made of uncoated brass can crack or separate at the flare fittings, especially when an appliance is moved. The U.S. Consumer Product Safety Commission (CPSC) has urged consumers to replace any uncoated brass connector and has warned that even moving the appliance to check the connector can cause it to fail, so the check should be done by a qualified professional. In 1997 the CPSC reported that it knew of at least 38 deaths and 63 injuries since 1980 linked to these connectors.</p>
+<h2 id="indoor-purging-conagra-garner-north-carolina-june-9-2009">Indoor purging: ConAgra, Garner, North Carolina, June 9, 2009</h2>
+<p>Workers installing a new gas water heater at the ConAgra Slim Jim plant purged natural gas from the new piping into the building, and the gas ignited. Four people died and 67 were hospitalized. The CSB found that purging gas indoors was a common practice that created the hazard. After the CSB’s urgent recommendations, NFPA issued a Tentative Interim Amendment to NFPA 54 in August 2010 that restricted indoor purging, and the International Code Council adopted an emergency amendment. The CSB’s 2010 bulletin on hot work collected related lessons on testing for flammable atmospheres before work begins (see Chapter 6).</p>
+<p>The purge procedure, the gas detector readings taken during the work, the number of people allowed in the area, and the contractor’s training records answer most questions about a purging event.</p>
+<h2 id="sources-3">Sources</h2>
+<ul>
+<li>NFPA 54 section 8.2.3 and NFPA 58 section 6.18.2, leak checks (2024 editions), summarized by Gardner Marsh Gas Equipment: <a href="https://www.gardnermarsh.com/news/tag/pressure-test" target="_blank" rel="noopener" class="uri">https://www.gardnermarsh.com/news/tag/pressure-test</a></li>
+<li>CPSC, uncoated brass connectors safety alert: <a href="https://www.cpsc.gov/s3fs-public/gas.pdf" target="_blank" rel="noopener" class="uri">https://www.cpsc.gov/s3fs-public/gas.pdf</a></li>
+<li>CPSC, 1997 release on annual appliance inspection: <a href="https://www.cpsc.gov/Newsroom/News-Releases/1997/CPSC-Urges-Annual-Fuel-Burning-Appliance-Inspection-to-Prevent-Deaths-Fires" target="_blank" rel="noopener" class="uri">https://www.cpsc.gov/Newsroom/News-Releases/1997/CPSC-Urges-Annual-Fuel-Burning-Appliance-Inspection-to-Prevent-Deaths-Fires</a></li>
+<li>CSB, ConAgra Garner report: <a href="https://www.csb.gov/file.aspx?DocumentId=5635" target="_blank" rel="noopener" class="uri">https://www.csb.gov/file.aspx?DocumentId=5635</a></li>
+<li>CSB, statement commending NFPA action to prohibit indoor purging: <a href="https://www.csb.gov/statement-of-csb-board-member-john-bresland-commending-the-action-by-the-national-fire-protection-association-nfpa-to-prohibit-indoor-purging/" target="_blank" rel="noopener" class="uri">https://www.csb.gov/statement-of-csb-board-member-john-bresland-commending-the-action-by-the-national-fire-protection-association-nfpa-to-prohibit-indoor-purging/</a></li>
+</ul>
+<h1 id="s6">Chapter 5. Propane</h1>
+<h2 id="how-propane-is-different">How propane is different</h2>
+<p>Propane is stored as a liquid under pressure in tanks and cylinders at the property, and it reaches the appliances through regulators and piping the propane retailer often installs and fills. It is heavier than air, so a leak tends to pool low. Its lower explosive limit of 2.1 percent is less than half that of methane. The governing standard is NFPA 58, Liquefied Petroleum Gas Code. In Texas, the Railroad Commission adopts and enforces LP-gas rules and publishes guidance for service and installation.</p>
+<h2 id="interruption-of-service">Interruption of service</h2>
+<p>NFPA 58 section 6.18.2 (2024 edition) mirrors NFPA 54: a leak check is required immediately after the gas is turned on into a new system or into a system that has been initially restored after an interruption of service. An interruption can be a tank that ran out, a tank swap or a change of supplier. Delivery tickets, the out-of-gas policy, the driver’s training records and the leak check form show what happened when service was restored.</p>
+<h2 id="odor-fade">Odor fade</h2>
+<p>Propane is odorized with ethyl mercaptan. Federal hazardous materials rules at 49 CFR 173.315(b) call for 1.0 pound of ethyl mercaptan per 10,000 gallons of liquefied petroleum gas, or an equivalent odorant, and address the procedures used to prevent odorant fade. Odor fade is the loss of odor from the gas. A CPSC memorandum summarizing a 1987 Arthur D. Little study reported that odorant in new steel containers could fade within 5 to 7 days, and that masonry and soil can absorb odorant. PHMSA issued a safety alert on odorant fade in 2013.</p>
+<p>Odor fade does not answer a propane case by itself. It sits beside the condition of the tank, the age and history of the container, the leak’s location, whether or not anyone in the building could smell, and whether or not a detector was present.</p>
+<h2 id="sources-4">Sources</h2>
+<ul>
+<li>NIOSH Pocket Guide, propane: <a href="https://www.cdc.gov/NIOSH/npg/npgd0524.html" target="_blank" rel="noopener" class="uri">https://www.cdc.gov/NIOSH/npg/npgd0524.html</a></li>
+<li>LP Gas magazine, detecting leaks in the system: <a href="https://www.lpgasmagazine.com/detecting-leaks-in-the-system/" target="_blank" rel="noopener" class="uri">https://www.lpgasmagazine.com/detecting-leaks-in-the-system/</a></li>
+<li>Railroad Commission of Texas, LP-gas service and installation study guide: <a href="https://www.rrc.texas.gov/media/mibhexcz/lpg-service-install-sg.pdf" target="_blank" rel="noopener" class="uri">https://www.rrc.texas.gov/media/mibhexcz/lpg-service-install-sg.pdf</a></li>
+<li>49 CFR 173.315 (2024): <a href="https://www.govinfo.gov/content/pkg/CFR-2024-title49-vol2/xml/CFR-2024-title49-vol2-sec173-315.xml" target="_blank" rel="noopener" class="uri">https://www.govinfo.gov/content/pkg/CFR-2024-title49-vol2/xml/CFR-2024-title49-vol2-sec173-315.xml</a></li>
+<li>CPSC memorandum on propane odorant: <a href="https://www.cpsc.gov/s3fs-public/propanept1.PDF" target="_blank" rel="noopener" class="uri">https://www.cpsc.gov/s3fs-public/propanept1.PDF</a></li>
+<li>CPSC, long-term storage study: <a href="https://www.cpsc.gov/s3fs-public/storage.PDF" target="_blank" rel="noopener" class="uri">https://www.cpsc.gov/s3fs-public/storage.PDF</a></li>
+<li>PHMSA safety alert, Federal Register, July 17, 2013: <a href="https://www.federalregister.gov/documents/full_text/html/2013/07/17/2013-17120.html" target="_blank" rel="noopener" class="uri">https://www.federalregister.gov/documents/full_text/html/2013/07/17/2013-17120.html</a></li>
+</ul>
+<h1 id="s7">Chapter 6. Gas blows and hot work</h1>
+<h2 id="kleen-energy-middletown-connecticut-february-7-2010">Kleen Energy, Middletown, Connecticut, February 7, 2010</h2>
+<p>Workers at the Kleen Energy power plant under construction used natural gas at about 650 psig to blow debris out of new fuel gas piping, a practice called a gas blow. About 2 million standard cubic feet of gas vented into a congested area and ignited. Six workers died and at least 50 were injured. The CSB found that using flammable gas to clean pipe was inherently unsafe and that safer methods, such as air or nitrogen, were available. Its recommendations led to changes in fuel gas codes, including NFPA 56, Standard for Fire and Explosion Prevention During Cleaning and Purging of Flammable Gas Piping Systems, and to ASME B31.1, the power piping code.</p>
+<p>The planning record for a cleaning or purging operation includes the method selected and why, the hazard review, the exclusion zone, gas monitoring, ignition source control and the crew’s instructions.</p>
+<h2 id="hot-work">Hot work</h2>
+<p>Hot work is welding, cutting, grinding and other spark- or flame-producing work. In a 2010 safety bulletin, the CSB reported that more than 60 workers had died in hot work incidents since 1990. It set out seven lessons:</p>
+<ul>
+<li>Use alternatives to hot work whenever possible.</li>
+<li>Analyze the hazards before the work begins.</li>
+<li>Monitor the atmosphere with a properly calibrated combustible gas detector.</li>
+<li>Test the area, including adjacent spaces, before and during the work.</li>
+<li>Use a written permit.</li>
+<li>Train workers on the hazards.</li>
+<li>Supervise contractors.</li>
+</ul>
+<p>A hot work permit, the detector’s model and calibration log, and the readings recorded before the first spark answer most of the questions those lessons raise.</p>
+<h2 id="sources-5">Sources</h2>
+<ul>
+<li>CSB, Kleen Energy investigation page: <a href="https://www.csb.gov/kleen-energy-natural-gas-explosion/" target="_blank" rel="noopener" class="uri">https://www.csb.gov/kleen-energy-natural-gas-explosion/</a></li>
+<li>CSB, Kleen Energy report: <a href="https://www.csb.gov/file.aspx?DocumentId=5895" target="_blank" rel="noopener" class="uri">https://www.csb.gov/file.aspx?DocumentId=5895</a></li>
+<li>CSB, hot work recommendations: <a href="https://www.csb.gov/recommendations/hot-work/" target="_blank" rel="noopener" class="uri">https://www.csb.gov/recommendations/hot-work/</a></li>
+<li>CSB, hot work safety bulletin (February 2010): <a href="https://www.csb.gov/file.aspx?DocumentId=5645" target="_blank" rel="noopener" class="uri">https://www.csb.gov/file.aspx?DocumentId=5645</a></li>
+</ul>
+<h1 id="s8">Chapter 7. Combustible dust</h1>
+<h2 id="how-a-dust-explosion-grows">How a dust explosion grows</h2>
+<p>Sugar, flour, grain, wood, plastics, metals and many other solids burn explosively when fine particles are suspended in air in an enclosed space. A dust explosion often starts small inside equipment, such as a conveyor, dust collector or silo. The pressure wave then lifts dust that has settled on beams, ledges and floors, and that second cloud ignites. The secondary explosion is often far larger than the first.</p>
+<h2 id="imperial-sugar-port-wentworth-georgia-february-7-2008">Imperial Sugar, Port Wentworth, Georgia, February 7, 2008</h2>
+<p>A series of dust explosions at the Imperial Sugar refinery killed 14 workers and injured 36. The CSB found that the primary explosion likely began in an enclosed steel conveyor belt under the sugar silos, where an overheated bearing was a likely ignition source. That explosion lifted sugar dust that had accumulated on floors and surfaces throughout the packing buildings, and secondary explosions spread through the facility. The CSB pointed to poor housekeeping that allowed dust to accumulate, equipment that released dust into work areas, and inadequate evacuation planning and drills.</p>
+<h2 id="dust-hazard-analysis">Dust hazard analysis</h2>
+<p>NFPA 652, Standard on the Fundamentals of Combustible Dust, requires a dust hazard analysis. For existing facilities, the deadline to complete one was September 7, 2020, and the analysis must be reviewed and updated at least every 5 years. NFPA has consolidated its combustible dust standards, including NFPA 652, into NFPA 660, Standard for Combustible Dusts and Particulate Solids, issued in 2025.</p>
+<p>The dust hazard analysis, the cleaning schedule and logs, dust collector maintenance records, explosion venting and isolation design, and the plant’s own photographs of accumulations show what the plant knew about its dust.</p>
+<h2 id="sources-6">Sources</h2>
+<ul>
+<li>CSB, Imperial Sugar report: <a href="https://www.csb.gov/userfiles/file/imperial%20sugar%20report%20final%20-%20to%20post.pdf" target="_blank" rel="noopener" class="uri">https://www.csb.gov/userfiles/file/imperial%20sugar%20report%20final%20-%20to%20post.pdf</a></li>
+<li>NFPA 652 product page: <a href="https://www.nfpa.org/product/nfpa-652-standard/p0652code" target="_blank" rel="noopener" class="uri">https://www.nfpa.org/product/nfpa-652-standard/p0652code</a></li>
+<li>Processing magazine, dust hazard analysis deadlines and NFPA 660: <a href="https://www.processingmagazine.com/material-handling-dry-wet/dust-control/article/55293220/the-dha-dilemma-addressing-industrys-shortage-of-qualified-dust-hazard-analysis-providers" target="_blank" rel="noopener" class="uri">https://www.processingmagazine.com/material-handling-dry-wet/dust-control/article/55293220/the-dha-dilemma-addressing-industrys-shortage-of-qualified-dust-hazard-analysis-providers</a></li>
+</ul>
+<h1 id="s9">Chapter 8. Boilers, pressure vessels and BLEVEs</h1>
+<h2 id="stored-energy">Stored energy</h2>
+<p>A pressure vessel holds energy in compressed gas or in hot liquid. When a vessel holding water or another liquid above its boiling point fails, the pressure drops, the liquid flashes to vapor, and the expanding vapor tears the vessel apart. That is a boiling liquid expanding vapor explosion (BLEVE). It needs no fuel and no flame. A BLEVE of a vessel holding a flammable liquid adds a fireball.</p>
+<h2 id="loy-lange-box-company-st.-louis-missouri-april-3-2017">Loy-Lange Box Company, St. Louis, Missouri, April 3, 2017</h2>
+<p>A semi-closed receiver, a vessel in the plant’s steam system, failed and launched. It traveled about 520 feet. Four people died. The CSB found that the vessel failed because of corrosion that thinned its bottom, and that a 2012 repair had left damaged material in place.</p>
+<p>Inspection records, the repair history, the jurisdictional boiler inspector’s file, the water treatment program and the insurer’s loss control reports are the record of whether or not the corrosion was seen and what was done about it.</p>
+<h2 id="sources-7">Sources</h2>
+<ul>
+<li>CSB, Loy-Lange final report: <a href="https://www.csb.gov/assets/1/6/loy_lange_box_company_report_-_final.pdf" target="_blank" rel="noopener" class="uri">https://www.csb.gov/assets/1/6/loy_lange_box_company_report_-_final.pdf</a></li>
+<li>CSB, Loy-Lange factual investigative update: <a href="https://www.csb.gov/assets/1/20/factual_investigative_update1.pdf" target="_blank" rel="noopener" class="uri">https://www.csb.gov/assets/1/20/factual_investigative_update1.pdf</a></li>
+</ul>
+<h1 id="s10">Chapter 9. Reactive chemicals and explosives storage</h1>
+<h2 id="west-fertilizer-west-texas-april-17-2013">West Fertilizer, West, Texas, April 17, 2013</h2>
+<p>A fire at the West Fertilizer Company led to the detonation of about 30 tons of fertilizer grade ammonium nitrate. Fifteen people died, most of them emergency responders, and more than 260 were injured. Homes, schools and a nursing home nearby were damaged. The CSB found that the ammonium nitrate was stored in wooden bins in a wooden building with no sprinkler system and no fire detection, that firefighters had no pre-incident planning for the hazard, and that land use planning had allowed homes and schools to be built close to the plant.</p>
+<h2 id="process-safety-management">Process safety management</h2>
+<p>OSHA’s process safety management standard, 29 CFR 1910.119, applies to processes that involve listed highly hazardous chemicals above threshold quantities, and to processes with 10,000 pounds or more of a flammable liquid or gas. Hydrocarbon fuels used solely for workplace consumption as a fuel are exempt if they are not part of a covered process. The standard also covers the manufacture of explosives and pyrotechnics. Where it applies, it requires process hazard analyses, written operating procedures, training, mechanical integrity programs, management of change, incident investigation and compliance audits. Each element leaves a document.</p>
+<h2 id="commercial-explosives-storage">Commercial explosives storage</h2>
+<p>The Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF) regulates the storage of commercial explosives under 27 CFR Part 555, Subpart K. The rules set magazine types and construction, and tables of distances from inhabited buildings, public highways and passenger railways. Section 555.218 covers high explosives, section 555.219 covers low explosives, and section 555.220 covers the separation of ammonium nitrate from explosives. A storage case starts with the license, the magazine type, the quantity stored on the date of the event, the measured distances and the daily summary of magazine transactions.</p>
+<h2 id="sources-8">Sources</h2>
+<ul>
+<li>CSB, West Fertilizer investigation page: <a href="https://www.csb.gov/west-fertilizer-explosion-and-fire-/" target="_blank" rel="noopener" class="uri">https://www.csb.gov/west-fertilizer-explosion-and-fire-/</a></li>
+<li>CSB, West Fertilizer final report: <a href="https://www.csb.gov/assets/1/20/west_fertilizer_final_report_for_website_0223161.pdf?15628" target="_blank" rel="noopener" class="uri">https://www.csb.gov/assets/1/20/west_fertilizer_final_report_for_website_0223161.pdf?15628</a></li>
+<li>29 CFR 1910.119: <a href="https://www.ecfr.gov/current/title-29/section-1910.119" target="_blank" rel="noopener" class="uri">https://www.ecfr.gov/current/title-29/section-1910.119</a></li>
+<li>OSHA 3908, process safety management guidance: <a href="https://www.osha.gov/sites/default/files/publications/OSHA3908.pdf" target="_blank" rel="noopener" class="uri">https://www.osha.gov/sites/default/files/publications/OSHA3908.pdf</a></li>
+<li>ATF, explosives storage requirements: <a href="https://www.atf.gov/explosives/tools-services-explosives-industry/explosives-storage-requirements" target="_blank" rel="noopener" class="uri">https://www.atf.gov/explosives/tools-services-explosives-industry/explosives-storage-requirements</a></li>
+<li>27 CFR 555.218: <a href="https://www.ecfr.gov/current/title-27/section-555.218" target="_blank" rel="noopener" class="uri">https://www.ecfr.gov/current/title-27/section-555.218</a></li>
+</ul>
+<h1 id="s11">Chapter 10. Investigating the scene</h1>
+<h2 id="method">Method</h2>
+<p>NFPA 921 calls for the scientific method: collect data, analyze it, form hypotheses about origin and cause, and test each hypothesis against all of the data. For an explosion, the chapter on explosions works through the origin of the explosion, the fuel, the ignition source and the cause. In a gas case, that means testing each possible leak point, each possible ignition source and each possible way the gas collected, and ruling them in or out on the evidence.</p>
+<p>The National Institute of Standards and Technology (NIST) published a strategic vision in 2021 for strengthening fire and explosion investigation in the United States. It addresses training, research and the scientific basis of the field.</p>
+<h2 id="preserving-the-scene-and-notifying-interested-parties">Preserving the scene and notifying interested parties</h2>
+<p>An explosion scene often holds the evidence for several possible defendants: the gas operator, the propane retailer, the appliance and connector makers, the installer, the landlord and the contractor. NFPA 921 section 12.3.5.4 calls for notice to interested parties so they can take part in the examination, and section 12.3.5.7 calls for notice before any destructive testing. Both refer to ASTM E860, Standard Practice for Examining and Preparing Items That Are or May Become Involved in Litigation, and ASTM E1188, Standard Practice for Collection and Preservation of Information and Physical Items by a Technical Investigator.</p>
+<p>When a scene is cleared, a meter removed or a regulator tested without notice, the other parties lose the chance to examine it. That can lead to a spoliation claim. A joint protocol, written before evidence is moved, lists each item, who will hold it, how it will be documented and what testing is allowed.</p>
+<h2 id="documentation">Documentation</h2>
+<p>Every scene needs photographs, measurements and a diagram. Drone mapping and 3D scanning capture debris throw, wall displacement and the scene layout before cleanup. Gas service components are tagged and held: the meter, regulator, service line sections, appliance valves and connectors. The operator’s pressure test of the service line, and any odorant sample taken after the event, should be recorded with time, method and instrument.</p>
+<h2 id="sources-9">Sources</h2>
+<ul>
+<li>NFPA 921 Annual 2023 public comment report, sections 12.3.5.4 and 12.3.5.7: <a href="https://docinfofiles.nfpa.org/files/AboutTheCodes/921/921_CustA2023_FIA_AAA_PCReport_reduced.pdf" target="_blank" rel="noopener" class="uri">https://docinfofiles.nfpa.org/files/AboutTheCodes/921/921_CustA2023_FIA_AAA_PCReport_reduced.pdf</a></li>
+<li>ASTM E860-22 sample: <a href="https://cdn.standards.iteh.ai/samples/115483/be5784bd100340d08203de65dcfb3ff7/ASTM-E860-22.pdf" target="_blank" rel="noopener" class="uri">https://cdn.standards.iteh.ai/samples/115483/be5784bd100340d08203de65dcfb3ff7/ASTM-E860-22.pdf</a></li>
+<li>NIST, Strengthening Fire and Explosion Investigation in the United States (April 2021): <a href="https://www.nist.gov/system/files/documents/2021/07/28/Technical%20Guidance%20Document_Strengthening%20Fire%20and%20Explosion%20Investigation%20in%20the%20U.S._A%20Strategic%20Vision%20for%20Moving%20Forward_April%202021.pdf" target="_blank" rel="noopener" class="uri">https://www.nist.gov/system/files/documents/2021/07/28/Technical%20Guidance%20Document_Strengthening%20Fire%20and%20Explosion%20Investigation%20in%20the%20U.S._A%20Strategic%20Vision%20for%20Moving%20Forward_April%202021.pdf</a></li>
+<li>NFPA 921 (2021 edition), table of contents: <a href="https://shop.standards.ie/en-ie/standards/nfpa-921-2021-829351_saig_nfpa_nfpa_2882372/" target="_blank" rel="noopener" class="uri">https://shop.standards.ie/en-ie/standards/nfpa-921-2021-829351_saig_nfpa_nfpa_2882372/</a></li>
+</ul>
+<h1 id="s12">Chapter 11. Building the case</h1>
+<h2 id="parties-and-records">Parties and records</h2>
+<p>The records that answer an explosion case are spread across several parties. The table below lists the usual holders and what they keep.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Party</th>
+<th>Records to request</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gas operator</td>
+<td>Odor and leak calls, dispatch logs, leak survey and grading records, odorant injection and sampling records, service line installation and excess flow valve records, construction work packages, pressure charts</td>
+</tr>
+<tr>
+<td>Propane retailer</td>
+<td>Delivery tickets, tank ownership and inspection records, out-of-gas and leak check forms, odorant records from the supplier, driver training records</td>
+</tr>
+<tr>
+<td>Property owner or landlord</td>
+<td>Tenant complaints, maintenance logs, appliance installation and replacement records, permits, detector purchase and placement records</td>
+</tr>
+<tr>
+<td>Contractor or excavator</td>
+<td>One-call tickets, locate photographs, work orders, purge and hot work permits, gas detector calibration logs, training records</td>
+</tr>
+<tr>
+<td>Plant operator</td>
+<td>Process hazard analyses, dust hazard analyses, mechanical integrity and inspection records, management of change files, housekeeping logs, incident investigations</td>
+</tr>
+<tr>
+<td>Public agencies</td>
+<td>Fire department reports, 911 recordings, state utility commission incident reports, OSHA inspection files, NTSB or CSB dockets where an investigation was opened</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="expert-testimony">Expert testimony</h2>
+<p>Federal Rule of Evidence 702 was amended in December 2023. The rule now states that the proponent must show the court that it is more likely than not that the expert’s testimony meets each requirement: that it will help the trier of fact, rests on sufficient facts or data, is the product of reliable principles and methods, and reflects a reliable application of those methods to the facts. The Advisory Committee Note explains that whether an expert’s basis is sufficient and whether the method was applied reliably are questions of admissibility for the judge.</p>
+<p>In an explosion case, that means the opinion must follow from the scene data, the records and testing done under a protocol the other parties knew about. An opinion about where gas came from has to address the other possible sources. An opinion about a standard of care has to cite the code edition in force and show how the conduct departed from it.</p>
+<h2 id="sources-10">Sources</h2>
+<ul>
+<li>Federal Rule of Evidence 702, with 2023 amendment and Committee Note: <a href="https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-app-federalru-dup2-rule702.htm" target="_blank" rel="noopener" class="uri">https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-app-federalru-dup2-rule702.htm</a></li>
+</ul>
+<h1 id="s13">Appendix A. Standards and rules</h1>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Standard or rule</th>
+<th>Who it binds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Investigation method</td>
+<td>NFPA 921, Guide for Fire and Explosion Investigations</td>
+<td>Guidance for investigators</td>
+</tr>
+<tr>
+<td>Evidence handling</td>
+<td>ASTM E860 and ASTM E1188</td>
+<td>Guidance for investigators</td>
+</tr>
+<tr>
+<td>Gas odorization</td>
+<td>49 CFR 192.625</td>
+<td>Gas operators</td>
+</tr>
+<tr>
+<td>Excess flow valves</td>
+<td>49 CFR 192.383</td>
+<td>Gas operators</td>
+</tr>
+<tr>
+<td>Damage prevention</td>
+<td>49 CFR Part 196</td>
+<td>Excavators</td>
+</tr>
+<tr>
+<td>Customer gas piping</td>
+<td>NFPA 54 or International Fuel Gas Code, as adopted</td>
+<td>Installers and owners</td>
+</tr>
+<tr>
+<td>Propane</td>
+<td>NFPA 58, as adopted</td>
+<td>Retailers, installers and owners</td>
+</tr>
+<tr>
+<td>Propane odorant</td>
+<td>49 CFR 173.315</td>
+<td>Shippers</td>
+</tr>
+<tr>
+<td>Fuel gas alarms</td>
+<td>NFPA 715</td>
+<td>Installers, where another code requires alarms</td>
+</tr>
+<tr>
+<td>Gas piping cleaning and purging</td>
+<td>NFPA 56</td>
+<td>Plant owners and contractors</td>
+</tr>
+<tr>
+<td>Combustible dust</td>
+<td>NFPA 652, now NFPA 660</td>
+<td>Facility owners</td>
+</tr>
+<tr>
+<td>Process safety</td>
+<td>29 CFR 1910.119</td>
+<td>Employers with covered processes</td>
+</tr>
+<tr>
+<td>Explosives storage</td>
+<td>27 CFR Part 555, Subpart K</td>
+<td>Licensees and permittees</td>
+</tr>
+<tr>
+<td>Expert testimony</td>
+<td>Federal Rule of Evidence 702</td>
+<td>Federal courts</td>
+</tr>
+</tbody>
+</table></div>
+<h1 id="s14">Appendix B. First-week checklist</h1>
+<ul>
+<li>Send preservation letters to every party that may hold evidence or records.</li>
+<li>Identify every interested party and give notice before any scene work.</li>
+<li>Agree on a joint evidence protocol before anything is moved or tested.</li>
+<li>Photograph, measure, map and diagram the scene before cleanup.</li>
+<li>Tag and hold the meter, regulator, service line sections, appliance valves and connectors.</li>
+<li>Request 911 recordings, fire department reports and dispatch logs before routine retention periods run.</li>
+<li>Request the operator’s or retailer’s odor call, leak, odorant and service records.</li>
+<li>Identify the code editions in force on the date of the event.</li>
+<li>Collect weather data for the days before the event.</li>
+<li>Record witness accounts of odor, sound and timing while they are fresh.</li>
+</ul>
+<h1 id="s15">Glossary</h1>
+<p><strong>BLEVE (boiling liquid expanding vapor explosion).</strong> The violent failure of a vessel holding liquid above its boiling point, when the liquid flashes to vapor.</p>
+<p><strong>Deflagration.</strong> Combustion in which the flame front moves slower than the speed of sound in the unburned material.</p>
+<p><strong>Detonation.</strong> Combustion in which the reaction front moves faster than the speed of sound in the unburned material.</p>
+<p><strong>Excess flow valve.</strong> A device on a gas service line that closes when flow rises far above normal.</p>
+<p><strong>Gas blow.</strong> Cleaning pipe by blowing flammable gas through it at high pressure.</p>
+<p><strong>Hot work.</strong> Welding, cutting, grinding and other work that produces sparks or flame.</p>
+<p><strong>Lower explosive limit (LEL).</strong> The lowest concentration of a gas in air that can burn.</p>
+<p><strong>Nonseated explosion.</strong> An explosion of dispersed fuel that damages a volume rather than leaving a crater.</p>
+<p><strong>Odor fade.</strong> Loss of odorant from gas, which reduces or removes its warning smell.</p>
+<p><strong>Seated explosion.</strong> An explosion that leaves a crater-like indentation at the point of origin.</p>
+<p><strong>Spoliation.</strong> The loss, destruction or alteration of evidence that another party had a right to examine.</p>
+<p><strong>Upper explosive limit (UEL).</strong> The highest concentration of a gas in air that can burn.</p>
+<h1 id="s16">About the author</h1>
+<p>Steve Wolf is a licensed pyrotechnician and holds a Special Effects and Pyrotechnic Operator License. He has spent 40 years designing and executing special effects, pyrotechnics and stunts on film and television sets. He has written 12 patent applications in fire physics, fire safety equipment, fluid dynamics and combustion engineering. He is FEMA certified and holds a B.A. from Columbia University.</p>
+<p>Steve Wolf Expert Witness, (512) 653-9653, <a href="https://stevewolfexpertwitness.com" target="_blank" rel="noopener" class="uri">https://stevewolfexpertwitness.com</a></p>
+
+</article>
+</div></main>
+<script>
+(function(){
+var ob=document.getElementById('open'),scrim=document.getElementById('scrim');
+function drawer(on){document.body.classList.toggle('open',on);ob.setAttribute('aria-expanded',on?'true':'false');}
+ob.onclick=function(){drawer(!document.body.classList.contains('open'))};scrim.onclick=function(){drawer(false)};
+document.addEventListener('keydown',function(e){if(e.key==='Escape')drawer(false)});
+var links=[].slice.call(document.querySelectorAll('#toc a'));
+links.forEach(function(a){a.addEventListener('click',function(){if(innerWidth<=900)drawer(false)})});
+var heads=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
+function spy(){var y=scrollY+120,cur=0;for(var i=0;i<heads.length;i++){if(heads[i]&&heads[i].getBoundingClientRect().top+scrollY<=y)cur=i;}
+ links.forEach(function(a,i){a.classList.toggle('on',i===cur)});}
+addEventListener('scroll',function(){clearTimeout(spy.t);spy.t=setTimeout(spy,60)},{passive:true});spy();
+var q=document.getElementById('q'),qs=document.getElementById('qs'),res=document.getElementById('res'),toc=document.getElementById('toc'),idx=null;
+function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function build(){idx=[];var sec='';document.querySelectorAll('#book h1,#book h2,#book h3,#book p,#book li,#book td').forEach(function(el){
+ if(/^H[123]$/.test(el.tagName))sec=el.textContent.trim();
+ if(el.tagName==='LI'&&el.querySelector('p'))return;
+ var t=el.textContent.replace(/\s+/g,' ').trim();if(t.length>1)idx.push({el:el,t:t,n:norm(t),s:sec});});}
+function run(){var v=norm(q.value.trim());res.innerHTML='';
+ if(v.length<2){res.style.display='none';toc.style.display='';qs.textContent='';return;}
+ if(!idx)build();var hits=idx.filter(function(e){return e.n.indexOf(v)>-1});
+ toc.style.display='none';res.style.display='block';
+ qs.textContent=hits.length?(hits.length===1?'1 match':hits.length+' matches')+(hits.length>80?', showing the first 80':''):'No matches';
+ hits.slice(0,80).forEach(function(h){var p=h.n.indexOf(v),a=Math.max(0,p-50),b=Math.min(h.t.length,p+v.length+80);
+  var li=document.createElement('li'),bt=document.createElement('button');bt.type='button';
+  bt.innerHTML='<span class="sec">'+esc(h.s.slice(0,70))+'</span>'+(a?'...':'')+esc(h.t.slice(a,p))+'<mark>'+esc(h.t.slice(p,p+v.length))+'</mark>'+esc(h.t.slice(p+v.length,b))+(b<h.t.length?'...':'');
+  bt.onclick=function(){if(innerWidth<=900)drawer(false);h.el.scrollIntoView({behavior:'smooth',block:'center'});h.el.classList.add('hit');setTimeout(function(){h.el.classList.remove('hit')},2500)};
+  li.appendChild(bt);res.appendChild(li);});}
+var tm;q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(run,120)});
+q.addEventListener('keydown',function(e){if(e.key==='Enter'){var f=res.querySelector('button');if(f)f.click();}});
+})();
+</script>
+</body>
+</html>
