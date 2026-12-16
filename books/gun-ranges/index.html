@@ -227,14 +227,24 @@ blockquote{border-left:3px solid var(--amber);padding:.4rem 0 .4rem 1.3rem;margi
 }
 </script>
 <style id="sw-mobile-fix">html{overflow-x:hidden}</style>
+<style id="sw-home-css">
+#topbar .brand{display:inline-flex;align-items:center;min-height:44px}
+#menu a.sw-home{display:flex;align-items:center;min-height:44px;color:var(--chalk);font-weight:800}
+#menu a.sw-home:hover{color:var(--amber)}
+#sidenav a.sw-home{display:flex;align-items:center;min-height:44px;margin-bottom:.35rem;border-bottom:1px solid var(--line);color:var(--chalk);font-family:'Archivo',sans-serif;font-weight:800;font-size:.9rem;text-decoration:none;padding:0 .5rem 0 .4rem}
+#sidenav a.sw-home:hover{color:var(--amber-deep)}
+@media (max-width:700px){table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+h2,h3,h4{overflow-wrap:break-word}
+</style>
 </head>
 <body>
 <div id="progress"></div>
 <nav id="topbar">
-  <a class="brand" href="#cover">Steve <span>Wolf</span> · Expert Witness</a>
+  <a class="brand" href="/">Steve <span>Wolf</span> · Expert Witness</a>
   <button id="menuBtn" aria-label="Open chapter menu"><i></i><i></i><i></i></button>
 </nav>
 <div id="menu">
+  <a class="sw-home" href="/">Home</a>
   <a href="#cover"><b>&uarr;</b>Cover</a>
   <a href="#intro"><b>&middot;</b>Introduction</a>
   <a href="#ch1"><b>1</b>The Range Landscape</a>
@@ -254,6 +264,7 @@ blockquote{border-left:3px solid var(--amber);padding:.4rem 0 .4rem 1.3rem;margi
 </div>
 
 <nav id="sidenav" aria-label="Contents">
+  <a class="sw-home" href="/">Home</a>
   <div class="sn-head">Contents</div>
   <div class="sw-search" role="search">
     <input type="search" id="rangeSearch" class="sw-search-input" placeholder="Search this book" aria-label="Search this book" autocomplete="off">

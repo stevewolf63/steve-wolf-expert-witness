@@ -239,3 +239,12 @@ function downloadPress(){
   dd.addEventListener('mouseenter',function(){if(!wide.matches)return;clearTimeout(t);set(true);});
   dd.addEventListener('mouseleave',function(){if(!wide.matches)return;clearTimeout(t);t=setTimeout(function(){set(false);},450);});
 })();
+
+/* Media ticker: tap or button pauses (Dec 15, 2026) */
+document.querySelectorAll('.ticker').forEach(function(t){
+  var b=t.querySelector('.ticker-toggle');
+  function set(p){t.classList.toggle('paused',p);if(b){b.textContent=p?'Play':'Pause';b.setAttribute('aria-pressed',p?'true':'false');}}
+  if(b)b.addEventListener('click',function(e){e.stopPropagation();set(!t.classList.contains('paused'));});
+  var vp=t.querySelector('.ticker-viewport');
+  if(vp)vp.addEventListener('click',function(){set(!t.classList.contains('paused'));});
+});

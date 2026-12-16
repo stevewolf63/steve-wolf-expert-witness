@@ -243,6 +243,10 @@ a.txt:hover{border-color:var(--alarm)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <meta name="sw-editorial-revision" content="2026-12-10">
+<style id="sw-home-css">
+.topbar .tb-links a.sw-home{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--ink)}
+.topbar .tb-links a.sw-home:hover{color:var(--alarm)}
+</style>
 </head>
 <body>
 <style>
@@ -257,8 +261,9 @@ a.txt:hover{border-color:var(--alarm)}
 @media(max-width:560px){.topbar .tb-links a{display:none}}
 </style>
 <nav aria-label="Site navigation" class="topbar">
-<a class="tb-brand" href="#">Dead Is Dead</a>
+<a class="tb-brand" href="/">Dead Is Dead</a>
 <div class="tb-links">
+<a class="sw-home" href="/">Home</a>
 <a href="#toc">Contents</a>
 <a href="#intro">Begin</a>
 <a href="#about">About</a>

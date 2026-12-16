@@ -361,11 +361,19 @@
   }
 </style>
 <meta name="sw-editorial-revision" content="2026-09-30">
+<style id="sw-home-css">
+nav.booknav a{display:inline-flex;align-items:center;min-height:44px;padding-top:0;padding-bottom:0}
+nav.booknav a.sw-home{color:#fff;font-weight:700}
+nav.booknav a.sw-home:hover{color:var(--ember)}
+.sw-home-cover{position:absolute;top:8px;left:12px;z-index:5;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:#fff;font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;letter-spacing:.06em;text-decoration:none}
+.sw-home-cover:hover{color:var(--ember)}
+</style>
 </head>
 <body>
 
 <!-- ============ COVER ============ -->
 <header class="cover">
+  <a class="sw-home sw-home-cover" href="/">Home</a>
   <svg class="cover-art" viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic diagram of a fire technology system, inspired by the Wildfire Command AI patent figure">
     <defs>
       <style>
@@ -423,6 +431,7 @@
 
 <!-- ============ NAV ============ -->
 <nav class="booknav" aria-label="Chapters">
+  <a class="sw-home" href="/">Home</a>
   <a href="#toc">Contents</a>
   <a href="#ch1">1. Why Patent</a>
   <a href="#ch2">2. The Landscape</a>

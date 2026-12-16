@@ -648,10 +648,19 @@
 }
 </script>
 <style id="sw-mobile-fix">@media (max-width:420px){.bar .mark span.tail{display:none}}</style>
+<style id="sw-home-css">
+header.bar .mark a.mark-link{display:flex;align-items:center;gap:.55rem;min-height:44px;margin:-10px 0;color:inherit;text-decoration:none}
+header.bar .mark a.mark-link:hover{color:#fff}
+.nav-overlay a.sw-home{display:flex;align-items:center;min-height:44px;margin:.2rem 0 .6rem;padding:0 .2rem;font-family:var(--sans);font-size:1rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#e6b9bf;text-decoration:none}
+.nav-overlay a.sw-home:hover{color:#fff}
+#sideToc a.sw-home{display:flex;align-items:center;min-height:44px;margin:-.4rem 0 .6rem;padding:0 .55rem;font-family:var(--sans);font-size:.85rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--oxblood-deep);text-decoration:none;border-left:2px solid var(--oxblood)}
+#sideToc a.sw-home:hover{background:var(--card)}
+</style>
 </head>
 <body>
 
 <aside id="sideToc" aria-label="Contents">
+  <a class="sw-home" href="/">Home</a>
   <p class="side-kicker">Contents</p>
   <div class="sw-search" role="search">
     <input type="search" id="sideSearch" class="sw-search-input" placeholder="Search this book" aria-label="Search this book" autocomplete="off">
@@ -675,7 +684,7 @@
 </aside>
 
 <header class="bar">
-  <div class="mark"><span class="dot"></span> Firearm Product-Defect Litigation <span class="tail">&nbsp;Steve Wolf</span></div>
+  <div class="mark"><a class="mark-link" href="/"><span class="dot"></span> Firearm Product-Defect Litigation <span class="tail">&nbsp;Steve Wolf</span></a></div>
   <div class="bar-actions">
     <button class="menu-btn" id="openNav" aria-haspopup="true" aria-expanded="false">
       <span class="bars"><i></i><i></i><i></i></span> Contents
@@ -685,6 +694,7 @@
 
 <nav class="nav-overlay" id="navOverlay" aria-label="Contents">
   <button class="close" id="closeNav" aria-label="Close menu">&times;</button>
+  <a class="sw-home" href="/">Home</a>
   <h2>Contents</h2>
   <div class="sw-search" role="search">
     <input type="search" id="overlaySearch" class="sw-search-input" placeholder="Search this book" aria-label="Search this book" autocomplete="off">

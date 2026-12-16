@@ -281,12 +281,18 @@ blockquote.pull .attrib{
 }
 </script>
 <style id="sw-mobile-fix">@media (max-width:640px){table{display:block;max-width:100%;overflow-x:auto}}</style>
+<style id="sw-home-css">
+#sidebar a.sw-home{display:flex;align-items:center;min-height:44px;margin:0 0 .8rem;padding:0 .6rem;color:#fff;font-size:.95rem;letter-spacing:.04em;border-left-color:var(--gold);background:rgba(176,141,63,.18)}
+#sidebar a.sw-home:hover{background:rgba(255,255,255,.12)}
+@media (max-width:1000px){#sidebar a.sw-home{margin-top:2.2rem}}
+</style>
 </head>
 <body>
 
 <button id="sbToggle" aria-label="Toggle contents">Contents</button>
 
 <nav id="sidebar" aria-label="Table of contents">
+  <a class="sw-home" href="/">Home</a>
   <div class="sb-title">Paintball &amp; Airsoft Injury Cases</div>
   <a href="#cover"><span class="num">Fm</span>Title</a>
   <a href="#copyright"><span class="num">Fm</span>Copyright and disclaimer</a>
