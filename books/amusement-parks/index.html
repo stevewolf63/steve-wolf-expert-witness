@@ -328,6 +328,12 @@ footer .version{
 <style id="editorial-mobile-table-fit">@media(max-width:600px){table{display:block;max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}}</style>
 <link rel="canonical" href="https://stevewolfexpertwitness.com/books/amusement-parks/">
 <meta property="og:url" content="https://stevewolfexpertwitness.com/books/amusement-parks/">
+<style id="sw-home-css">
+#topbar .brand a{color:inherit;border-bottom:0;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+#topbar .brand a:hover{color:inherit;border-bottom:0}
+#menu a.sw-home{display:flex;align-items:center;min-height:44px;color:var(--ember);font-weight:700}
+#menu a.sw-home:hover{color:var(--flame)}
+</style>
 </head>
 <body>
 
@@ -339,11 +345,12 @@ footer .version{
 <div id="progress"></div>
 
 <nav id="topbar">
-  <div class="brand">STEVE WOLF <em>·</em> EXPERT WITNESS</div>
+  <div class="brand"><a href="/">STEVE WOLF <em>·</em> EXPERT WITNESS</a></div>
   <button id="menuBtn" aria-label="Open chapter menu">Chapters</button>
 </nav>
 
 <div id="menu" aria-label="Chapters">
+  <a class="sw-home" href="/">Home</a>
   <div class="grp">Book</div>
   <a href="#coverArt"><span class="num">↑</span>Cover</a>
   <a href="#cover"><span class="num">·</span>Title Page</a>

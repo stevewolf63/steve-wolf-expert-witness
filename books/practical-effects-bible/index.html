@@ -199,12 +199,18 @@ section{padding:clamp(3.5rem,9vh,6.5rem) 0}
 }
 </script>
 <style id="sw-mobile-fix">@media (max-width:900px){.nav__links a.btn{width:auto}}</style>
+<style id="sw-home-css">
+.nav__links a.sw-home{display:inline-flex;align-items:center;min-height:44px;margin:-14px 0;color:var(--ink)}
+.nav__mark{display:inline-flex;align-items:center;min-height:44px;margin-top:-14px;margin-bottom:-14px}
+@media(max-width:900px){.nav__links a.sw-home{display:flex;margin:0}}
+</style>
 </head>
 <body>
 
 <header class="nav" id="top">
-  <a class="nav__mark" href="#top">Practical <span>Effects</span> Bible</a>
+  <a class="nav__mark" href="/">Practical <span>Effects</span> Bible</a>
   <nav class="nav__links" id="navlinks">
+    <a class="sw-home" href="/">Home</a>
     <a href="#effects">Effects</a>
     <a href="#watch">Watch</a>
     <a href="#authors">Authors</a>

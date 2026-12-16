@@ -663,8 +663,17 @@
 }
 </script>
 <style id="sw-mobile-fix">@media (max-width:640px){table{display:block;max-width:100%;overflow-x:auto}}@media (max-width:640px){img{max-width:100%!important;height:auto}}</style>
+<style id="sw-home-css">
+.sw-homebar{position:sticky;top:0;z-index:100;background:var(--ink);border-bottom:1px solid rgba(255,255,255,.18);padding:0 clamp(16px,4vw,32px)}
+.sw-homebar a{display:inline-flex;align-items:center;min-height:44px;color:var(--paper);font-family:'Lora',Georgia,serif;font-weight:700;font-size:15px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.sw-homebar a:hover{color:#fff}
+.sw-homebar a:focus-visible{outline:2px solid var(--paper);outline-offset:-2px}
+html{scroll-padding-top:44px}
+@media print{.sw-homebar{display:none}}
+</style>
 </head>
 <body>
+<nav class="sw-homebar" aria-label="Site"><a href="/">Home</a></nav>
 
 <!-- ============ COVER ============ -->
 <div class="cover">

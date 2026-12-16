@@ -454,15 +454,22 @@ mark.book-match{background:#ffb05c;color:#21150e;border-radius:2px;padding:0 .07
 }
 
 </style>
+<style id="sw-home-css">
+#topbar .brand a{color:inherit;border-bottom:0;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+#topbar .brand a:hover{color:inherit;border-bottom:0}
+#menu a.sw-home{display:flex;align-items:center;flex:0 0 auto;min-height:44px;padding:0 20px;color:var(--flame);font-family:"Oswald",sans-serif;font-size:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid var(--line)}
+#menu a.sw-home:hover{color:var(--ash)}
+</style>
 </head>
 <body>
 <a class="skip-book" href="#bookContent">Skip to book text</a>
 <div id="progress"></div>
 <nav id="topbar">
-<div class="brand">STEVE WOLF <em>·</em> EXPERT WITNESS</div>
+<div class="brand"><a href="/">STEVE WOLF <em>·</em> EXPERT WITNESS</a></div>
 <button aria-controls="menu" aria-expanded="false" aria-label="Open table of contents" id="menuBtn">Contents</button>
 </nav>
 <aside aria-label="Table of contents and book search" id="menu">
+<a class="sw-home" href="/">Home</a>
 <div class="sidebar-head">
 <div class="sidebar-title"><h2>Contents</h2><button id="sidebarClose" type="button" aria-label="Close contents">×</button></div>
 <label class="search-label" for="bookSearch">Search the book</label>
