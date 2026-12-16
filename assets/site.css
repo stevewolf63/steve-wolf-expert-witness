@@ -1165,3 +1165,4 @@ section.ticker{padding:0!important;min-height:0}
 .poster-row img{aspect-ratio:2/3;object-fit:cover;background:#060f1e}
 .allred-grid{grid-template-columns:1fr!important;max-width:980px;text-align:center}
 @media (max-width:900px){.hero .label{letter-spacing:.18em;white-space:nowrap;font-size:.72rem}}
+.proof-src{font-size:.85rem;opacity:.75;margin:14px 0 6px}.proof-src a{color:inherit;text-decoration:underline}
