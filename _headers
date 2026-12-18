@@ -8,6 +8,3 @@
 /cv/*.pdf
   Content-Type: application/pdf
   Cache-Control: public, max-age=0, must-revalidate
-
-/books/gun-safety-arguments/*
-  X-Robots-Tag: noindex, nofollow
