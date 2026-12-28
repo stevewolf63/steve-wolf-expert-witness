@@ -402,6 +402,16 @@
     "categoryVersion": 2
   },
   {
+    "role": "plaintiff",
+    "types": [
+      "firearms"
+    ],
+    "injury": "Wrongful Death",
+    "matter": "Estate of Sherman Lee Butler v. Gregory · Use of force by armed court officer · Detroit, MI",
+    "featured": false,
+    "categoryVersion": 2
+  },
+  {
     "role": "defense",
     "types": [
       "firearms"
