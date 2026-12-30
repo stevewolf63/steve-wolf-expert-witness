@@ -450,5 +450,16 @@
     "matter": "Curry · Shooting after FAMU homecoming · Crowd and event security · Tallahassee, FL",
     "featured": false,
     "categoryVersion": 2
+  },
+  {
+    "role": "plaintiff",
+    "types": [
+      "firearms",
+      "on-set"
+    ],
+    "injury": "Fatal Shooting",
+    "matter": "Solovey v. Rust Movie Productions · On set homicide · Alec Baldwin · Santa Fe, NM",
+    "featured": false,
+    "categoryVersion": 2
   }
 ]
